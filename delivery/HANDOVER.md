@@ -40,7 +40,7 @@ Two client inputs still block parts of the brief:
 | D03 Properties | Done | MFI, K-value (ranges such as 54.1–56.0) and IV stored as numbers with their display text; missing stays "not listed", never zero; the zero-MFI category row is skipped |
 | W01 Brand and group browsing | Done | Client groups and subgroups from the sheets (e.g. HDPE Pipe: PE63 / PE80 / PE100; LLDPE Film: slip, non-slip, performance, hexene, octene). Same grade (H030SG) reached by brand, by group and by code search, same URL; Back restores the view |
 | W02 Filters | Done, MFI bands pending | Exact MFI range (ends included) as a labelled fallback; unknown MFI shown separately. Band rules ready to switch on once approved |
-| W03 Product pages and datasheets | Done, PDFs pending | 50 grades marked PROVIDED in the sheets say "Arihant has the datasheet" with no fake button; "Ask for the datasheet" carries the grade; all 236 old product URLs open (merged and held ones redirect); all 655 pages and 3,539 links checked, none broken |
+| W03 Product pages and datasheets | Done, PDFs pending | 50 grades marked PROVIDED in the sheets (the 51st flag is on a held row) say "Arihant has the datasheet" with no fake button; "Ask for the datasheet" carries the grade; all 236 old product URLs open (merged and held ones redirect); all 655 pages and 3,539 links checked, none broken |
 | W04 Interactive 3D bags | Done (illustrative) | Drag/touch rotate, pinch/scroll zoom, Front/Side/Back, auto-spin start/stop, loading state, no-WebGL fallback, reduced motion, phone scrolling not trapped. Screen recording: `delivery/evidence/bag-walkthrough.mp4`. Model and textures: `delivery/bag3d/` |
 | W05 Visiting-card branding | Done | SVG + transparent PNG logos, favicons, card blue and charcoal in header, footer, buttons |
 | W06 Marketplace entry points removed | Done | No marketplace or demo link on any public page or in the sitemap. Direct URLs still open (screens 18, 19), and the marketplace flows still work (section 7, Marketplace check) |
@@ -93,7 +93,9 @@ MI3530 (3.5 vs 3) is among them. The full list is in `data/catalogue/import-repo
 
 All 56 match. See `delivery/evidence/sample-validation.md`, which lists each source row.
 
-**Open:** the exception register has 262 lines. File: `data/catalogue/exceptions.csv`.
+**EVA 28% VA grades (4):** Dow P2808R, Formosa 7760S, Hanwha 6631 and Hanwha E282PV have 27 or 28 in the MFI column, the same number as their VA content. The brief asks to keep composition separate from MFI, so these values are marked "being confirmed" and left out of MFI filters until Arihant confirms the MFI.
+
+**Open:** the exception register has 266 lines. File: `data/catalogue/exceptions.csv`.
 
 ## 4. Lead delivery evidence
 
@@ -154,7 +156,7 @@ It matches questions against the catalogue only. It never invents grades, prices
 | Lead destination: email inbox, Google Sheet or CRM | Arbaaz / client | Forms can't go live |
 | MFI band rules (e.g. 8 to 15, 25 to 40, 40+: what about gaps and the 40 boundary?) | Arbaaz / client | Exact MFI range shown instead of bands |
 | Form fields: required name, mobile, company, city; optional GST, interests, grade, quantity | Arbaaz | Built as the brief proposed; changes are small |
-| 27 disputed values, 6 held workbook rows, 20 held website listings | Arbaaz / client | Disputed values marked and kept out of filters; held rows not shown |
+| 27 disputed values, 4 EVA MFI values (possibly VA %), 6 held workbook rows, 20 held website listings | Arbaaz / client | Disputed values marked and kept out of filters; held rows not shown |
 | 90 old website listings not in the sheets (30 possible matches such as HD53EA010 vs 53EA010, SRX100NC vs SRX100): same grade or different? | Arbaaz / client | Kept as separate products for now |
 | Pending brand aliases: Advanced / Advance / Advance Petro (H154X), Jinneng / JENNENG, MRPL / Mangpol, HP / HPCL, BPC / BPC (Iran) | Arbaaz / client | Kept as separate brands |
 | ABS, PC and additive listings (not in the workbooks): keep, replace or remove? | Arbaaz | Shown under "Other" for now |

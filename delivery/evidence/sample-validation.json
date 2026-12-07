@@ -14,7 +14,9 @@
       "groupEvidence": [
         "28% VA: Application 'EVA 28% VA'"
       ],
-      "flags": [],
+      "flags": [
+        "mfi-may-be-va:28"
+      ],
       "page": "ok",
       "pass": true,
       "issues": []

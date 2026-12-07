@@ -5512,11 +5512,11 @@
     "display": "28 g/10 min",
     "sourceLabel": "Workbook MFI",
     "sourceText": "28.0",
-    "standardLoad": true
+    "standardLoad": false
    },
    "extraProperties": [],
    "mfi": "28",
-   "dispute": null,
+   "dispute": "The sheet's MFI column reads 28 g/10 min for this 28% VA grade, the same number as its VA content. Being confirmed whether it is the MFI or the VA %.",
    "datasheet": {
     "state": "unknown",
     "url": null,
@@ -5531,7 +5531,9 @@
    "description": "",
    "images": [],
    "status": "published",
-   "flags": [],
+   "flags": [
+    "mfi-may-be-va:28"
+   ],
    "mergedSlugs": [],
    "sources": [
     {
@@ -5573,11 +5575,11 @@
     "display": "27 g/10 min",
     "sourceLabel": "Workbook MFI",
     "sourceText": "27.0",
-    "standardLoad": true
+    "standardLoad": false
    },
    "extraProperties": [],
    "mfi": "27",
-   "dispute": null,
+   "dispute": "The sheet's MFI column reads 27 g/10 min for this 28% VA grade, the same number as its VA content. Being confirmed whether it is the MFI or the VA %.",
    "datasheet": {
     "state": "unknown",
     "url": null,
@@ -5592,7 +5594,9 @@
    "description": "",
    "images": [],
    "status": "published",
-   "flags": [],
+   "flags": [
+    "mfi-may-be-va:27"
+   ],
    "mergedSlugs": [],
    "sources": [
     {
@@ -5634,11 +5638,11 @@
     "display": "28 g/10 min",
     "sourceLabel": "Workbook MFI",
     "sourceText": "28.0",
-    "standardLoad": true
+    "standardLoad": false
    },
    "extraProperties": [],
    "mfi": "28",
-   "dispute": null,
+   "dispute": "The sheet's MFI column reads 28 g/10 min for this 28% VA grade, the same number as its VA content. Being confirmed whether it is the MFI or the VA %.",
    "datasheet": {
     "state": "unknown",
     "url": null,
@@ -5654,7 +5658,8 @@
    "images": [],
    "status": "published",
    "flags": [
-    "numeric-cell-code"
+    "numeric-cell-code",
+    "mfi-may-be-va:28"
    ],
    "mergedSlugs": [],
    "sources": [
@@ -5697,11 +5702,11 @@
     "display": "28 g/10 min",
     "sourceLabel": "Workbook MFI",
     "sourceText": "28.0",
-    "standardLoad": true
+    "standardLoad": false
    },
    "extraProperties": [],
    "mfi": "28",
-   "dispute": null,
+   "dispute": "The sheet's MFI column reads 28 g/10 min for this 28% VA grade, the same number as its VA content. Being confirmed whether it is the MFI or the VA %.",
    "datasheet": {
     "state": "unknown",
     "url": null,
@@ -5716,7 +5721,9 @@
    "description": "",
    "images": [],
    "status": "published",
-   "flags": [],
+   "flags": [
+    "mfi-may-be-va:28"
+   ],
    "mergedSlugs": [],
    "sources": [
     {

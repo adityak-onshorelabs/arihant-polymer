@@ -195,6 +195,7 @@ Verified PDFs: 0. PROVIDED flags (no file yet): 50. N/A: 1. Unknown: 597.
 | numeric-cell-code | 19 |
 | code-has-annotation | 8 |
 | brand-misspelt | 8 |
+| mfi-may-be-va | 4 |
 | possible-duplicate-pending-alias | 4 |
 | not-in-client-workbooks | 4 |
 | auto-linked-code | 3 |

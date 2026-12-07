@@ -447,6 +447,9 @@ for (const c of candidates) {
   } else if (cfg.app === "eva") {
     const m = EVA_APP[app.toLowerCase()];
     if (m) add(m, null, `Application '${app}'`);
+    // Brief section 3: keep EVA composition distinct from MFI. In the 28% VA rows the MFI
+    // column reads 27 to 28, the VA content itself, so it may be VA % entered as MFI.
+    if (m === "28% VA" && property?.kind === "MFI" && property.value >= 25 && property.value <= 30) flags.push(`mfi-may-be-va:${property.value}`);
   }
   if (!groups.length) flags.push("subgroup-unassigned");
   const datasheetRaw = c.cols.ds ? String(c.cells[c.cols.ds]?.v ?? "").trim() : "";
@@ -665,6 +668,10 @@ for (const p of products) {
   else if (/^n\/?a$/i.test(p.datasheetRaw)) p.datasheet = { state: "na", url: null, note: "Marked N/A in the Grade List." };
   else p.datasheet = { state: "unknown", url: null, note: null };
   delete p.datasheetRaw;
+  const vaFlag = p.flags.find((f) => f.startsWith("mfi-may-be-va:"));
+  if (vaFlag && !p.dispute) {
+    p.dispute = `The sheet's MFI column reads ${p.property.display} for this 28% VA grade, the same number as its VA content. Being confirmed whether it is the MFI or the VA %.`;
+  }
   if (p.property) {
     if (p.property.standardLoad == null) p.property.standardLoad = true;
     // Disputed values are shown with a note but left out of MFI filters until confirmed.
@@ -798,7 +805,8 @@ const b58a = find("LyondellBasell", "5831 D");
 const b58b = find("LyondellBasell", "5831D");
 s7.push(["Mixed workbook HDPE rows 109/111", `5831 D (${b58a?.property?.display ?? "?"}) and 5831D (${b58b?.property?.display ?? "?"}) kept separate, flagged as possible duplicates`, "Check identity and precision", "open"]);
 s7.push(["Mixed workbook ABS; all sources", `ABS tab has headers only (no products). ${held.filter((h) => /not a brand/.test(h.reason)).length} rows held for 'Other'/'Vietnam' brand labels. ${products.filter((p) => p.origin !== "website-only" && !p.property).length} workbook products have no property value`, "Supply brands and values", "open"]);
-s7.push(["Grade List DATA SHEET columns", `${datasheetStates["provided-flag"]} products carry a PROVIDED flag; no files received, so no download buttons`, "Send the datasheet PDFs", "open"]);
+const providedCells = RAW.workbooks.flatMap((b) => b.tabs.flatMap((t) => t.rows.flatMap((r) => Object.values(r.cells)))).filter((c) => /^provided$/i.test(String(c.v).trim())).length;
+s7.push(["Grade List DATA SHEET columns", `${providedCells} PROVIDED flags in the sheets: ${datasheetStates["provided-flag"]} on published products, ${providedCells - datasheetStates["provided-flag"]} on the held Vietnam NSJ105G row. No files received, so no download buttons`, "Send the datasheet PDFs", "open"]);
 s7.forEach(([loc, issue, action, status], i) => csv.push([`S7-${String(i + 1).padStart(2, "0")}`, "Brief section 7", loc, issue, action, "Arbaaz/client", status]));
 
 for (const h of [...held, ...sideHeld]) push(h.source.file, h.source.slug ?? `${h.source.tab} row ${h.source.row}`, `Held: ${h.reason} ('${h.listed}')`, h.slug ? "Supply brand and grade or approve removal; URL redirects to the polymer listing" : "Supply the exact record");
@@ -808,6 +816,7 @@ for (const p of products) {
     const [k, v] = [f.split(":")[0], f.split(":").slice(1).join(":")];
     if (k === "value-disputed") push("Workbook vs website", loc, p.dispute, "Shown as 'being confirmed'; not used in MFI filters");
     else if (k === "workbook-values-differ") push("Workbooks", loc, `Repeated row with a different value: ${v}`, "Confirm the value");
+    else if (k === "mfi-may-be-va") push("Workbooks", loc, `28% VA grade with MFI ${v} in the MFI column: may be the VA content, not the MFI (brief section 3: keep composition distinct from MFI)`, "Confirm the MFI; shown as 'being confirmed', not used in MFI filters");
     else if (k === "multiple-groups") push("Workbooks", loc, `In more than one group: ${v}`, "Confirm both associations", "Arbaaz/client", "kept in both");
     else if (k === "possible-duplicate") push("Workbooks", loc, `Possible duplicate of ${v} (space/hyphen difference)`, "Confirm identity before merging");
     else if (k === "possible-duplicate-pending-alias") push("Workbooks", loc, `Same code under ${v} (pending brand alias)`, "Confirm the brand alias");
