@@ -1,6 +1,6 @@
 import Link from "next/link";
 import { ArrowRight, Phone } from "lucide-react";
-import { families, familyLook, gradeTitle, grades, producersByCount } from "@/content/catalogue";
+import { brandIndex, groupTree, polymers, productsLite } from "@/content/products";
 import { YEAR, company, photos, reviews, reviewStates } from "@/content/site";
 import { GradeSample } from "@/components/site/grade-lookup";
 import { FamilyRows, type FamilyRow } from "@/components/site/family-rows";
@@ -14,26 +14,25 @@ import { Settle } from "@/components/site/motion/effects";
 import { DriftImage } from "@/components/site/motion/drift-image";
 import { btnOnDose, btnOnDoseSecondary, textLink } from "@/components/site/ui";
 
-const featured = grades.find((g) => g.code === "MI3530")!;
+const featured = productsLite.find((g) => g.code === "MI3530")!;
+const brands = brandIndex(productsLite);
+const tree = groupTree(productsLite);
 
 export default function HomePage() {
   const years = YEAR - company.since;
-  const famRows: FamilyRow[] = families
+  const famRows: FamilyRow[] = polymers
     .map((f) => {
-      const list = grades.filter((g) => g.family === f.id);
+      const list = productsLite.filter((g) => g.polymer === f.id);
       const prod = new Map<string, number>();
-      for (const g of list) if (g.producer) prod.set(g.producer, (prod.get(g.producer) ?? 0) + 1);
+      for (const g of list) prod.set(g.brand, (prod.get(g.brand) ?? 0) + 1);
       return {
         id: f.id,
         short: f.short,
         label: f.label,
         count: list.length,
-        look: familyLook[f.id],
+        look: f.look,
         producers: [...prod.entries()].sort((a, b) => b[1] - a[1]).slice(0, 6).map(([name, count]) => ({ name, count })),
-        top: list
-          .filter((g) => g.code)
-          .slice(0, 6)
-          .map((g) => ({ slug: g.slug, code: gradeTitle(g), producer: g.producer ?? "Generic" })),
+        top: list.slice(0, 6).map((g) => ({ slug: g.slug, code: g.code, producer: g.brand })),
       };
     })
     .filter((f) => f.count > 0);
@@ -43,7 +42,7 @@ export default function HomePage() {
       {/* Hero and the signature: grade, then how much */}
       <section className="frame pb-[clamp(4.5rem,10vw,8rem)] pt-10 md:pt-16" aria-labelledby="hero-title">
         <GradeSample
-          grades={grades}
+          grades={productsLite}
           initial={featured}
           heading={
             <>
@@ -60,6 +59,16 @@ export default function HomePage() {
               PP, HDPE, LLDPE, LDPE and more from Reliance, GAIL, IOCL, HMEL, OPaL and Borouge. Find your grade, say how much, and Arihant comes back with the rate.
             </p>
           }
+          browse={
+            <nav aria-label="Browse the catalogue" className="settle mt-6 flex flex-wrap gap-3" style={{ "--d": "0.65s" } as React.CSSProperties}>
+              <Link href="/products?by=brand" className="inline-flex min-h-12 items-center gap-2 rounded-full border border-rim/60 bg-label px-5 font-medium transition-colors hover:border-graphite">
+                Browse by brand <span className="text-sm tabular-nums text-graphite-2">{brands.length}</span>
+              </Link>
+              <Link href="/products" className="inline-flex min-h-12 items-center gap-2 rounded-full border border-rim/60 bg-label px-5 font-medium transition-colors hover:border-graphite">
+                Browse by polymer group <span className="text-sm tabular-nums text-graphite-2">{tree.length}</span>
+              </Link>
+            </nav>
+          }
         />
       </section>
 
@@ -67,12 +76,12 @@ export default function HomePage() {
       <section className="border-t border-seal bg-film/60" aria-labelledby="range-title">
         <div className="frame section grid grid-cols-1 gap-12 lg:grid-cols-12 lg:gap-16">
           <div className="lg:sticky lg:top-28 lg:col-span-4 lg:self-start">
-            <SectionHead label="The range" title={<span id="range-title">{grades.length} grades across {famRows.length} families.</span>}>
+            <SectionHead label="The range" title={<span id="range-title">{productsLite.length} grades across {famRows.length} polymer groups.</span>}>
               Commodity grades for moulding, film, raffia, blow moulding and pipe, plus styrenics, PVC, PET and engineering resins.
             </SectionHead>
             <Settle delay={0.2}>
               <Link href="/products" className={`${textLink} mt-6`}>
-                Browse all {grades.length} grades
+                Browse all {productsLite.length} grades
                 <ArrowRight aria-hidden className="size-4 rtl:-scale-x-100" />
               </Link>
             </Settle>
@@ -102,19 +111,19 @@ export default function HomePage() {
             <h2 id="producers-title" className="meta">
               Grades stocked from
             </h2>
-            <span className="meta tabular-nums">{producersByCount.length} producers</span>
+            <span className="meta tabular-nums">{brands.length} brands</span>
           </div>
           <p className="px-5 py-5 text-[clamp(1.15rem,2.2vw,1.6rem)] leading-[1.5] tracking-[-0.02em] md:px-7 md:py-6">
-            {producersByCount.slice(0, 16).map((p, i) => (
+            {brands.slice(0, 16).map((p, i) => (
               <span key={p.name}>
-                <Link href={`/products?producer=${encodeURIComponent(p.name)}`} className="underline decoration-transparent underline-offset-[6px] transition-colors hover:decoration-graphite">
+                <Link href={`/products?by=brand&brand=${encodeURIComponent(p.name)}`} className="underline decoration-transparent underline-offset-[6px] transition-colors hover:decoration-graphite">
                   {p.name}
                 </Link>
                 <sup className="ms-0.5 text-[0.55em] text-graphite-2 tabular-nums">{p.count}</sup>
                 {i < 15 ? <span className="text-seal"> / </span> : null}
               </span>
             ))}
-            <span className="text-graphite-2"> and {producersByCount.length - 16} more.</span>
+            <Link href="/products?by=brand" className="text-graphite-2 underline decoration-transparent underline-offset-[6px] hover:decoration-graphite"> and {brands.length - 16} more.</Link>
           </p>
         </Settle>
       </section>
@@ -185,7 +194,7 @@ export default function HomePage() {
         </div>
       </section>
 
-      {/* The concentrated pellet: one rubine band */}
+      {/* The concentrated pellet: one brand-blue band */}
       <section className="frame pb-[clamp(4.5rem,10vw,8rem)]" aria-labelledby="cta-title">
         <DoseBand>
           <div className="grid grid-cols-1 gap-10 px-6 pb-10 pt-12 md:px-12 md:pb-14 md:pt-16 lg:grid-cols-12 lg:px-16">

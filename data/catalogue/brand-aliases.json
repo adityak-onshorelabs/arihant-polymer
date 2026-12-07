@@ -1,0 +1,225 @@
+{
+ "approved": {
+  "Reliance": [
+   "RIL",
+   "RELIANCE",
+   "Reliance Industries",
+   "Reliance Industries Ltd"
+  ],
+  "LyondellBasell": [
+   "Basell",
+   "LYONDELLBASELL",
+   "Lyondell Basell",
+   "LyondellBasell Industries",
+   "LYB"
+  ],
+  "Borouge": [
+   "BOROUGE",
+   "Borouge PTE",
+   "Borouge Pte Ltd"
+  ],
+  "ExxonMobil": [
+   "Exxon",
+   "EXXON",
+   "Exxon Mobil",
+   "EXXONMOBIL",
+   "ExxonMobil Chemical"
+  ]
+ },
+ "caseFixes": {
+  "Sabic": "SABIC",
+  "Tjpapc": "TJPAPC"
+ },
+ "pending": [
+  {
+   "canonical": "Advanced",
+   "alias": "Advance Petro",
+   "note": "Brief s7: H154X/H154x listed under 'Advanced' and 'Advance petro'. Merge only if identity confirmed."
+  },
+  {
+   "canonical": "Reliance",
+   "alias": "Repol",
+   "note": "Reliance's PP trade name, printed on the REPOL bag in Harsh's demo. Confirm before using as a search alias."
+  },
+  {
+   "canonical": "Reliance",
+   "alias": "Relene",
+   "note": "Reliance's PE trade name, listed among brands on the old site. Confirm."
+  },
+  {
+   "canonical": "IOCL",
+   "alias": "Propel",
+   "note": "IOCL's PP trade name; the old site also lists 'Propel' as a separate producer (1 grade). Confirm."
+  },
+  {
+   "canonical": "OPaL",
+   "alias": "Oplene",
+   "note": "OPaL trade name listed on the old site. Confirm."
+  },
+  {
+   "canonical": "MRPL",
+   "alias": "Mangpol",
+   "note": "MRPL's PP trade name. HR003 is listed under both 'Mangpol' and 'MRPL' (kept separate until confirmed)."
+  }
+ ],
+ "brandsInUse": [
+  "Absolac",
+  "Advanced",
+  "Aramco",
+  "Borouge",
+  "ExxonMobil",
+  "Fine Organics",
+  "Finolex",
+  "Formosa",
+  "GAIL",
+  "HMEL",
+  "Haldia",
+  "Hanwha",
+  "INEOS",
+  "IOCL",
+  "Indorama",
+  "LG Chem",
+  "Lotrene",
+  "Luban",
+  "LyondellBasell",
+  "MRPL",
+  "Mangpol",
+  "Marlex",
+  "Megabiz",
+  "NSRP",
+  "Nayara",
+  "OPaL",
+  "Petro Paak",
+  "Polimaxx",
+  "Propel",
+  "Reliance",
+  "SABIC",
+  "SCG",
+  "Sasol",
+  "Supreme",
+  "TJPAPC",
+  "Taitalac",
+  "Tasnee",
+  "Titan",
+  "Wankai"
+ ],
+ "originalLabels": {
+  "Absolac": [
+   "Absolac"
+  ],
+  "Advanced": [
+   "Advanced"
+  ],
+  "Aramco": [
+   "Aramco"
+  ],
+  "Borouge": [
+   "Borouge"
+  ],
+  "ExxonMobil": [
+   "ExxonMobil"
+  ],
+  "Fine Organics": [
+   "Fine Organics"
+  ],
+  "Finolex": [
+   "Finolex"
+  ],
+  "Formosa": [
+   "Formosa"
+  ],
+  "GAIL": [
+   "GAIL"
+  ],
+  "HMEL": [
+   "HMEL"
+  ],
+  "Haldia": [
+   "Haldia"
+  ],
+  "Hanwha": [
+   "Hanwha"
+  ],
+  "INEOS": [
+   "INEOS"
+  ],
+  "IOCL": [
+   "IOCL"
+  ],
+  "Indorama": [
+   "Indorama"
+  ],
+  "LG Chem": [
+   "LG Chem"
+  ],
+  "Lotrene": [
+   "Lotrene"
+  ],
+  "Luban": [
+   "Luban"
+  ],
+  "LyondellBasell": [
+   "LyondellBasell"
+  ],
+  "MRPL": [
+   "MRPL"
+  ],
+  "Mangpol": [
+   "Mangpol"
+  ],
+  "Marlex": [
+   "Marlex"
+  ],
+  "Megabiz": [
+   "Megabiz"
+  ],
+  "NSRP": [
+   "NSRP"
+  ],
+  "Nayara": [
+   "Nayara"
+  ],
+  "OPaL": [
+   "OPaL"
+  ],
+  "Petro Paak": [
+   "Petro Paak"
+  ],
+  "Polimaxx": [
+   "Polimaxx"
+  ],
+  "Propel": [
+   "Propel"
+  ],
+  "Reliance": [
+   "Reliance"
+  ],
+  "SABIC": [
+   "Sabic"
+  ],
+  "SCG": [
+   "SCG"
+  ],
+  "Sasol": [
+   "Sasol"
+  ],
+  "Supreme": [
+   "Supreme"
+  ],
+  "TJPAPC": [
+   "Tjpapc"
+  ],
+  "Taitalac": [
+   "Taitalac"
+  ],
+  "Tasnee": [
+   "Tasnee"
+  ],
+  "Titan": [
+   "Titan"
+  ],
+  "Wankai": [
+   "Wankai"
+  ]
+ }
+}

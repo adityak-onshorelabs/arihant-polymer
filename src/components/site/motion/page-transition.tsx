@@ -3,7 +3,7 @@
 /*
  * Page-to-page loader: "the next sample".
  * Clicking an internal link raises a pouch-film panel from the bottom (its
- * heat-seal ribs leading), a small sample pouch sits in the middle, one rubine
+ * heat-seal ribs leading), a small sample pouch sits in the middle, one brand-blue
  * pellet drops in and the label names where you're going. Once the new route
  * has rendered the panel lifts away upward.
  *

@@ -1,0 +1,2244 @@
+{
+ "counts": {
+  "sourceRows": 236,
+  "imported": 204,
+  "merged": 12,
+  "held": 20,
+  "balanced": true
+ },
+ "perPolymer": {
+  "PP": 92,
+  "HDPE": 49,
+  "LLDPE": 25,
+  "LDPE": 14,
+  "PS": 10,
+  "PVC": 5,
+  "PET": 4,
+  "EVA": 1,
+  "OTHER": 4
+ },
+ "perGroup": {
+  "OTHER / ABS": 3,
+  "PS / GPPS": 7,
+  "HDPE / Blow Moulding": 6,
+  "HDPE / Film / HM Film": 17,
+  "PP / (unassigned)": 7,
+  "HDPE / Raffia": 12,
+  "HDPE / Pipe": 5,
+  "HDPE / (unassigned)": 3,
+  "LLDPE / Moulding": 3,
+  "LLDPE / Rotomoulding": 3,
+  "HDPE / Moulding": 8,
+  "PP / Homopolymer": 28,
+  "LDPE / Film": 4,
+  "LDPE / Milk Pouch": 2,
+  "LDPE / Heavy Duty": 1,
+  "LDPE / (unassigned)": 1,
+  "LDPE / Lamination": 5,
+  "LDPE / Injection": 1,
+  "LLDPE / (unassigned)": 5,
+  "LLDPE / Film": 13,
+  "LLDPE / Extrusion Coating / Lamination": 1,
+  "PET / Bottle Grade": 4,
+  "PP / Raffia": 11,
+  "PP / Vistamaxx": 3,
+  "PP / Thermoforming": 2,
+  "PS / HIPS": 3,
+  "PP / Copolymer": 29,
+  "PP / Random": 15,
+  "PP / TQ Film": 7,
+  "PVC / Suspension Resin": 5,
+  "EVA / (unassigned)": 1,
+  "OTHER / Additives": 1
+ },
+ "flagCount": {
+  "not-in-client-workbooks": 4,
+  "mfi-high-load-only": 5,
+  "mvr-only-no-mfi": 1,
+  "mfi-missing": 50,
+  "value-disputed": 5,
+  "mfi-corrected-from-site": 13,
+  "subgroup-unassigned": 17,
+  "possible-duplicate": 2,
+  "mfi-unit-dg-min": 1,
+  "mfi-conflicting-rows": 1,
+  "mirrored-spec-text": 1,
+  "subgroup-inferred": 12,
+  "subgroup-unconfirmed": 4,
+  "ldpe-injection-to-confirm": 1,
+  "mfi-row-without-value": 3,
+  "melting-point-looks-like-mfi": 1,
+  "mfi-from-listing-text": 7,
+  "mfi-listing-vs-spec": 3,
+  "k-value-conflicting-rows": 3
+ },
+ "possibleDupes": [
+  [
+   "marlex--tr144",
+   "marlex--tr-144"
+  ]
+ ],
+ "sharedCodes": [
+  {
+   "code": "TR-144",
+   "brands": [
+    "Marlex",
+    "Lotrene"
+   ],
+   "ids": [
+    "marlex--tr-144",
+    "lotrene--tr-144"
+   ]
+  },
+  {
+   "code": "HR003",
+   "brands": [
+    "Mangpol",
+    "MRPL"
+   ],
+   "ids": [
+    "mangpol--hr003",
+    "mrpl--hr003"
+   ]
+  }
+ ],
+ "datasheetMap": [],
+ "rows": [
+  {
+   "file": "arihantpolymer.in crawl (22 Oct 2026)",
+   "tab": "ABS plastic granule",
+   "row": 1,
+   "slug": "700-absolac",
+   "listed": "Absolac 700 ABS Virgin Granule",
+   "outcome": "imported",
+   "id": "absolac--700"
+  },
+  {
+   "file": "arihantpolymer.in crawl (22 Oct 2026)",
+   "tab": "ABS plastic granule",
+   "row": 2,
+   "slug": "ga850-polimaxx",
+   "listed": "Polimaxx GA850 Acrylonitrile Butadiene Styrene (ABS)",
+   "outcome": "imported",
+   "id": "polimaxx--ga850"
+  },
+  {
+   "file": "arihantpolymer.in crawl (22 Oct 2026)",
+   "tab": "ABS plastic granule",
+   "row": 3,
+   "slug": "5000w-taitalac",
+   "listed": "Taitalac 5000W ABS (Acrylonitrile Butadiene Styrene)",
+   "outcome": "imported",
+   "id": "taitalac--5000w"
+  },
+  {
+   "file": "arihantpolymer.in crawl (22 Oct 2026)",
+   "tab": "Ethylene vinyl acetate granules",
+   "row": 4,
+   "slug": "ethylene-vinyl-acetate-granules",
+   "listed": "Ethylene Vinyl Acetate Granules",
+   "outcome": "held",
+   "reason": "no brand and no grade code"
+  },
+  {
+   "file": "arihantpolymer.in crawl (22 Oct 2026)",
+   "tab": "GPPS injection moulding granules",
+   "row": 5,
+   "slug": "203el-supreme",
+   "listed": "203EL Supreme GPPS Injection Moulding Granules",
+   "outcome": "imported",
+   "id": "supreme--203el"
+  },
+  {
+   "file": "arihantpolymer.in crawl (22 Oct 2026)",
+   "tab": "GPPS injection moulding granules",
+   "row": 6,
+   "slug": "1115-petro-paak",
+   "listed": "1115 Petro Paak GPPS Injection Moulding Granules",
+   "outcome": "imported",
+   "id": "petro-paak--1115"
+  },
+  {
+   "file": "arihantpolymer.in crawl (22 Oct 2026)",
+   "tab": "GPPS injection moulding granules",
+   "row": 7,
+   "slug": "206-supreme",
+   "listed": "206 Supreme GPPS Injection Moulding Granules",
+   "outcome": "imported",
+   "id": "supreme--206"
+  },
+  {
+   "file": "arihantpolymer.in crawl (22 Oct 2026)",
+   "tab": "GPPS injection moulding granules",
+   "row": 8,
+   "slug": "147f-ineos",
+   "listed": "147F Ineos GPPS Injection Moulding Granules",
+   "outcome": "imported",
+   "id": "ineos--147f"
+  },
+  {
+   "file": "arihantpolymer.in crawl (22 Oct 2026)",
+   "tab": "GPPS injection moulding granules",
+   "row": 9,
+   "slug": "203-supreme",
+   "listed": "Supreme 203 TR GPPS Injection Moulding Granules",
+   "outcome": "imported",
+   "id": "supreme--203"
+  },
+  {
+   "file": "arihantpolymer.in crawl (22 Oct 2026)",
+   "tab": "GPPS injection moulding granules",
+   "row": 10,
+   "slug": "g1551-tjpapc",
+   "listed": "G1551 TJPAPC GPPS Injection Moulding Granules",
+   "outcome": "imported",
+   "id": "tjpapc--g1551"
+  },
+  {
+   "file": "arihantpolymer.in crawl (22 Oct 2026)",
+   "tab": "GPPS injection moulding granules",
+   "row": 11,
+   "slug": "1540-megabiz",
+   "listed": "1540 Megabiz GPPS Injection Moulding Granules",
+   "outcome": "imported",
+   "id": "megabiz--1540"
+  },
+  {
+   "file": "arihantpolymer.in crawl (22 Oct 2026)",
+   "tab": "HD plastic granules",
+   "row": 12,
+   "slug": "b56003-reliance",
+   "listed": "Reliance B56003 Hdpe Blow Moulding",
+   "outcome": "imported",
+   "id": "reliance--b56003"
+  },
+  {
+   "file": "arihantpolymer.in crawl (22 Oct 2026)",
+   "tab": "HD plastic granules",
+   "row": 13,
+   "slug": "52gb002-reliance",
+   "listed": "reliance 52gb002 hdpe",
+   "outcome": "imported",
+   "id": "reliance--52gb002"
+  },
+  {
+   "file": "arihantpolymer.in crawl (22 Oct 2026)",
+   "tab": "HD plastic granules",
+   "row": 14,
+   "slug": "natural-hd-plastic-granules",
+   "listed": "Natural HD Plastic Granules",
+   "outcome": "held",
+   "reason": "no brand and no grade code"
+  },
+  {
+   "file": "arihantpolymer.in crawl (22 Oct 2026)",
+   "tab": "HDPE blow moulding",
+   "row": 15,
+   "slug": "b0155d-hmel",
+   "listed": "HMEL B0155D HDPE Blow Moulding",
+   "outcome": "imported",
+   "id": "hmel--b0155d"
+  },
+  {
+   "file": "arihantpolymer.in crawl (22 Oct 2026)",
+   "tab": "HDPE blow moulding",
+   "row": 16,
+   "slug": "54gb012-reliance",
+   "listed": "Reliance 54GB012 HDPE FOR SMALL VOLUME BLOW MOULDING",
+   "outcome": "imported",
+   "id": "reliance--54gb012"
+  },
+  {
+   "file": "arihantpolymer.in crawl (22 Oct 2026)",
+   "tab": "HDPE blow moulding",
+   "row": 17,
+   "slug": "52gb003-reliance",
+   "listed": "Reliance 52gb003 Hdpe Blow Moulding",
+   "outcome": "imported",
+   "id": "reliance--52gb003"
+  },
+  {
+   "file": "arihantpolymer.in crawl (22 Oct 2026)",
+   "tab": "HDPE blow moulding",
+   "row": 18,
+   "slug": "b53a003u-gail",
+   "listed": "B53A003U High Density Polyethylene for Blow Moulding",
+   "outcome": "imported",
+   "id": "gail--b53a003u"
+  },
+  {
+   "file": "arihantpolymer.in crawl (22 Oct 2026)",
+   "tab": "HDPE granules",
+   "row": 19,
+   "slug": "p1xhf-iocl",
+   "listed": "P1Xhf Iocl Pp Injection Moulding Granules",
+   "outcome": "imported",
+   "id": "iocl--p1xhf"
+  },
+  {
+   "file": "arihantpolymer.in crawl (22 Oct 2026)",
+   "tab": "HDPE granules",
+   "row": 20,
+   "slug": "hd53ea010-reliance",
+   "listed": "Reliance Hd53Ea010 Hdpe For Stretched Tape Products",
+   "outcome": "imported",
+   "id": "reliance--hd53ea010"
+  },
+  {
+   "file": "arihantpolymer.in crawl (22 Oct 2026)",
+   "tab": "HDPE granules",
+   "row": 21,
+   "slug": "100-lyondellbasell",
+   "listed": "Basell Hostalen CRP 100 black HDPE for all pressure pipe applications",
+   "outcome": "imported",
+   "id": "lyondellbasell--100"
+  },
+  {
+   "file": "arihantpolymer.in crawl (22 Oct 2026)",
+   "tab": "HDPE granules",
+   "row": 22,
+   "slug": "transparent-hdpe-granules",
+   "listed": "Transparent HDPE Granules",
+   "outcome": "held",
+   "reason": "no brand and no grade code"
+  },
+  {
+   "file": "arihantpolymer.in crawl (22 Oct 2026)",
+   "tab": "HDPE granules",
+   "row": 23,
+   "slug": "m5618-opal",
+   "listed": "M5618 High Density Polyethylene",
+   "outcome": "imported",
+   "id": "opal--m5618"
+  },
+  {
+   "file": "arihantpolymer.in crawl (22 Oct 2026)",
+   "tab": "HDPE granules",
+   "row": 24,
+   "slug": "46gp009-reliance",
+   "listed": "Reliance 46gp009 Hdpe For Pipe Extrusion",
+   "outcome": "imported",
+   "id": "reliance--46gp009"
+  },
+  {
+   "file": "arihantpolymer.in crawl (22 Oct 2026)",
+   "tab": "HDPE granules",
+   "row": 25,
+   "slug": "46gp003-reliance",
+   "listed": "Reliance 46Gp003 High Density Polyethylene For Pipe Extrusion",
+   "outcome": "imported",
+   "id": "reliance--46gp003"
+  },
+  {
+   "file": "arihantpolymer.in crawl (22 Oct 2026)",
+   "tab": "HDPE granules",
+   "row": 26,
+   "slug": "m5026l-hmel",
+   "listed": "HMEL M5026L LLDPE Injection Molding",
+   "outcome": "imported",
+   "id": "hmel--m5026l"
+  },
+  {
+   "file": "arihantpolymer.in crawl (22 Oct 2026)",
+   "tab": "HDPE granules",
+   "row": 27,
+   "slug": "r0536l-hmel",
+   "listed": "HMEL R0536L LLDPE Roto Molding",
+   "outcome": "imported",
+   "id": "hmel--r0536l"
+  },
+  {
+   "file": "arihantpolymer.in crawl (22 Oct 2026)",
+   "tab": "HDPE granules",
+   "row": 28,
+   "slug": "hd50ma180-reliance",
+   "listed": "HD50MA180 Relene High Density Polyethylene",
+   "outcome": "imported",
+   "id": "reliance--hd50ma180"
+  },
+  {
+   "file": "arihantpolymer.in crawl (22 Oct 2026)",
+   "tab": "HDPE HM-HDPE film granules",
+   "row": 29,
+   "slug": "f52h04-opal",
+   "listed": "F52H04 Opal HDPE HM-HDPE Film Granules",
+   "outcome": "imported",
+   "id": "opal--f52h04"
+  },
+  {
+   "file": "arihantpolymer.in crawl (22 Oct 2026)",
+   "tab": "HDPE HM-HDPE film granules",
+   "row": 30,
+   "slug": "tr144-marlex",
+   "listed": "Marlex TR144 HDPE HM-HDPE Film Granules",
+   "outcome": "imported",
+   "id": "marlex--tr144"
+  },
+  {
+   "file": "arihantpolymer.in crawl (22 Oct 2026)",
+   "tab": "HDPE HM-HDPE film granules",
+   "row": 31,
+   "slug": "hfi5110-sasol",
+   "listed": "HFI5110 Sasol HDPE HM-HDPE Film Granules",
+   "outcome": "imported",
+   "id": "sasol--hfi5110"
+  },
+  {
+   "file": "arihantpolymer.in crawl (22 Oct 2026)",
+   "tab": "HDPE HM-HDPE film granules",
+   "row": 32,
+   "slug": "f0146d-hmel",
+   "listed": "HMEL F0146D HDPE FILM",
+   "outcome": "imported",
+   "id": "hmel--f0146d"
+  },
+  {
+   "file": "arihantpolymer.in crawl (22 Oct 2026)",
+   "tab": "HDPE HM-HDPE film granules",
+   "row": 33,
+   "slug": "fb1520-borouge",
+   "listed": "FB1520 Borouge HDPE HM-HDPE Film Granules",
+   "outcome": "imported",
+   "id": "borouge--fb1520"
+  },
+  {
+   "file": "arihantpolymer.in crawl (22 Oct 2026)",
+   "tab": "HDPE HM-HDPE film granules",
+   "row": 34,
+   "slug": "tr-144-marlex",
+   "listed": "TR-144 Marlex HDPE HM-HDPE Film Granules",
+   "outcome": "imported",
+   "id": "marlex--tr-144"
+  },
+  {
+   "file": "arihantpolymer.in crawl (22 Oct 2026)",
+   "tab": "HDPE HM-HDPE film granules",
+   "row": 35,
+   "slug": "f55hm003-gail",
+   "listed": "F55HM003 Gail HDPE HM-HDPE Film Granules",
+   "outcome": "imported",
+   "id": "gail--f55hm003"
+  },
+  {
+   "file": "arihantpolymer.in crawl (22 Oct 2026)",
+   "tab": "HDPE HM-HDPE film granules",
+   "row": 36,
+   "slug": "f46003-reliance",
+   "listed": "F46003 Reliance HDPE HM-HDPE Film Granules",
+   "outcome": "imported",
+   "id": "reliance--f46003"
+  },
+  {
+   "file": "arihantpolymer.in crawl (22 Oct 2026)",
+   "tab": "HDPE HM-HDPE film granules",
+   "row": 37,
+   "slug": "fb1490-borouge",
+   "listed": "Borstar FB1490 Borouge HDPE HM-HDPE Film Granules",
+   "outcome": "imported",
+   "id": "borouge--fb1490"
+  },
+  {
+   "file": "arihantpolymer.in crawl (22 Oct 2026)",
+   "tab": "HDPE HM-HDPE film granules",
+   "row": 38,
+   "slug": "tr-144-lotrene",
+   "listed": "TR-144 Lotrene HDPE HM-HDPE Film Granules",
+   "outcome": "imported",
+   "id": "lotrene--tr-144"
+  },
+  {
+   "file": "arihantpolymer.in crawl (22 Oct 2026)",
+   "tab": "HDPE HM-HDPE film granules",
+   "row": 39,
+   "slug": "002df50-iocl",
+   "listed": "002DF50 IOCL HDPE HM-HDPE Film Granules",
+   "outcome": "imported",
+   "id": "iocl--002df50"
+  },
+  {
+   "file": "arihantpolymer.in crawl (22 Oct 2026)",
+   "tab": "HDPE HM-HDPE film granules",
+   "row": 40,
+   "slug": "f5400-haldia",
+   "listed": "F5400 Haldia HDPE HM-HDPE Film Granules",
+   "outcome": "imported",
+   "id": "haldia--f5400"
+  },
+  {
+   "file": "arihantpolymer.in crawl (22 Oct 2026)",
+   "tab": "HDPE HM-HDPE film granules",
+   "row": 41,
+   "slug": "fb1460-borouge",
+   "listed": "Borstar FB1460 Borouge HDPE Film Granules",
+   "outcome": "imported",
+   "id": "borouge--fb1460"
+  },
+  {
+   "file": "arihantpolymer.in crawl (22 Oct 2026)",
+   "tab": "HDPE HM-HDPE film granules",
+   "row": 42,
+   "slug": "45gp004-reliance",
+   "listed": "Reliance 45GP004 PE80 High Density Polyethylene For Pipe Extrusion",
+   "outcome": "imported",
+   "id": "reliance--45gp004"
+  },
+  {
+   "file": "arihantpolymer.in crawl (22 Oct 2026)",
+   "tab": "HDPE HM-HDPE film granules",
+   "row": 43,
+   "slug": "s42005-reliance",
+   "listed": "S42005 Reliance HDPE HM-HDPE Film Granules",
+   "outcome": "imported",
+   "id": "reliance--s42005"
+  },
+  {
+   "file": "arihantpolymer.in crawl (22 Oct 2026)",
+   "tab": "HDPE HM-HDPE film granules",
+   "row": 44,
+   "slug": "f0050d-hmel",
+   "listed": "HMEL F0050D HDPE HM Film",
+   "outcome": "imported",
+   "id": "hmel--f0050d"
+  },
+  {
+   "file": "arihantpolymer.in crawl (22 Oct 2026)",
+   "tab": "HDPE injection moulding granules",
+   "row": 45,
+   "slug": "m2050s-hmel",
+   "listed": "HMEL M2050S HDPE Injection Moulding",
+   "outcome": "imported",
+   "id": "hmel--m2050s"
+  },
+  {
+   "file": "arihantpolymer.in crawl (22 Oct 2026)",
+   "tab": "HDPE injection moulding granules",
+   "row": 46,
+   "slug": "m5018l-haldia",
+   "listed": "M5018L Haldia HDPE Injection Moulding Granules",
+   "outcome": "imported",
+   "id": "haldia--m5018l"
+  },
+  {
+   "file": "arihantpolymer.in crawl (22 Oct 2026)",
+   "tab": "HDPE injection moulding granules",
+   "row": 47,
+   "slug": "180m50-iocl",
+   "listed": "180M50 IOCL HDPE Injection Moulding Granules",
+   "outcome": "imported",
+   "id": "iocl--180m50"
+  },
+  {
+   "file": "arihantpolymer.in crawl (22 Oct 2026)",
+   "tab": "HDPE injection moulding granules",
+   "row": 48,
+   "slug": "m5220-opal",
+   "listed": "M5220 OPAL HDPE Injection Moulding Granules",
+   "outcome": "imported",
+   "id": "opal--m5220"
+  },
+  {
+   "file": "arihantpolymer.in crawl (22 Oct 2026)",
+   "tab": "HDPE injection moulding granules",
+   "row": 49,
+   "slug": "i50a180-gail",
+   "listed": "Gail I50A180 HDPE Injection Molding Granules",
+   "outcome": "imported",
+   "id": "gail--i50a180"
+  },
+  {
+   "file": "arihantpolymer.in crawl (22 Oct 2026)",
+   "tab": "HDPE injection moulding granules",
+   "row": 50,
+   "slug": "m60075-reliance",
+   "listed": "Reliance M60075 HDPE Injection Moulding",
+   "outcome": "imported",
+   "id": "reliance--m60075"
+  },
+  {
+   "file": "arihantpolymer.in crawl (22 Oct 2026)",
+   "tab": "HDPE injection moulding granules",
+   "row": 51,
+   "slug": "i56a200ua-gail",
+   "listed": "I56A200UA Gail HDPE Injection Moulding Granules",
+   "outcome": "imported",
+   "id": "gail--i56a200ua"
+  },
+  {
+   "file": "arihantpolymer.in crawl (22 Oct 2026)",
+   "tab": "HDPE injection moulding granules",
+   "row": 52,
+   "slug": "52b18uv",
+   "listed": "HDPE 52B18UV Injection Moulding Granules",
+   "outcome": "held",
+   "reason": "no brand"
+  },
+  {
+   "file": "arihantpolymer.in crawl (22 Oct 2026)",
+   "tab": "HDPE injection moulding granules",
+   "row": 53,
+   "slug": "50ma180-reliance",
+   "listed": "50Ma180 Reliance Hdpe Injection Moulding Granules",
+   "outcome": "imported",
+   "id": "reliance--50ma180"
+  },
+  {
+   "file": "arihantpolymer.in crawl (22 Oct 2026)",
+   "tab": "HDPE polymer",
+   "row": 54,
+   "slug": "p4609-reliance",
+   "listed": "reliance p4609 .",
+   "outcome": "imported",
+   "id": "reliance--p4609"
+  },
+  {
+   "file": "arihantpolymer.in crawl (22 Oct 2026)",
+   "tab": "HDPE polymer",
+   "row": 55,
+   "slug": "111np-borouge",
+   "listed": "HOE 111NP BOROUGE 8-10MFI PP INJECTION MOUDLING",
+   "outcome": "imported",
+   "id": "borouge--111np"
+  },
+  {
+   "file": "arihantpolymer.in crawl (22 Oct 2026)",
+   "tab": "HDPE product",
+   "row": 56,
+   "slug": "f46003e-reliance",
+   "listed": "reliance f46003E .",
+   "outcome": "imported",
+   "id": "reliance--f46003e"
+  },
+  {
+   "file": "arihantpolymer.in crawl (22 Oct 2026)",
+   "tab": "HDPE raffia granules",
+   "row": 57,
+   "slug": "r5410-opal",
+   "listed": "R5410 OPAL HDPE Raffia Granules",
+   "outcome": "imported",
+   "id": "opal--r5410"
+  },
+  {
+   "file": "arihantpolymer.in crawl (22 Oct 2026)",
+   "tab": "HDPE raffia granules",
+   "row": 58,
+   "slug": "t9-haldia",
+   "listed": "T9 Haldia HDPE Raffia Granules",
+   "outcome": "imported",
+   "id": "haldia--t9"
+  },
+  {
+   "file": "arihantpolymer.in crawl (22 Oct 2026)",
+   "tab": "HDPE raffia granules",
+   "row": 59,
+   "slug": "t50a010a-gail",
+   "listed": "T50A010A Gail HDPE Raffia Granules",
+   "outcome": "imported",
+   "id": "gail--t50a010a"
+  },
+  {
+   "file": "arihantpolymer.in crawl (22 Oct 2026)",
+   "tab": "HDPE raffia granules",
+   "row": 60,
+   "slug": "010e52-iocl",
+   "listed": "010E52 IOCL HDPE Raffia Granules",
+   "outcome": "imported",
+   "id": "iocl--010e52"
+  },
+  {
+   "file": "arihantpolymer.in crawl (22 Oct 2026)",
+   "tab": "HDPE raffia granules",
+   "row": 61,
+   "slug": "w50a009a-gail",
+   "listed": "W50A009A Gail HDPE Raffia Granules",
+   "outcome": "imported",
+   "id": "gail--w50a009a"
+  },
+  {
+   "file": "arihantpolymer.in crawl (22 Oct 2026)",
+   "tab": "HDPE raffia granules",
+   "row": 62,
+   "slug": "e52a003n-gail",
+   "listed": "E52A003N High Density Polyethylene Raffia Granules",
+   "outcome": "imported",
+   "id": "gail--e52a003n"
+  },
+  {
+   "file": "arihantpolymer.in crawl (22 Oct 2026)",
+   "tab": "HDPE raffia granules",
+   "row": 63,
+   "slug": "e52009-reliance",
+   "listed": "E52009 Reliance HDPE Raffia Granules",
+   "outcome": "imported",
+   "id": "reliance--e52009"
+  },
+  {
+   "file": "arihantpolymer.in crawl (22 Oct 2026)",
+   "tab": "HDPE raffia granules",
+   "row": 64,
+   "slug": "hd53ea010-reliance-2",
+   "listed": "HD53EA010 Reliance HDPE Raffia Granules",
+   "outcome": "merged",
+   "into": "hd53ea010-reliance",
+   "reason": "same brand + grade as hd53ea010-reliance"
+  },
+  {
+   "file": "arihantpolymer.in crawl (22 Oct 2026)",
+   "tab": "HDPE raffia granules",
+   "row": 65,
+   "slug": "y50a010ua-gail",
+   "listed": "Y50A010UA Gail HDPE Raffia Granules",
+   "outcome": "imported",
+   "id": "gail--y50a010ua"
+  },
+  {
+   "file": "arihantpolymer.in crawl (22 Oct 2026)",
+   "tab": "HDPE raffia granules",
+   "row": 66,
+   "slug": "012e50-iocl",
+   "listed": "012E50 IOCL HDPE Raffia Granules",
+   "outcome": "imported",
+   "id": "iocl--012e50"
+  },
+  {
+   "file": "arihantpolymer.in crawl (22 Oct 2026)",
+   "tab": "HDPE raffia granules",
+   "row": 67,
+   "slug": "y5808-opal",
+   "listed": "Y5808 OPAL HDPE Raffia Granules",
+   "outcome": "imported",
+   "id": "opal--y5808"
+  },
+  {
+   "file": "arihantpolymer.in crawl (22 Oct 2026)",
+   "tab": "HDPE raffia granules",
+   "row": 68,
+   "slug": "b5502-reliance",
+   "listed": "reliance b5502 hdpe",
+   "outcome": "imported",
+   "id": "reliance--b5502"
+  },
+  {
+   "file": "arihantpolymer.in crawl (22 Oct 2026)",
+   "tab": "LDPE film granules",
+   "row": 69,
+   "slug": "j24fs040-reliance",
+   "listed": "J24FS040 Reliance LDPE Film Granules",
+   "outcome": "imported",
+   "id": "reliance--j24fs040"
+  },
+  {
+   "file": "arihantpolymer.in crawl (22 Oct 2026)",
+   "tab": "LDPE film granules",
+   "row": 70,
+   "slug": "24fs040-reliance",
+   "listed": "24FS040 Reliance LDPE Film Granules",
+   "outcome": "imported",
+   "id": "reliance--24fs040"
+  },
+  {
+   "file": "arihantpolymer.in crawl (22 Oct 2026)",
+   "tab": "LDPE film granules",
+   "row": 71,
+   "slug": "1005fy20-reliance",
+   "listed": "Reliance 1005FY20 LDPE FILM GRADE",
+   "outcome": "imported",
+   "id": "reliance--1005fy20"
+  },
+  {
+   "file": "arihantpolymer.in crawl (22 Oct 2026)",
+   "tab": "LDPE film granules",
+   "row": 72,
+   "slug": "j1005fy20-reliance",
+   "listed": "Reliance J1005Fy20 Ldpe Film Grade",
+   "outcome": "imported",
+   "id": "reliance--j1005fy20"
+  },
+  {
+   "file": "arihantpolymer.in crawl (22 Oct 2026)",
+   "tab": "LDPE film granules",
+   "row": 73,
+   "slug": "22fa002-reliance",
+   "listed": "Reliance 22Fa002 Ldpe Film Extrusion 0.2 Mfi",
+   "outcome": "imported",
+   "id": "reliance--22fa002"
+  },
+  {
+   "file": "arihantpolymer.in crawl (22 Oct 2026)",
+   "tab": "LDPE film granules",
+   "row": 74,
+   "slug": "j1020fa20-reliance",
+   "listed": "Reliance J1020Fa20 Ldpe Film Grade",
+   "outcome": "imported",
+   "id": "reliance--j1020fa20"
+  },
+  {
+   "file": "arihantpolymer.in crawl (22 Oct 2026)",
+   "tab": "LDPE film granules",
+   "row": 75,
+   "slug": "1020fa20-reliance",
+   "listed": "Reliance 1020Fa20 Low Density Polyethylene Film Grade",
+   "outcome": "imported",
+   "id": "reliance--1020fa20"
+  },
+  {
+   "file": "arihantpolymer.in crawl (22 Oct 2026)",
+   "tab": "LDPE granule",
+   "row": 76,
+   "slug": "2025nn-sabic",
+   "listed": "Sabic Ldpe 2025Nn",
+   "outcome": "imported",
+   "id": "sabic--2025nn"
+  },
+  {
+   "file": "arihantpolymer.in crawl (22 Oct 2026)",
+   "tab": "LDPE lamination extrusion coating granules",
+   "row": 77,
+   "slug": "19n430-ineos",
+   "listed": "19N430 INEOS LDPE Lamination Extrusion Coating Granules",
+   "outcome": "imported",
+   "id": "ineos--19n430"
+  },
+  {
+   "file": "arihantpolymer.in crawl (22 Oct 2026)",
+   "tab": "LDPE lamination extrusion coating granules",
+   "row": 78,
+   "slug": "d777c-scg",
+   "listed": "D777C SCG LDPE Lamination Extrusion Coating Granules",
+   "outcome": "imported",
+   "id": "scg--d777c"
+  },
+  {
+   "file": "arihantpolymer.in crawl (22 Oct 2026)",
+   "tab": "LDPE lamination extrusion coating granules",
+   "row": 79,
+   "slug": "801yy-titan",
+   "listed": "801YY Titan LDPE Lamination Extrusion Coating Granules",
+   "outcome": "imported",
+   "id": "titan--801yy"
+  },
+  {
+   "file": "arihantpolymer.in crawl (22 Oct 2026)",
+   "tab": "LDPE lamination extrusion coating granules",
+   "row": 80,
+   "slug": "e1970-aramco",
+   "listed": "E1970 Aramco LDPE Lamination Extrusion Coating Granules",
+   "outcome": "imported",
+   "id": "aramco--e1970"
+  },
+  {
+   "file": "arihantpolymer.in crawl (22 Oct 2026)",
+   "tab": "LDPE lamination extrusion coating granules",
+   "row": 81,
+   "slug": "1070la17-reliance",
+   "listed": "1070LA17 Reliance LDPE Lamination Extrusion Coating Granules",
+   "outcome": "imported",
+   "id": "reliance--1070la17"
+  },
+  {
+   "file": "arihantpolymer.in crawl (22 Oct 2026)",
+   "tab": "LDPE moulding",
+   "row": 82,
+   "slug": "16ma400-reliance",
+   "listed": "Reliance 16MA400 LDPE FOR INJECTION MOULDING",
+   "outcome": "imported",
+   "id": "reliance--16ma400"
+  },
+  {
+   "file": "arihantpolymer.in crawl (22 Oct 2026)",
+   "tab": "LLDPE drip irrigation extrusion",
+   "row": 83,
+   "slug": "d22s010",
+   "listed": "D22S010 A LLDPE for Drip Irrigation Extrusion Pipe",
+   "outcome": "held",
+   "reason": "no brand"
+  },
+  {
+   "file": "arihantpolymer.in crawl (22 Oct 2026)",
+   "tab": "LLDPE film granules",
+   "row": 84,
+   "slug": "f0120l-hmel",
+   "listed": "HMEL F0120L LLDPE Blown Film",
+   "outcome": "imported",
+   "id": "hmel--f0120l"
+  },
+  {
+   "file": "arihantpolymer.in crawl (22 Oct 2026)",
+   "tab": "LLDPE film granules",
+   "row": 85,
+   "slug": "jf19010-reliance",
+   "listed": "JF19010 Reliance LLDPE Film Granules",
+   "outcome": "imported",
+   "id": "reliance--jf19010"
+  },
+  {
+   "file": "arihantpolymer.in crawl (22 Oct 2026)",
+   "tab": "LLDPE film granules",
+   "row": 86,
+   "slug": "f19010-reliance",
+   "listed": "F19010 Reliance LLDPE Film Granules",
+   "outcome": "imported",
+   "id": "reliance--f19010"
+  },
+  {
+   "file": "arihantpolymer.in crawl (22 Oct 2026)",
+   "tab": "LLDPE film granules",
+   "row": 87,
+   "slug": "f18a010u-gail",
+   "listed": "F18A010U GAIL LLDPE Film Granules",
+   "outcome": "imported",
+   "id": "gail--f18a010u"
+  },
+  {
+   "file": "arihantpolymer.in crawl (22 Oct 2026)",
+   "tab": "LLDPE film granules",
+   "row": 88,
+   "slug": "jf18010-reliance",
+   "listed": "JF18010 Reliance LLDPE Film Granules",
+   "outcome": "imported",
+   "id": "reliance--jf18010"
+  },
+  {
+   "file": "arihantpolymer.in crawl (22 Oct 2026)",
+   "tab": "LLDPE film granules",
+   "row": 89,
+   "slug": "f20s009-gail",
+   "listed": "F20S009 GAIL LLDPE Film Granules",
+   "outcome": "imported",
+   "id": "gail--f20s009"
+  },
+  {
+   "file": "arihantpolymer.in crawl (22 Oct 2026)",
+   "tab": "LLDPE film granules",
+   "row": 90,
+   "slug": "f18s010u-gail",
+   "listed": "F18S010U GAIL LLDPE Film Granules",
+   "outcome": "imported",
+   "id": "gail--f18s010u"
+  },
+  {
+   "file": "arihantpolymer.in crawl (22 Oct 2026)",
+   "tab": "LLDPE film granules",
+   "row": 91,
+   "slug": "jf18020-reliance",
+   "listed": "Reliance JF18020 LLDPE Film Extrusion Grade",
+   "outcome": "imported",
+   "id": "reliance--jf18020"
+  },
+  {
+   "file": "arihantpolymer.in crawl (22 Oct 2026)",
+   "tab": "LLDPE film granules",
+   "row": 92,
+   "slug": "jd22010-reliance",
+   "listed": "JD22010 RELIANCE LLDPE",
+   "outcome": "imported",
+   "id": "reliance--jd22010"
+  },
+  {
+   "file": "arihantpolymer.in crawl (22 Oct 2026)",
+   "tab": "LLDPE film granules",
+   "row": 93,
+   "slug": "jf19020-reliance",
+   "listed": "JF19020 RELIANCE LLDPE",
+   "outcome": "imported",
+   "id": "reliance--jf19020"
+  },
+  {
+   "file": "arihantpolymer.in crawl (22 Oct 2026)",
+   "tab": "LLDPE film granules",
+   "row": 94,
+   "slug": "ll36ra045-reliance",
+   "listed": "LL36RA045 RELIANCE LLDPE",
+   "outcome": "imported",
+   "id": "reliance--ll36ra045"
+  },
+  {
+   "file": "arihantpolymer.in crawl (22 Oct 2026)",
+   "tab": "LLDPE film granules",
+   "row": 95,
+   "slug": "e19010-reliance",
+   "listed": "E19010 RELIANCE LLDPE",
+   "outcome": "imported",
+   "id": "reliance--e19010"
+  },
+  {
+   "file": "arihantpolymer.in crawl (22 Oct 2026)",
+   "tab": "LLDPE film granules",
+   "row": 96,
+   "slug": "f18a020u-gail",
+   "listed": "F18A020U Lldpe Film",
+   "outcome": "imported",
+   "id": "gail--f18a020u"
+  },
+  {
+   "file": "arihantpolymer.in crawl (22 Oct 2026)",
+   "tab": "LLDPE granule",
+   "row": 97,
+   "slug": "500m24a-iocl",
+   "listed": "500M24A IOCL LLDPE Injection Moulding Granules",
+   "outcome": "imported",
+   "id": "iocl--500m24a"
+  },
+  {
+   "file": "arihantpolymer.in crawl (22 Oct 2026)",
+   "tab": "LLDPE granule",
+   "row": 98,
+   "slug": "i26a500u-gail",
+   "listed": "I26A500U Gail LLDPE Granule",
+   "outcome": "imported",
+   "id": "gail--i26a500u"
+  },
+  {
+   "file": "arihantpolymer.in crawl (22 Oct 2026)",
+   "tab": "LLDPE granule",
+   "row": 99,
+   "slug": "r36a050u-gail",
+   "listed": "R36A050U LLDPE for Rotomoulding",
+   "outcome": "imported",
+   "id": "gail--r36a050u"
+  },
+  {
+   "file": "arihantpolymer.in crawl (22 Oct 2026)",
+   "tab": "LLDPE granule",
+   "row": 100,
+   "slug": "m24200-reliance",
+   "listed": "Reliance M24200 LLDPE HIGH FLOW GRADE",
+   "outcome": "imported",
+   "id": "reliance--m24200"
+  },
+  {
+   "file": "arihantpolymer.in crawl (22 Oct 2026)",
+   "tab": "LLDPE granule",
+   "row": 101,
+   "slug": "e24065-reliance",
+   "listed": "Reliance E24065 LLDPE EXTRUSION COATING",
+   "outcome": "imported",
+   "id": "reliance--e24065"
+  },
+  {
+   "file": "arihantpolymer.in crawl (22 Oct 2026)",
+   "tab": "LLDPE granule",
+   "row": 102,
+   "slug": "ll36ra045uv-reliance",
+   "listed": "Reliance LL36RA045UV LLDPE UV ROTOMOULDING APPLICATION",
+   "outcome": "imported",
+   "id": "reliance--ll36ra045uv"
+  },
+  {
+   "file": "arihantpolymer.in crawl (22 Oct 2026)",
+   "tab": "LLDPE granule",
+   "row": 103,
+   "slug": "f18010-reliance",
+   "listed": "F18010 Reliance LLDPE",
+   "outcome": "imported",
+   "id": "reliance--f18010"
+  },
+  {
+   "file": "arihantpolymer.in crawl (22 Oct 2026)",
+   "tab": "LLDPE granule",
+   "row": 104,
+   "slug": "white-lldpe-granule",
+   "listed": "White LLDPE Granule",
+   "outcome": "held",
+   "reason": "no brand and no grade code"
+  },
+  {
+   "file": "arihantpolymer.in crawl (22 Oct 2026)",
+   "tab": "LLDPE granule",
+   "row": 105,
+   "slug": "m26500-reliance",
+   "listed": "M26500 Reliance LLDPE Granule",
+   "outcome": "imported",
+   "id": "reliance--m26500"
+  },
+  {
+   "file": "arihantpolymer.in crawl (22 Oct 2026)",
+   "tab": "LLDPE injection moulding granules",
+   "row": 106,
+   "slug": "m2550-opal",
+   "listed": "M2550 Opal LLDPE Injection Moulding Granules",
+   "outcome": "imported",
+   "id": "opal--m2550"
+  },
+  {
+   "file": "arihantpolymer.in crawl (22 Oct 2026)",
+   "tab": "LLDPE injection moulding granules",
+   "row": 107,
+   "slug": "m26500-reliance-2",
+   "listed": "M26500 Reliance LLDPE Injection Moulding Granules",
+   "outcome": "merged",
+   "into": "m26500-reliance",
+   "reason": "same brand + grade as m26500-reliance"
+  },
+  {
+   "file": "arihantpolymer.in crawl (22 Oct 2026)",
+   "tab": "LLDPE injection moulding granules",
+   "row": 108,
+   "slug": "i26a500u-gail-2",
+   "listed": "I26A500U Gail LLDPE Injection Moulding Granules",
+   "outcome": "merged",
+   "into": "i26a500u-gail",
+   "reason": "same brand + grade as i26a500u-gail"
+  },
+  {
+   "file": "arihantpolymer.in crawl (22 Oct 2026)",
+   "tab": "LLDPE injection moulding granules",
+   "row": 109,
+   "slug": "m24200-reliance-2",
+   "listed": "M24200 RELIANCE LLDPE",
+   "outcome": "merged",
+   "into": "m24200-reliance",
+   "reason": "same brand + grade as m24200-reliance"
+  },
+  {
+   "file": "arihantpolymer.in crawl (22 Oct 2026)",
+   "tab": "LLDPE polymer",
+   "row": 110,
+   "slug": "f2001s-opal",
+   "listed": "F2001S OPAL LLDPE Film Granules",
+   "outcome": "imported",
+   "id": "opal--f2001s"
+  },
+  {
+   "file": "arihantpolymer.in crawl (22 Oct 2026)",
+   "tab": "Monolayer blown film plant",
+   "row": 111,
+   "slug": "f46003e-reliance-2",
+   "listed": "RELIANCE HDPE BLOW F46003E",
+   "outcome": "merged",
+   "into": "f46003e-reliance",
+   "reason": "same brand + grade as f46003e-reliance"
+  },
+  {
+   "file": "arihantpolymer.in crawl (22 Oct 2026)",
+   "tab": "PET resin",
+   "row": 112,
+   "slug": "801-wankai",
+   "listed": "Wankai Pet Resin Wk 801",
+   "outcome": "imported",
+   "id": "wankai--801"
+  },
+  {
+   "file": "arihantpolymer.in crawl (22 Oct 2026)",
+   "tab": "PET resin",
+   "row": 113,
+   "slug": "n1-indorama",
+   "listed": "Indorama Pet 0.8 Iv Ramapet N1",
+   "outcome": "imported",
+   "id": "indorama--n1"
+  },
+  {
+   "file": "arihantpolymer.in crawl (22 Oct 2026)",
+   "tab": "PET resin",
+   "row": 114,
+   "slug": "s1-indorama",
+   "listed": "Indorama Ramapet S1",
+   "outcome": "imported",
+   "id": "indorama--s1"
+  },
+  {
+   "file": "arihantpolymer.in crawl (22 Oct 2026)",
+   "tab": "PET resin",
+   "row": 115,
+   "slug": "0-80-iv-billion-pet-resin",
+   "listed": "0.80 Iv Billion Pet Resin",
+   "outcome": "held",
+   "reason": "no brand and no grade code"
+  },
+  {
+   "file": "arihantpolymer.in crawl (22 Oct 2026)",
+   "tab": "PET resin",
+   "row": 116,
+   "slug": "wk-881-wankai",
+   "listed": "Wankai Wk-881",
+   "outcome": "imported",
+   "id": "wankai--wk-881"
+  },
+  {
+   "file": "arihantpolymer.in crawl (22 Oct 2026)",
+   "tab": "Pipe fitting",
+   "row": 117,
+   "slug": "mn70",
+   "listed": "Ppr Mn70 Pp Random Copolymer",
+   "outcome": "held",
+   "reason": "no brand"
+  },
+  {
+   "file": "arihantpolymer.in crawl (22 Oct 2026)",
+   "tab": "Plastic granule",
+   "row": 118,
+   "slug": "h350ec-reliance",
+   "listed": "Reliance H350EC Homopolymer",
+   "outcome": "imported",
+   "id": "reliance--h350ec"
+  },
+  {
+   "file": "arihantpolymer.in crawl (22 Oct 2026)",
+   "tab": "Plastic granule",
+   "row": 119,
+   "slug": "nsy114g-nsrp",
+   "listed": "NSY114G NSRP PP Raffia Granules",
+   "outcome": "imported",
+   "id": "nsrp--nsy114g"
+  },
+  {
+   "file": "arihantpolymer.in crawl (22 Oct 2026)",
+   "tab": "Plastic granule",
+   "row": 120,
+   "slug": "mh13a-opal",
+   "listed": "Opal Pp Mh13A Injection Moulding Granules",
+   "outcome": "imported",
+   "id": "opal--mh13a"
+  },
+  {
+   "file": "arihantpolymer.in crawl (22 Oct 2026)",
+   "tab": "Plastic granule",
+   "row": 121,
+   "slug": "white-plastic-granules",
+   "listed": "White Plastic Granules",
+   "outcome": "held",
+   "reason": "no brand and no grade code"
+  },
+  {
+   "file": "arihantpolymer.in crawl (22 Oct 2026)",
+   "tab": "Plastic granule",
+   "row": 122,
+   "slug": "6102-exxonmobil",
+   "listed": "Exxonmobil Vistamaxx 6102 Performance Polymer",
+   "outcome": "imported",
+   "id": "exxonmobil--6102"
+  },
+  {
+   "file": "arihantpolymer.in crawl (22 Oct 2026)",
+   "tab": "Plastic granule",
+   "row": 123,
+   "slug": "6202-exxonmobil",
+   "listed": "Exxonmobil Vistamaxx 6202 Performance Polymer",
+   "outcome": "imported",
+   "id": "exxonmobil--6202"
+  },
+  {
+   "file": "arihantpolymer.in crawl (22 Oct 2026)",
+   "tab": "Polycarbonate granules",
+   "row": 124,
+   "slug": "white-polycarbonate-granules",
+   "listed": "White Polycarbonate Granules",
+   "outcome": "held",
+   "reason": "no brand and no grade code"
+  },
+  {
+   "file": "arihantpolymer.in crawl (22 Oct 2026)",
+   "tab": "Polycarbonate virgin granule",
+   "row": 125,
+   "slug": "polycarbonate-virgin-granule-makrolon",
+   "listed": "Polycarbonate Virgin Granule",
+   "outcome": "held",
+   "reason": "no grade code (generic listing)"
+  },
+  {
+   "file": "arihantpolymer.in crawl (22 Oct 2026)",
+   "tab": "Polypropylene homopolymer",
+   "row": 126,
+   "slug": "t03nr-hmel",
+   "listed": "HMEL T03Nr Polypropylene Homopolymer Thermoforming",
+   "outcome": "imported",
+   "id": "hmel--t03nr"
+  },
+  {
+   "file": "arihantpolymer.in crawl (22 Oct 2026)",
+   "tab": "Polypropylene homopolymer",
+   "row": 127,
+   "slug": "hp2106n-luban",
+   "listed": "Luban HP2106N Polypropylene Homopolymer Granules",
+   "outcome": "imported",
+   "id": "luban--hp2106n"
+  },
+  {
+   "file": "arihantpolymer.in crawl (22 Oct 2026)",
+   "tab": "Polypropylene homopolymer",
+   "row": 128,
+   "slug": "h350fg-reliance",
+   "listed": "Reliance H350FG POLYPROPLENE HOMOPOLYMER",
+   "outcome": "imported",
+   "id": "reliance--h350fg"
+  },
+  {
+   "file": "arihantpolymer.in crawl (22 Oct 2026)",
+   "tab": "Polypropylene homopolymer",
+   "row": 129,
+   "slug": "h200ma-reliance",
+   "listed": "Reliance H200ma Homopolymer For Injection Molded",
+   "outcome": "imported",
+   "id": "reliance--h200ma"
+  },
+  {
+   "file": "arihantpolymer.in crawl (22 Oct 2026)",
+   "tab": "Polypropylene homopolymer",
+   "row": 130,
+   "slug": "168mo-borouge",
+   "listed": "Borouge 168MO POLYPROPYLENE HOMOPOLYMER FOR INJECTION MOULDING",
+   "outcome": "imported",
+   "id": "borouge--168mo"
+  },
+  {
+   "file": "arihantpolymer.in crawl (22 Oct 2026)",
+   "tab": "Polypropylene homopolymer",
+   "row": 131,
+   "slug": "125mo-borouge",
+   "listed": "Borouge 125MO POLYPROPYLENE HOMOPOLYMER FOR INJECTION MOULDING",
+   "outcome": "imported",
+   "id": "borouge--125mo"
+  },
+  {
+   "file": "arihantpolymer.in crawl (22 Oct 2026)",
+   "tab": "Polypropylene homopolymer",
+   "row": 132,
+   "slug": "hp500n-lyondellbasell",
+   "listed": "Basell HP500N Polypropylene Homopolymer",
+   "outcome": "imported",
+   "id": "lyondellbasell--hp500n"
+  },
+  {
+   "file": "arihantpolymer.in crawl (22 Oct 2026)",
+   "tab": "Polypropylene homopolymer",
+   "row": 133,
+   "slug": "hp2100n-luban",
+   "listed": "Luban HP2100N Polypropylene Homopolymer",
+   "outcome": "imported",
+   "id": "luban--hp2100n"
+  },
+  {
+   "file": "arihantpolymer.in crawl (22 Oct 2026)",
+   "tab": "Polystyrene granules",
+   "row": 134,
+   "slug": "sh03-supreme",
+   "listed": "Supreme HIPS Injection Molding 10 MFI SH03",
+   "outcome": "imported",
+   "id": "supreme--sh03"
+  },
+  {
+   "file": "arihantpolymer.in crawl (22 Oct 2026)",
+   "tab": "Polystyrene granules",
+   "row": 135,
+   "slug": "sh300-supreme",
+   "listed": "Supreme SH300 HIPS (High Impact Polystyrene)",
+   "outcome": "imported",
+   "id": "supreme--sh300"
+  },
+  {
+   "file": "arihantpolymer.in crawl (22 Oct 2026)",
+   "tab": "Polystyrene granules",
+   "row": 136,
+   "slug": "sh450-supreme",
+   "listed": "Supreme SH450 HIPS (High Impact Polystyrene)",
+   "outcome": "imported",
+   "id": "supreme--sh450"
+  },
+  {
+   "file": "arihantpolymer.in crawl (22 Oct 2026)",
+   "tab": "Polystyrene granules",
+   "row": 137,
+   "slug": "white-hips-plastic-granules-supreme",
+   "listed": "White Hips Plastic Granules",
+   "outcome": "held",
+   "reason": "no grade code (generic listing)"
+  },
+  {
+   "file": "arihantpolymer.in crawl (22 Oct 2026)",
+   "tab": "PP granules",
+   "row": 138,
+   "slug": "bd265mo-borouge",
+   "listed": "Borouge BD265MO 7MFI POLYPROPYLENE COPOLYMER FOR INJECTION MOULDING",
+   "outcome": "imported",
+   "id": "borouge--bd265mo"
+  },
+  {
+   "file": "arihantpolymer.in crawl (22 Oct 2026)",
+   "tab": "PP granules",
+   "row": 139,
+   "slug": "cm08nr-hmel",
+   "listed": "HMEL CM08NR PP Impact Copolymer",
+   "outcome": "imported",
+   "id": "hmel--cm08nr"
+  },
+  {
+   "file": "arihantpolymer.in crawl (22 Oct 2026)",
+   "tab": "PP granules",
+   "row": 140,
+   "slug": "2120-propel",
+   "listed": "2120 MC Propel PP Random Granule",
+   "outcome": "imported",
+   "id": "propel--2120"
+  },
+  {
+   "file": "arihantpolymer.in crawl (22 Oct 2026)",
+   "tab": "PP granules",
+   "row": 141,
+   "slug": "m12rr-hmel",
+   "listed": "M12RR PP Homopolymer Granule",
+   "outcome": "imported",
+   "id": "hmel--m12rr"
+  },
+  {
+   "file": "arihantpolymer.in crawl (22 Oct 2026)",
+   "tab": "PP granules",
+   "row": 142,
+   "slug": "hr003-mangpol",
+   "listed": "HR003 Mangpol PP Granule",
+   "outcome": "imported",
+   "id": "mangpol--hr003"
+  },
+  {
+   "file": "arihantpolymer.in crawl (22 Oct 2026)",
+   "tab": "PP granules",
+   "row": 143,
+   "slug": "6502-exxonmobil",
+   "listed": "Exxonmobil Vistamaxx 6502 Performance Polymer",
+   "outcome": "imported",
+   "id": "exxonmobil--6502"
+  },
+  {
+   "file": "arihantpolymer.in crawl (22 Oct 2026)",
+   "tab": "PP granules",
+   "row": 144,
+   "slug": "am120n-reliance",
+   "listed": "Reliance AM120N HOMOPOLYMER",
+   "outcome": "imported",
+   "id": "reliance--am120n"
+  },
+  {
+   "file": "arihantpolymer.in crawl (22 Oct 2026)",
+   "tab": "PP granules",
+   "row": 145,
+   "slug": "650n-reliance",
+   "listed": "Reliance Am 650n Homopolymer",
+   "outcome": "imported",
+   "id": "reliance--650n"
+  },
+  {
+   "file": "arihantpolymer.in crawl (22 Oct 2026)",
+   "tab": "PP granules",
+   "row": 146,
+   "slug": "h080ey-reliance",
+   "listed": "Reliance H080EY Homopolymer",
+   "outcome": "imported",
+   "id": "reliance--h080ey"
+  },
+  {
+   "file": "arihantpolymer.in crawl (22 Oct 2026)",
+   "tab": "PP granules",
+   "row": 147,
+   "slug": "white-natural-pp-granule",
+   "listed": "White Natural PP Granule",
+   "outcome": "held",
+   "reason": "no brand and no grade code"
+  },
+  {
+   "file": "arihantpolymer.in crawl (22 Oct 2026)",
+   "tab": "PP granules",
+   "row": 148,
+   "slug": "r103",
+   "listed": "R103 PP Homopolymer Granule",
+   "outcome": "held",
+   "reason": "no brand"
+  },
+  {
+   "file": "arihantpolymer.in crawl (22 Oct 2026)",
+   "tab": "PP granules",
+   "row": 149,
+   "slug": "pp-virgin-granules",
+   "listed": "PP Virgin Granules",
+   "outcome": "held",
+   "reason": "no brand and no grade code"
+  },
+  {
+   "file": "arihantpolymer.in crawl (22 Oct 2026)",
+   "tab": "PP granules",
+   "row": 150,
+   "slug": "m12rr-hmel-2",
+   "listed": "M12RR Polypropylene Homopolymer",
+   "outcome": "merged",
+   "into": "m12rr-hmel",
+   "reason": "same brand + grade as m12rr-hmel"
+  },
+  {
+   "file": "arihantpolymer.in crawl (22 Oct 2026)",
+   "tab": "PP injection moulding granules",
+   "row": 151,
+   "slug": "h200mk-reliance",
+   "listed": "H200mk Homopolymer Injection Moulded Granules",
+   "outcome": "imported",
+   "id": "reliance--h200mk"
+  },
+  {
+   "file": "arihantpolymer.in crawl (22 Oct 2026)",
+   "tab": "PP injection moulding granules",
+   "row": 152,
+   "slug": "h120ig-nayara",
+   "listed": "Nayara H120IG POLYPROPYLENE HOMOPOLYMER FOR INJECTION MOULDING",
+   "outcome": "imported",
+   "id": "nayara--h120ig"
+  },
+  {
+   "file": "arihantpolymer.in crawl (22 Oct 2026)",
+   "tab": "PP injection moulding granules",
+   "row": 153,
+   "slug": "1110mas-iocl",
+   "listed": "1110MAS IOCL PP Injection Moulding Granule",
+   "outcome": "imported",
+   "id": "iocl--1110mas"
+  },
+  {
+   "file": "arihantpolymer.in crawl (22 Oct 2026)",
+   "tab": "PP injection moulding granules",
+   "row": 154,
+   "slug": "he125mo-borouge",
+   "listed": "HE125MO Borouge PP Injection Moulding Granule",
+   "outcome": "imported",
+   "id": "borouge--he125mo"
+  },
+  {
+   "file": "arihantpolymer.in crawl (22 Oct 2026)",
+   "tab": "PP injection moulding granules",
+   "row": 155,
+   "slug": "h110-reliance",
+   "listed": "H110 MA Reliance PP Injection Moulding Granule",
+   "outcome": "imported",
+   "id": "reliance--h110"
+  },
+  {
+   "file": "arihantpolymer.in crawl (22 Oct 2026)",
+   "tab": "PP injection moulding granules",
+   "row": 156,
+   "slug": "hp500n-lyondellbasell-2",
+   "listed": "HP500N Lyondell Basell PP Injection Moulding Granules",
+   "outcome": "merged",
+   "into": "hp500n-lyondellbasell",
+   "reason": "same brand + grade as hp500n-lyondellbasell"
+  },
+  {
+   "file": "arihantpolymer.in crawl (22 Oct 2026)",
+   "tab": "PP injection moulding granules",
+   "row": 157,
+   "slug": "1110mg-iocl",
+   "listed": "1110MG IOCL PP Injection Moulding Granule",
+   "outcome": "imported",
+   "id": "iocl--1110mg"
+  },
+  {
+   "file": "arihantpolymer.in crawl (22 Oct 2026)",
+   "tab": "PP injection moulding granules",
+   "row": 158,
+   "slug": "1304e3-exxonmobil",
+   "listed": "1304E3 Exxon Mobil PP Injection Moulding Granule",
+   "outcome": "imported",
+   "id": "exxonmobil--1304e3"
+  },
+  {
+   "file": "arihantpolymer.in crawl (22 Oct 2026)",
+   "tab": "PP injection moulding granules",
+   "row": 159,
+   "slug": "h110-reliance-2",
+   "listed": "H110 Mas Reliance PP Injection Moulding Granule",
+   "outcome": "merged",
+   "into": "h110-reliance",
+   "reason": "same brand + grade as h110-reliance"
+  },
+  {
+   "file": "arihantpolymer.in crawl (22 Oct 2026)",
+   "tab": "PP injection moulding granules",
+   "row": 160,
+   "slug": "h050mn-reliance",
+   "listed": "Reliance H050MN PP THERMOFORMED AND INJECTION MOLDED PRODUCTS",
+   "outcome": "imported",
+   "id": "reliance--h050mn"
+  },
+  {
+   "file": "arihantpolymer.in crawl (22 Oct 2026)",
+   "tab": "PP injection moulding granules",
+   "row": 161,
+   "slug": "uhf-reliance-pp-injection-moulding-granules-reliance",
+   "listed": "UHF Reliance PP Injection Moulding Granules",
+   "outcome": "held",
+   "reason": "no grade code (generic listing)"
+  },
+  {
+   "file": "arihantpolymer.in crawl (22 Oct 2026)",
+   "tab": "PP injection moulding granules",
+   "row": 162,
+   "slug": "upph-opal-pp-injection-moulding-granules-opal",
+   "listed": "UPPH Opal PP Injection Moulding Granules",
+   "outcome": "held",
+   "reason": "no grade code (generic listing)"
+  },
+  {
+   "file": "arihantpolymer.in crawl (22 Oct 2026)",
+   "tab": "PP injection moulding granules",
+   "row": 163,
+   "slug": "m12rr-hmel-3",
+   "listed": "M12RR HMEL PP Injection Moulding Granule",
+   "outcome": "merged",
+   "into": "m12rr-hmel",
+   "reason": "same brand + grade as m12rr-hmel"
+  },
+  {
+   "file": "arihantpolymer.in crawl (22 Oct 2026)",
+   "tab": "PP injection moulding granules",
+   "row": 164,
+   "slug": "hm012n-mrpl",
+   "listed": "Mrpl HM012N PP Injection Moulding Granule",
+   "outcome": "imported",
+   "id": "mrpl--hm012n"
+  },
+  {
+   "file": "arihantpolymer.in crawl (22 Oct 2026)",
+   "tab": "PP injection moulding granules",
+   "row": 165,
+   "slug": "mh13-opal",
+   "listed": "MH13 Opal PP Injection Moulding Granule",
+   "outcome": "imported",
+   "id": "opal--mh13"
+  },
+  {
+   "file": "arihantpolymer.in crawl (22 Oct 2026)",
+   "tab": "PP injection moulding granules",
+   "row": 166,
+   "slug": "ogh-hmel-pp-injection-moulding-granules-hmel",
+   "listed": "OGH HMEL PP Injection Moulding Granules",
+   "outcome": "held",
+   "reason": "no grade code (generic listing)"
+  },
+  {
+   "file": "arihantpolymer.in crawl (22 Oct 2026)",
+   "tab": "PP polymer",
+   "row": 167,
+   "slug": "be961mo-borouge",
+   "listed": "Borouge BE961MO 12MFI POLYPROPYLENE COPOLYMER FOR INJECTION MOULDING",
+   "outcome": "imported",
+   "id": "borouge--be961mo"
+  },
+  {
+   "file": "arihantpolymer.in crawl (22 Oct 2026)",
+   "tab": "PP polymer",
+   "row": 168,
+   "slug": "bh975mo-borouge",
+   "listed": "Borouge BH975MO 38MFI POLYPROPYLENE COPOLYMER FOR INJECTION MOULDING",
+   "outcome": "imported",
+   "id": "borouge--bh975mo"
+  },
+  {
+   "file": "arihantpolymer.in crawl (22 Oct 2026)",
+   "tab": "PP polymer",
+   "row": 169,
+   "slug": "bj368mo-borouge",
+   "listed": "Borouge BJ368MO 70MFI POLYPROPYLENE COPOLYMER FOR INJECTION MOULDING",
+   "outcome": "imported",
+   "id": "borouge--bj368mo"
+  },
+  {
+   "file": "arihantpolymer.in crawl (22 Oct 2026)",
+   "tab": "PP polymer",
+   "row": 170,
+   "slug": "bd950mo-borouge",
+   "listed": "Borouge BD950MO 7MFI POLYPROPYLENE COPOLYMER FOR INJECTION MOULDING",
+   "outcome": "imported",
+   "id": "borouge--bd950mo"
+  },
+  {
+   "file": "arihantpolymer.in crawl (22 Oct 2026)",
+   "tab": "PP polymer",
+   "row": 171,
+   "slug": "222np-borouge",
+   "listed": "HOE 222NP 12MFI BOROUGE PP MOULDING",
+   "outcome": "imported",
+   "id": "borouge--222np"
+  },
+  {
+   "file": "arihantpolymer.in crawl (22 Oct 2026)",
+   "tab": "PP raffia granules",
+   "row": 172,
+   "slug": "h030sg-reliance",
+   "listed": "H030SG Reliance PP Raffia Granules",
+   "outcome": "imported",
+   "id": "reliance--h030sg"
+  },
+  {
+   "file": "arihantpolymer.in crawl (22 Oct 2026)",
+   "tab": "PP raffia granules",
+   "row": 173,
+   "slug": "hp456j-lyondellbasell",
+   "listed": "Moplen HP456J Lyondell Basell PP Raffia Granules",
+   "outcome": "imported",
+   "id": "lyondellbasell--hp456j"
+  },
+  {
+   "file": "arihantpolymer.in crawl (22 Oct 2026)",
+   "tab": "PP raffia granules",
+   "row": 174,
+   "slug": "h1030-tasnee",
+   "listed": "H1030 Tasnee PP Raffia Granules",
+   "outcome": "imported",
+   "id": "tasnee--h1030"
+  },
+  {
+   "file": "arihantpolymer.in crawl (22 Oct 2026)",
+   "tab": "PP raffia granules",
+   "row": 175,
+   "slug": "rh03-opal",
+   "listed": "RH03 OPAL PP Raffia Granules",
+   "outcome": "imported",
+   "id": "opal--rh03"
+  },
+  {
+   "file": "arihantpolymer.in crawl (22 Oct 2026)",
+   "tab": "PP raffia granules",
+   "row": 176,
+   "slug": "r03rr-hmel",
+   "listed": "R03RR HMEL PP Raffia Granules",
+   "outcome": "imported",
+   "id": "hmel--r03rr"
+  },
+  {
+   "file": "arihantpolymer.in crawl (22 Oct 2026)",
+   "tab": "PP raffia granules",
+   "row": 177,
+   "slug": "hr003-mrpl",
+   "listed": "HR003 MRPL PP Raffia Granules",
+   "outcome": "imported",
+   "id": "mrpl--hr003"
+  },
+  {
+   "file": "arihantpolymer.in crawl (22 Oct 2026)",
+   "tab": "PP raffia granules",
+   "row": 178,
+   "slug": "hp30g-aramco",
+   "listed": "HP30G Aramco PP Raffia Granules",
+   "outcome": "imported",
+   "id": "aramco--hp30g"
+  },
+  {
+   "file": "arihantpolymer.in crawl (22 Oct 2026)",
+   "tab": "PP raffia granules",
+   "row": 179,
+   "slug": "hgx030sp-marlex",
+   "listed": "HGX030SP Marlex PP Raffia Granules",
+   "outcome": "imported",
+   "id": "marlex--hgx030sp"
+  },
+  {
+   "file": "arihantpolymer.in crawl (22 Oct 2026)",
+   "tab": "PP raffia granules",
+   "row": 180,
+   "slug": "hgx030sp-marlex-2",
+   "listed": "Marlex HGX030SP Polypropylene Homopolymer Raffia Grade",
+   "outcome": "merged",
+   "into": "hgx030sp-marlex",
+   "reason": "same brand + grade as hgx030sp-marlex"
+  },
+  {
+   "file": "arihantpolymer.in crawl (22 Oct 2026)",
+   "tab": "PP raffia granules",
+   "row": 181,
+   "slug": "1102k-advanced",
+   "listed": "Advanced PP 1102K Polypropylene Homopolymer Raffia Grade",
+   "outcome": "imported",
+   "id": "advanced--1102k"
+  },
+  {
+   "file": "arihantpolymer.in crawl (22 Oct 2026)",
+   "tab": "PP raffia granules",
+   "row": 182,
+   "slug": "1030rg-iocl",
+   "listed": "1030RG IOCL PP Raffia Granules",
+   "outcome": "imported",
+   "id": "iocl--1030rg"
+  },
+  {
+   "file": "arihantpolymer.in crawl (22 Oct 2026)",
+   "tab": "PP random copolymer injection moulding granules",
+   "row": 183,
+   "slug": "bf970mo-borouge",
+   "listed": "Borouge BF970MO 20MFI POLYPROPYLENE COPOLYMER FOR INJECTION MOULDING",
+   "outcome": "imported",
+   "id": "borouge--bf970mo"
+  },
+  {
+   "file": "arihantpolymer.in crawl (22 Oct 2026)",
+   "tab": "PP random copolymer injection moulding granules",
+   "row": 184,
+   "slug": "sr20nc-reliance",
+   "listed": "SR20NC Reliance PP Random Copolymer Blow Moulding Granules",
+   "outcome": "imported",
+   "id": "reliance--sr20nc"
+  },
+  {
+   "file": "arihantpolymer.in crawl (22 Oct 2026)",
+   "tab": "PP random copolymer injection moulding granules",
+   "row": 185,
+   "slug": "srm100nc-reliance",
+   "listed": "SRM100NC Reliance PP Random Copolymer Injection Moulding Granules",
+   "outcome": "imported",
+   "id": "reliance--srm100nc"
+  },
+  {
+   "file": "arihantpolymer.in crawl (22 Oct 2026)",
+   "tab": "PP random copolymer injection moulding granules",
+   "row": 186,
+   "slug": "hm012ct-mrpl",
+   "listed": "HM012CT MRPL PP Random Copolymer Injection Moulding Granules",
+   "outcome": "imported",
+   "id": "mrpl--hm012ct"
+  },
+  {
+   "file": "arihantpolymer.in crawl (22 Oct 2026)",
+   "tab": "PP random copolymer injection moulding granules",
+   "row": 187,
+   "slug": "srm250nc-reliance",
+   "listed": "SRM250NC Reliance PP Random Copolymer Injection Moulding Granules",
+   "outcome": "imported",
+   "id": "reliance--srm250nc"
+  },
+  {
+   "file": "arihantpolymer.in crawl (22 Oct 2026)",
+   "tab": "PP random copolymer injection moulding granules",
+   "row": 188,
+   "slug": "re425mo-borouge",
+   "listed": "Borouge Pp Random RE425MO",
+   "outcome": "imported",
+   "id": "borouge--re425mo"
+  },
+  {
+   "file": "arihantpolymer.in crawl (22 Oct 2026)",
+   "tab": "PP random copolymer injection moulding granules",
+   "row": 189,
+   "slug": "2120mc-iocl",
+   "listed": "2120MC IOCL PP Random Copolymer Injection Moulding Granules",
+   "outcome": "imported",
+   "id": "iocl--2120mc"
+  },
+  {
+   "file": "arihantpolymer.in crawl (22 Oct 2026)",
+   "tab": "PP random copolymer injection moulding granules",
+   "row": 190,
+   "slug": "rg568mo-borouge",
+   "listed": "Borouge Pp Random RG568MO",
+   "outcome": "imported",
+   "id": "borouge--rg568mo"
+  },
+  {
+   "file": "arihantpolymer.in crawl (22 Oct 2026)",
+   "tab": "PP random copolymer injection moulding granules",
+   "row": 191,
+   "slug": "re420mo-borouge",
+   "listed": "Borouge Pp Random 13 Mfi Re420MO",
+   "outcome": "imported",
+   "id": "borouge--re420mo"
+  },
+  {
+   "file": "arihantpolymer.in crawl (22 Oct 2026)",
+   "tab": "PP random copolymer injection moulding granules",
+   "row": 192,
+   "slug": "rh668mo-borouge",
+   "listed": "Borouge RH668MO PP RANDOM COPOLYMER FOR INJECTION MOULDING",
+   "outcome": "imported",
+   "id": "borouge--rh668mo"
+  },
+  {
+   "file": "arihantpolymer.in crawl (22 Oct 2026)",
+   "tab": "PP random copolymer injection moulding granules",
+   "row": 193,
+   "slug": "rj768mo-borouge",
+   "listed": "Borouge RJ768MO PP RANDOM COPOLYMER FOR INJECTION MOULDING",
+   "outcome": "imported",
+   "id": "borouge--rj768mo"
+  },
+  {
+   "file": "arihantpolymer.in crawl (22 Oct 2026)",
+   "tab": "PP random copolymer injection moulding granules",
+   "row": 194,
+   "slug": "670k-sabic",
+   "listed": "Sabic 670K PP Random copolymer for Injection Molding",
+   "outcome": "imported",
+   "id": "sabic--670k"
+  },
+  {
+   "file": "arihantpolymer.in crawl (22 Oct 2026)",
+   "tab": "PP random copolymer injection moulding granules",
+   "row": 195,
+   "slug": "rm12cr-hmel",
+   "listed": "HMEL RM12CR PP Random Copolymer",
+   "outcome": "imported",
+   "id": "hmel--rm12cr"
+  },
+  {
+   "file": "arihantpolymer.in crawl (22 Oct 2026)",
+   "tab": "PP random copolymer injection moulding granules",
+   "row": 196,
+   "slug": "rm30cr-hmel",
+   "listed": "HMEL RM30CR PP Random Copolymer",
+   "outcome": "imported",
+   "id": "hmel--rm30cr"
+  },
+  {
+   "file": "arihantpolymer.in crawl (22 Oct 2026)",
+   "tab": "PP random copolymer injection moulding granules",
+   "row": 197,
+   "slug": "srm100nc-reliance-2",
+   "listed": "Pp Random Reliance Srm100nc Granules",
+   "outcome": "merged",
+   "into": "srm100nc-reliance",
+   "reason": "same brand + grade as srm100nc-reliance"
+  },
+  {
+   "file": "arihantpolymer.in crawl (22 Oct 2026)",
+   "tab": "PP random copolymer injection moulding granules",
+   "row": 198,
+   "slug": "srx100nc-reliance",
+   "listed": "SRX100NC Reliance PP Random Copolymer Injection Moulding Granules",
+   "outcome": "imported",
+   "id": "reliance--srx100nc"
+  },
+  {
+   "file": "arihantpolymer.in crawl (22 Oct 2026)",
+   "tab": "PP TQ film granules",
+   "row": 199,
+   "slug": "h100ey-reliance",
+   "listed": "H100EY Reliance PP TQ Film Granules",
+   "outcome": "imported",
+   "id": "reliance--h100ey"
+  },
+  {
+   "file": "arihantpolymer.in crawl (22 Oct 2026)",
+   "tab": "PP TQ film granules",
+   "row": 200,
+   "slug": "f10sr-hmel",
+   "listed": "HMEL F10Sr Polypropylene Homopolymer PP TQ Films",
+   "outcome": "imported",
+   "id": "hmel--f10sr"
+  },
+  {
+   "file": "arihantpolymer.in crawl (22 Oct 2026)",
+   "tab": "PP TQ film granules",
+   "row": 201,
+   "slug": "1100n-advanced",
+   "listed": "Advanced PP 1100N Propylene Homopolymer",
+   "outcome": "imported",
+   "id": "advanced--1100n"
+  },
+  {
+   "file": "arihantpolymer.in crawl (22 Oct 2026)",
+   "tab": "PP TQ film granules",
+   "row": 202,
+   "slug": "1100fs-iocl",
+   "listed": "1100FS IOCL PP TQ Film Granules",
+   "outcome": "imported",
+   "id": "iocl--1100fs"
+  },
+  {
+   "file": "arihantpolymer.in crawl (22 Oct 2026)",
+   "tab": "PP TQ film granules",
+   "row": 203,
+   "slug": "fh10s-opal",
+   "listed": "FH10S OPAL PP TQ Film Granules",
+   "outcome": "imported",
+   "id": "opal--fh10s"
+  },
+  {
+   "file": "arihantpolymer.in crawl (22 Oct 2026)",
+   "tab": "PP TQ film granules",
+   "row": 204,
+   "slug": "hd631cf-borouge",
+   "listed": "HD631CF Borouge PP TQ Film Granules",
+   "outcome": "imported",
+   "id": "borouge--hd631cf"
+  },
+  {
+   "file": "arihantpolymer.in crawl (22 Oct 2026)",
+   "tab": "PP TQ film granules",
+   "row": 205,
+   "slug": "hf010-mrpl",
+   "listed": "HF010 MRPL PP TQ Film Granules",
+   "outcome": "imported",
+   "id": "mrpl--hf010"
+  },
+  {
+   "file": "arihantpolymer.in crawl (22 Oct 2026)",
+   "tab": "PPCP impact copolymer injection moulding granules",
+   "row": 206,
+   "slug": "mi3530-reliance",
+   "listed": "MI3530 Reliance PP Impact Copolymer Injection Moulding Granules",
+   "outcome": "imported",
+   "id": "reliance--mi3530"
+  },
+  {
+   "file": "arihantpolymer.in crawl (22 Oct 2026)",
+   "tab": "PPCP impact copolymer injection moulding granules",
+   "row": 207,
+   "slug": "b120ma-reliance",
+   "listed": "B120MA Reliance 12MFI PP Impact Copolymer Injection Moulding Granules",
+   "outcome": "imported",
+   "id": "reliance--b120ma"
+  },
+  {
+   "file": "arihantpolymer.in crawl (22 Oct 2026)",
+   "tab": "PPCP impact copolymer injection moulding granules",
+   "row": 208,
+   "slug": "b030mg-reliance",
+   "listed": "B030MG Reliance 3.3MFI PP Impact Copolymer Injection Moulding Granules",
+   "outcome": "imported",
+   "id": "reliance--b030mg"
+  },
+  {
+   "file": "arihantpolymer.in crawl (22 Oct 2026)",
+   "tab": "PPCP impact copolymer injection moulding granules",
+   "row": 209,
+   "slug": "c080mt-reliance",
+   "listed": "Reliance C080mt Impact Copolymer",
+   "outcome": "imported",
+   "id": "reliance--c080mt"
+  },
+  {
+   "file": "arihantpolymer.in crawl (22 Oct 2026)",
+   "tab": "PPCP impact copolymer injection moulding granules",
+   "row": 210,
+   "slug": "ep332l-lyondellbasell",
+   "listed": "Basell EP332L 7MFI Polypropylene Impact Copolymer",
+   "outcome": "imported",
+   "id": "lyondellbasell--ep332l"
+  },
+  {
+   "file": "arihantpolymer.in crawl (22 Oct 2026)",
+   "tab": "PPCP impact copolymer injection moulding granules",
+   "row": 211,
+   "slug": "ep332k-lyondellbasell",
+   "listed": "Basell EP332K 5MFI Polypropylene Impact Copolymer",
+   "outcome": "imported",
+   "id": "lyondellbasell--ep332k"
+  },
+  {
+   "file": "arihantpolymer.in crawl (22 Oct 2026)",
+   "tab": "PPCP impact copolymer injection moulding granules",
+   "row": 212,
+   "slug": "37mk10-sabic",
+   "listed": "Sabic 37MK10 9MFi PP IMPACT COPOLYMER",
+   "outcome": "imported",
+   "id": "sabic--37mk10"
+  },
+  {
+   "file": "arihantpolymer.in crawl (22 Oct 2026)",
+   "tab": "PPCP impact copolymer injection moulding granules",
+   "row": 213,
+   "slug": "3120ma-iocl",
+   "listed": "IOCL 3120MA 12MFI Polypropylene Impact Copolymer",
+   "outcome": "imported",
+   "id": "iocl--3120ma"
+  },
+  {
+   "file": "arihantpolymer.in crawl (22 Oct 2026)",
+   "tab": "PPCP impact copolymer injection moulding granules",
+   "row": 214,
+   "slug": "ep548s-lyondellbasell",
+   "listed": "Basell EP548S 44MFI Polypropylene Impact Copolymer",
+   "outcome": "imported",
+   "id": "lyondellbasell--ep548s"
+  },
+  {
+   "file": "arihantpolymer.in crawl (22 Oct 2026)",
+   "tab": "PPCP impact copolymer injection moulding granules",
+   "row": 215,
+   "slug": "m312-haldia",
+   "listed": "Haldia M312 12MFI Polypropylene Impact Copolymer",
+   "outcome": "imported",
+   "id": "haldia--m312"
+  },
+  {
+   "file": "arihantpolymer.in crawl (22 Oct 2026)",
+   "tab": "PPCP impact copolymer injection moulding granules",
+   "row": 216,
+   "slug": "ep546u-lyondellbasell",
+   "listed": "Basell EP546U 70MFI Polypropylene Impact Copolymer",
+   "outcome": "imported",
+   "id": "lyondellbasell--ep546u"
+  },
+  {
+   "file": "arihantpolymer.in crawl (22 Oct 2026)",
+   "tab": "PPCP impact copolymer injection moulding granules",
+   "row": 217,
+   "slug": "pp7033e3-exxonmobil",
+   "listed": "Exxonmobil Pp7033E3 8MFI Polypropylene Impact Copolymer",
+   "outcome": "imported",
+   "id": "exxonmobil--pp7033e3"
+  },
+  {
+   "file": "arihantpolymer.in crawl (22 Oct 2026)",
+   "tab": "PPCP impact copolymer injection moulding granules",
+   "row": 218,
+   "slug": "c080ma-reliance",
+   "listed": "C080MA Reliance PP Impact Copolymer Injection Moulding Granules",
+   "outcome": "imported",
+   "id": "reliance--c080ma"
+  },
+  {
+   "file": "arihantpolymer.in crawl (22 Oct 2026)",
+   "tab": "PPCP impact copolymer injection moulding granules",
+   "row": 219,
+   "slug": "b220mn-reliance",
+   "listed": "B220MN Reliance 22MFI PP Impact Copolymer Injection Moulding Granules",
+   "outcome": "imported",
+   "id": "reliance--b220mn"
+  },
+  {
+   "file": "arihantpolymer.in crawl (22 Oct 2026)",
+   "tab": "PPCP impact copolymer injection moulding granules",
+   "row": 220,
+   "slug": "c015eg-reliance",
+   "listed": "C015EG Reliance PP Impact Copolymer Injection Moulding Granules",
+   "outcome": "imported",
+   "id": "reliance--c015eg"
+  },
+  {
+   "file": "arihantpolymer.in crawl (22 Oct 2026)",
+   "tab": "PPCP impact copolymer injection moulding granules",
+   "row": 221,
+   "slug": "b650mn-reliance",
+   "listed": "Reliance B650mn 65MFI Impact Copolymer For Injection Moulding",
+   "outcome": "imported",
+   "id": "reliance--b650mn"
+  },
+  {
+   "file": "arihantpolymer.in crawl (22 Oct 2026)",
+   "tab": "PPCP impact copolymer injection moulding granules",
+   "row": 222,
+   "slug": "b400mn-reliance",
+   "listed": "Reliance B400mn 40MFI Impact Copolymer For Injection Moulding",
+   "outcome": "imported",
+   "id": "reliance--b400mn"
+  },
+  {
+   "file": "arihantpolymer.in crawl (22 Oct 2026)",
+   "tab": "PPCP impact copolymer injection moulding granules",
+   "row": 223,
+   "slug": "d120ma-reliance",
+   "listed": "Reliance D120ma Impact Copolymer For Injection Moulding",
+   "outcome": "imported",
+   "id": "reliance--d120ma"
+  },
+  {
+   "file": "arihantpolymer.in crawl (22 Oct 2026)",
+   "tab": "PPCP impact copolymer injection moulding granules",
+   "row": 224,
+   "slug": "hm012t-mrpl",
+   "listed": "Mrpl HM012t Pp Injection Moulding",
+   "outcome": "imported",
+   "id": "mrpl--hm012t"
+  },
+  {
+   "file": "arihantpolymer.in crawl (22 Oct 2026)",
+   "tab": "PPCP impact copolymer injection moulding granules",
+   "row": 225,
+   "slug": "cm03rr-hmel",
+   "listed": "HMEL CM03RR PP Impact Copolymer",
+   "outcome": "imported",
+   "id": "hmel--cm03rr"
+  },
+  {
+   "file": "arihantpolymer.in crawl (22 Oct 2026)",
+   "tab": "PPCP impact copolymer injection moulding granules",
+   "row": 226,
+   "slug": "cm12rr-hmel",
+   "listed": "HMEL CM12RR PP Impact Copolymer",
+   "outcome": "imported",
+   "id": "hmel--cm12rr"
+  },
+  {
+   "file": "arihantpolymer.in crawl (22 Oct 2026)",
+   "tab": "PVC resin",
+   "row": 227,
+   "slug": "ls100-lg-chem",
+   "listed": "LG PVC LS100",
+   "outcome": "imported",
+   "id": "lg-chem--ls100"
+  },
+  {
+   "file": "arihantpolymer.in crawl (22 Oct 2026)",
+   "tab": "PVC resin",
+   "row": 228,
+   "slug": "sp660-scg",
+   "listed": "SCG SP660 PVC Resin General Grade",
+   "outcome": "imported",
+   "id": "scg--sp660"
+  },
+  {
+   "file": "arihantpolymer.in crawl (22 Oct 2026)",
+   "tab": "PVC resin",
+   "row": 229,
+   "slug": "s65d-formosa",
+   "listed": "Formosa S65D PVC Resin",
+   "outcome": "imported",
+   "id": "formosa--s65d"
+  },
+  {
+   "file": "arihantpolymer.in crawl (22 Oct 2026)",
+   "tab": "PVC resin",
+   "row": 230,
+   "slug": "ls100h-lg-chem",
+   "listed": "LG LS100H PVC Extrusion Grade",
+   "outcome": "imported",
+   "id": "lg-chem--ls100h"
+  },
+  {
+   "file": "arihantpolymer.in crawl (22 Oct 2026)",
+   "tab": "PVC resin",
+   "row": 231,
+   "slug": "k6701-finolex",
+   "listed": "Finolex K6701 PVC Resin",
+   "outcome": "imported",
+   "id": "finolex--k6701"
+  },
+  {
+   "file": "arihantpolymer.in crawl (22 Oct 2026)",
+   "tab": "PVC resin",
+   "row": 232,
+   "slug": "eva-resin",
+   "listed": "EVA Resin.",
+   "outcome": "held",
+   "reason": "no brand and no grade code"
+  },
+  {
+   "file": "arihantpolymer.in crawl (22 Oct 2026)",
+   "tab": "PVC resin",
+   "row": 233,
+   "slug": "2319-hanwha",
+   "listed": "Hanwha EVA 2319 (Ethylene Vinyl Acetate Copolymer)",
+   "outcome": "imported",
+   "id": "hanwha--2319"
+  },
+  {
+   "file": "arihantpolymer.in crawl (22 Oct 2026)",
+   "tab": "SC 203 EL supreme general polystyrene granules",
+   "row": 234,
+   "slug": "203-supreme-2",
+   "listed": "SC 203 EL Supreme General Polystyrene Granules",
+   "outcome": "merged",
+   "into": "203-supreme",
+   "reason": "same brand + grade as 203-supreme"
+  },
+  {
+   "file": "arihantpolymer.in crawl (22 Oct 2026)",
+   "tab": "Stearic acid",
+   "row": 235,
+   "slug": "9500-fine-organics",
+   "listed": "GMS FINE ORGANICS FINASTAT 9500",
+   "outcome": "imported",
+   "id": "fine-organics--9500"
+  },
+  {
+   "file": "arihantpolymer.in crawl (22 Oct 2026)",
+   "tab": "White LDPE granule",
+   "row": 236,
+   "slug": "white-ldpe-granule",
+   "listed": "White LDPE Granule",
+   "outcome": "held",
+   "reason": "no brand and no grade code"
+  }
+ ]
+}

@@ -1,5 +1,5 @@
 import type { ReactNode } from "react";
-import { families, familyLook, gradeTitle, packKg, type Grade, type GranuleLook } from "@/content/catalogue";
+import { families, familyLook, gradeTitle, packKg, type GradeLike, type GranuleLook } from "@/content/catalogue";
 import { company, terms } from "@/content/site";
 import { cn } from "@/lib/utils";
 import { GranuleSvg, packPellets } from "./granules";
@@ -23,7 +23,7 @@ export function Pouch({ children, sticker, className, windowClassName }: { child
 }
 
 /** Granules poured into a pouch window for a grade's family. */
-export function PouchFill({ grade, pour = false, delay = 0, fill = 0.62, seed }: { grade: Grade; pour?: boolean; delay?: number; fill?: number; seed?: number }) {
+export function PouchFill({ grade, pour = false, delay = 0, fill = 0.62, seed }: { grade: GradeLike; pour?: boolean; delay?: number; fill?: number; seed?: number }) {
   const W = 400;
   const H = 500;
   const look = familyLook[grade.family];
@@ -39,7 +39,7 @@ export function hash(str: string) {
 }
 
 /** The printed label on a sample pouch: grade code first, then the facts a buyer checks. */
-export function GradeSticker({ grade, className, press = false, delay = 0, size = "md" }: { grade: Grade; className?: string; press?: boolean; delay?: number; size?: "md" | "lg" }) {
+export function GradeSticker({ grade, className, press = false, delay = 0, size = "md" }: { grade: GradeLike; className?: string; press?: boolean; delay?: number; size?: "md" | "lg" }) {
   const fam = families.find((f) => f.id === grade.family)!;
   const title = gradeTitle(grade);
   const long = title.length > 9;

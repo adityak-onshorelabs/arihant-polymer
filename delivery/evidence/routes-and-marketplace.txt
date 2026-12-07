@@ -1,0 +1,27 @@
+/products/m12rr-hmel-3                   308 -> http://localhost:3000/products/m12rr-hmel
+/products/h110-reliance-2                308 -> http://localhost:3000/products/h110-reliance
+/products/pp-virgin-granules             307 -> http://localhost:3000/products?polymer=PP
+/products/eva-resin                      307 -> http://localhost:3000/products?polymer=EVA
+/products/mi3530-reliance                200 -> 
+/products?family=STYRENICS               200 -> 
+/products?producer=Reliance              200 -> 
+/marketplace                             200 -> 
+/marketplace/sell                        200 -> 
+/marketplace/sell/dashboard              200 -> 
+/demo                                    200 -> 
+/demo/market                             200 -> 
+/exhibition                              200 -> 
+/sitemap.xml                             200 -> 
+/icon.svg                                200 -> 
+/favicon.ico                             200 -> 
+/brand/arihant-logo-horizontal.svg       200 -> 
+
+sitemap mentions marketplace/demo: 0
+sitemap URLs: 210
+links to /marketplace or /demo on /                            
+links to /marketplace or /demo on /products                    
+links to /marketplace or /demo on /about                       
+links to /marketplace or /demo on /reviews                     
+links to /marketplace or /demo on /contact                     
+links to /marketplace or /demo on /exhibition                  
+links to /marketplace or /demo on /products/mi3530-reliance    

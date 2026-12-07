@@ -6,13 +6,13 @@ const base =
 /** Graphite pill. The one primary action per view. */
 export const btnPrimary = `${base} bg-graphite text-label hover:bg-graphite/85`;
 
-/** The dose: rubine pill, kept for the single enquiry action a section leads to. */
+/** The dose: brand-blue pill, kept for the single enquiry action a section leads to. */
 export const btnDose = `${base} bg-dose text-on-dose hover:bg-dose-deep`;
 
 /** Hairline pill for the secondary action. */
 export const btnSecondary = `${base} border border-rim/60 text-graphite hover:border-graphite hover:bg-film`;
 
-/** Pills for the rubine band. */
+/** Pills for the brand-blue band. */
 export const btnOnDose = `${base} bg-label text-dose-deep hover:bg-dose-tint`;
 export const btnOnDoseSecondary = `${base} border border-on-dose/40 text-on-dose hover:border-on-dose hover:bg-on-dose/10`;
 

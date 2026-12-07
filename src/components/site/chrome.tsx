@@ -4,14 +4,13 @@ import { MobileMenu } from "./mobile-menu";
 import { NavLinks } from "./nav-links";
 import { HeaderShell } from "./motion/header-shell";
 import { btnPrimary } from "./ui";
+import { RegisterButton } from "./registration";
 
-export function Wordmark() {
+/** Arihant's logo from the visiting card: the AP mark and serif wordmark (public/brand). */
+export function Wordmark({ className = "h-7 md:h-8" }: { className?: string }) {
   return (
-    <span className="flex items-center gap-2 text-[1.2rem] leading-none tracking-[-0.03em]">
-      <span className="pellet" aria-hidden />
-      <span className="font-semibold text-graphite">Arihant</span>
-      <span className="-ms-0.5 font-normal text-graphite-2">Polymer</span>
-    </span>
+    // eslint-disable-next-line @next/next/no-img-element
+    <img src="/brand/arihant-logo-horizontal.svg" alt={company.name} width={1597} height={236} className={`w-auto ${className}`} />
   );
 }
 
@@ -25,16 +24,21 @@ export function SiteHeader() {
         Skip to content
       </a>
       <div className="frame flex h-[4.5rem] items-center justify-between gap-6">
-        <Link href="/" aria-label={`${company.name}, home`} className="flex min-h-11 items-center">
-          <Wordmark />
+        <Link href="/" aria-label={`${company.name}, home`} className="flex min-h-11 shrink-0 items-center">
+          <Wordmark className="h-6 sm:h-7 md:h-8" />
         </Link>
         <nav aria-label="Main" className="hidden items-center gap-1 lg:flex">
           <NavLinks items={nav} />
-          <Link href="/contact" className={`${btnPrimary} ms-4 min-h-11 px-5 text-sm`}>
-            Send an enquiry
-          </Link>
         </nav>
-        <MobileMenu items={nav} />
+        <div className="flex items-center gap-2">
+          <RegisterButton className="hidden min-h-11 items-center rounded-full border border-rim/60 px-4 text-sm font-medium text-graphite transition-colors hover:border-graphite sm:inline-flex" />
+          <span className="hidden lg:contents">
+            <Link href="/contact" className={`${btnPrimary} min-h-11 px-5 text-sm`}>
+              Send an enquiry
+            </Link>
+          </span>
+          <MobileMenu items={nav} />
+        </div>
       </div>
     </HeaderShell>
   );
@@ -47,7 +51,8 @@ export function SiteFooter() {
       <div className="frame pb-10 pt-16 md:pt-20">
         <div className="grid gap-12 md:grid-cols-12">
           <div className="md:col-span-5">
-            <Wordmark />
+            <Wordmark className="h-8" />
+            <p className="mt-2 text-sm text-brand-dot">Trader · Dealer · Stockist</p>
             <p className="mt-4 max-w-xs text-graphite-2">
               Polymer granules stockist and distributor in {company.address.short}, since {company.since}.
             </p>
@@ -92,8 +97,8 @@ export function SiteFooter() {
             © {YEAR} {company.name} · GST {company.gst}
           </span>
           <span className="flex flex-wrap gap-x-6 gap-y-2">
-            <Link href="/demo" className="hover:text-graphite">
-              Platform demo
+            <Link href="/exhibition" className="hover:text-graphite">
+              Exhibition registration
             </Link>
             <span>Website by Onshore Labs</span>
           </span>

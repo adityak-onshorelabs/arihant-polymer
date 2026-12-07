@@ -1,6 +1,6 @@
 import type { Metadata } from "next";
 import { Suspense } from "react";
-import { gradeSlug, gradeTitle, grades } from "@/content/catalogue";
+import { products } from "@/content/products";
 import { company } from "@/content/site";
 import { RateRequest } from "@/components/site/rate-request";
 import { SettleWords } from "@/components/site/rise";
@@ -13,11 +13,24 @@ export const metadata: Metadata = {
 
 async function Form({ searchParams }: { searchParams: PageProps<"/contact">["searchParams"] }) {
   const sp = await searchParams;
-  const g = typeof sp.grade === "string" ? grades.find((x) => gradeSlug(x) === sp.grade) : undefined;
-  const initial = g ? [gradeTitle(g), g.producer, g.type].filter(Boolean).join(" ") : undefined;
-  const qty = typeof sp.qty === "string" && /^\d+(\.\d+)?$/.test(sp.qty) ? sp.qty : undefined;
-  const unit = sp.unit === "bags" ? "bags" : "tonnes";
-  return <RateRequest key={`${initial ?? "blank"}-${qty ?? ""}`} initialGrade={initial} initialQuantity={qty} initialUnit={unit} />;
+  const str = (k: string) => (typeof sp[k] === "string" ? (sp[k] as string) : undefined);
+  const slug = str("grade");
+  // Accept current slugs and the slugs of merged duplicates.
+  const p = slug ? products.find((x) => x.slug === slug || x.mergedSlugs.includes(slug)) : undefined;
+  const initial = p ? `${p.code} ${p.brand}` : str("gradeText")?.slice(0, 120);
+  const qty = str("qty") && /^\d+(\.\d+)?$/.test(str("qty")!) ? str("qty") : undefined;
+  const unit = str("unit") === "bags" ? "bags" : "tonnes";
+  const notes = [str("datasheet") === "1" && p ? `Please send the datasheet for ${p.code} (${p.brand}).` : "", str("note")?.slice(0, 600) ?? ""].filter(Boolean);
+  return (
+    <RateRequest
+      key={`${p?.id ?? initial ?? "blank"}-${qty ?? ""}-${notes.join("|").length}`}
+      initialGrade={initial}
+      initialProductId={p?.id}
+      initialQuantity={qty}
+      initialUnit={unit}
+      initialNote={notes.join("\n") || undefined}
+    />
+  );
 }
 
 export default function ContactPage({ searchParams }: PageProps<"/contact">) {
@@ -28,7 +41,7 @@ export default function ContactPage({ searchParams }: PageProps<"/contact">) {
         <h1 className="d-h1 mt-6">
           <SettleWords text="Send an enquiry." delay={0.1} />
         </h1>
-        <p className="lead settle mt-6 max-w-md" style={{ "--d": "0.5s" } as React.CSSProperties}>The grade, the quantity and where it goes. That is all Arihant needs to come back to you.</p>
+        <p className="lead settle mt-6 max-w-md" style={{ "--d": "0.5s" } as React.CSSProperties}>Buying or selling: tell Arihant the grade, roughly how much and your city. Quantity is optional.</p>
 
         <div className="settle mt-14 border-t border-seal pt-6" style={{ "--d": "0.65s" } as React.CSSProperties}>
           <p className="meta">Call {company.contactPerson}</p>

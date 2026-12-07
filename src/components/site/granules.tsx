@@ -4,7 +4,7 @@ import type { GranuleLook } from "@/content/catalogue";
  * Drawn polymer granules. Deterministic (seeded), so server and client render the
  * same SVG. Each pellet is a small ellipse with a translucent body, a rim and a
  * highlight; the look follows the material (milky PE/PP, clear PS/PET/PC, ABS
- * opaque, PVC resin as powder, masterbatch in the rubine dose).
+ * opaque, PVC resin as powder, masterbatch in the brand-blue dose).
  */
 
 function rng(seed: number) {
@@ -75,7 +75,7 @@ const LOOKS: Record<GranuleLook, { body: [string, string]; rim: string; hi: stri
   clear: { body: ["oklch(99% 0.004 220 / 0.5)", "oklch(84% 0.02 220 / 0.55)"], rim: "oklch(55% 0.02 230 / 0.6)", hi: "oklch(100% 0 0 / 0.95)" },
   opaque: { body: ["oklch(96% 0.02 85)", "oklch(88% 0.03 80)"], rim: "oklch(62% 0.03 70 / 0.5)", hi: "oklch(100% 0 0 / 0.7)" },
   powder: { body: ["oklch(98% 0.003 230)", "oklch(92% 0.008 230)"], rim: "oklch(72% 0.012 235 / 0.4)", hi: "oklch(100% 0 0 / 0.6)" },
-  dose: { body: ["oklch(68% 0.17 5)", "oklch(44% 0.17 3)"], rim: "oklch(35% 0.12 3 / 0.7)", hi: "oklch(100% 0 0 / 0.55)" },
+  dose: { body: ["oklch(64% 0.12 252)", "oklch(42% 0.14 256)"], rim: "oklch(33% 0.11 256 / 0.7)", hi: "oklch(100% 0 0 / 0.55)" },
 };
 
 function Defs({ id, L, D }: { id: string; L: (typeof LOOKS)[GranuleLook]; D: (typeof LOOKS)[GranuleLook] }) {
@@ -141,7 +141,7 @@ export function GranuleSvg({
   look?: GranuleLook;
   id: string;
   className?: string;
-  /** Indexes of pellets drawn as rubine masterbatch among natural ones. */
+  /** Indexes of pellets drawn as brand-blue masterbatch among natural ones. */
   dose?: number[];
   /** Pour the heap in on mount, layer by layer (pure CSS). Remount with a new key to pour again. */
   pour?: boolean;

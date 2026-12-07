@@ -20,6 +20,17 @@ The full brief is in `reference/concept-brief.md`.
 
 ## 2. Color Palette & Roles
 
+**7 Dec 2026, branding from the visiting card (brief W05):** the accent ("dose") is now Arihant's own blue, sampled from the card's AP mark (`#0556a7`), and text is the card's charcoal. The header and footer carry the card's logo (`public/brand`). Form errors use a separate red (`--error`) so they never read as the brand accent. The rubine values below are retired; token names are unchanged.
+
+| Token | Now | Source |
+|---|---|---|
+| `--dose` | oklch(45.9% 0.147 255) | card mark blue #0556a7 (6.9:1 on natural) |
+| `--dose-deep` | oklch(37% 0.12 256) | hover |
+| `--dose-tint` | oklch(94.5% 0.022 262) | card's pale-blue background mark |
+| `--graphite` | oklch(27% 0.008 262) | card charcoal #29292b |
+| `--brand-dot` | oklch(44.9% 0.021 31) | the mark's neutral dot #60514e |
+| `--error` | oklch(48% 0.17 27) | form errors only |
+
 Strategy: **Restrained with a literal dose.** Masterbatch colours natural granules at a let-down of a few percent, so:
 - **Rubine** covers about 3% of a page: the pellet in the wordmark and eyebrows, the enquiry action, and the below-minimum warning.
 - **One section per page** may be the concentrated pellet: a fully rubine band (`DoseBand`).

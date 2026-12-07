@@ -1,33 +1,35 @@
 import type { Metadata } from "next";
 import { Suspense } from "react";
-import { families, grades, producersByCount, type Family } from "@/content/catalogue";
-import { StockRegister } from "@/components/site/stock-register";
+import { brandIndex, filtersFromParams, groupTree, productsLite } from "@/content/products";
+import { CatalogueBrowser } from "@/components/site/catalogue-browser";
 import { company, terms } from "@/content/site";
 import { SettleWords } from "@/components/site/rise";
 
+const brandCount = brandIndex(productsLite).length;
+const groupCount = groupTree(productsLite).length;
+
 export const metadata: Metadata = {
   title: "Products",
-  description: `${grades.length} polymer grades: PP, HDPE, LLDPE, LDPE, polystyrene, ABS, PVC, PET and more from ${producersByCount.length} producers.`,
+  description: `${productsLite.length} polymer grades from ${brandCount} brands: PP, HDPE, LLDPE, LDPE, polystyrene, PVC, PET and EVA. Browse by brand or polymer group, filter by MFI.`,
   alternates: { canonical: "/products" },
 };
 
-async function Register({ searchParams }: { searchParams: PageProps<"/products">["searchParams"] }) {
+async function Browser({ searchParams }: { searchParams: PageProps<"/products">["searchParams"] }) {
   const sp = await searchParams;
-  const fam = typeof sp.family === "string" && families.some((f) => f.id === sp.family) ? (sp.family as Family) : undefined;
-  const q = typeof sp.q === "string" ? sp.q : typeof sp.producer === "string" ? sp.producer : undefined;
-  return <StockRegister key={`${fam ?? "ALL"}-${q ?? ""}`} grades={grades} initialFamily={fam} initialQuery={q} />;
+  const initial = filtersFromParams(sp, productsLite);
+  return <CatalogueBrowser key={JSON.stringify(initial)} products={productsLite} initial={initial} />;
 }
 
 export default function ProductsPage({ searchParams }: PageProps<"/products">) {
   return (
     <div className="frame pb-24 pt-16 md:pb-32 md:pt-24">
       <p className="eyebrow settle">Products</p>
-      <div className="mt-6 grid gap-6 grid-cols-1 lg:grid-cols-12 lg:items-end">
+      <div className="mt-6 grid grid-cols-1 gap-6 lg:grid-cols-12 lg:items-end">
         <h1 className="d-h1 lg:col-span-7">
-          <SettleWords text={`${grades.length} grades from ${producersByCount.length} producers.`} delay={0.1} />
+          <SettleWords text={`${productsLite.length} grades from ${brandCount} brands.`} delay={0.1} />
         </h1>
         <p className="lead settle lg:col-span-4 lg:col-start-9" style={{ "--d": "0.6s" } as React.CSSProperties}>
-          Pick a family from the shelf or search a code. Prices move with every producer price list, so Arihant confirms them when you enquire.
+          Browse by brand or by polymer group ({groupCount} groups), or search a grade code. Prices move with every producer price list, so Arihant confirms them when you enquire.
         </p>
       </div>
       <dl className="sticker settle mt-10 grid grid-cols-2 gap-px overflow-hidden bg-seal sm:grid-cols-4" style={{ "--d": "0.7s" } as React.CSSProperties}>
@@ -44,8 +46,8 @@ export default function ProductsPage({ searchParams }: PageProps<"/products">) {
         ))}
       </dl>
       <div className="settle mt-12 md:mt-14" style={{ "--d": "0.8s" } as React.CSSProperties}>
-        <Suspense fallback={<StockRegister grades={grades} />}>
-          <Register searchParams={searchParams} />
+        <Suspense fallback={<CatalogueBrowser products={productsLite} />}>
+          <Browser searchParams={searchParams} />
         </Suspense>
       </div>
     </div>

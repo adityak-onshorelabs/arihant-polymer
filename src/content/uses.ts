@@ -5,9 +5,9 @@
  * process in general, not Arihant's customers. Sources in reference/image-credits.md.
  */
 
-import { grades } from "./catalogue";
+import { productsLite } from "./products";
 
-const count = (re: RegExp) => grades.filter((g) => re.test(g.process)).length;
+const count = (re: RegExp) => productsLite.filter((g) => re.test(g.process)).length;
 
 export const uses = [
   { id: "injection", label: "Injection moulding", q: "injection", count: count(/injection/i), img: "/images/web/use-injection.jpg", alt: "Rows of injection moulding machines on a factory floor", w: 1600, h: 1000 },

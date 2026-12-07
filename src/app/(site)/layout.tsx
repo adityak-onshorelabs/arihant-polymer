@@ -5,6 +5,8 @@ import { ScrollPellet } from "@/components/site/motion/scroll-pellet";
 import { IntroClock } from "@/components/site/motion/intro-clock";
 import { PageTransition } from "@/components/site/motion/page-transition";
 import { Loader, introScript } from "@/components/site/loader";
+import { RegisterPrompt } from "@/components/site/registration";
+import { AskArihant } from "@/components/site/ask-arihant";
 
 const jsonLd = {
   "@context": "https://schema.org",
@@ -39,6 +41,8 @@ export default function SiteLayout({ children }: LayoutProps<"/">) {
         {children}
       </main>
       <SiteFooter />
+      <RegisterPrompt />
+      <AskArihant />
       <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(jsonLd) }} />
     </div>
   );

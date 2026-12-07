@@ -10,7 +10,7 @@ let lenis: Lenis | null = null;
 
 /**
  * Smooth scrolling for the whole site, driven by GSAP's ticker so every
- * ScrollTrigger (settles, the rubine band, the header) reads the same eased
+ * ScrollTrigger (settles, the brand-blue band, the header) reads the same eased
  * scroll position. Sticky elements keep working. Off under reduced motion.
  */
 export function SmoothScroll() {
