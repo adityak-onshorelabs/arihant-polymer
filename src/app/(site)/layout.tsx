@@ -15,9 +15,10 @@ const jsonLd = {
   description: "Polymer granules stockist and distributor",
   foundingDate: String(company.since),
   telephone: company.phone.tel,
+  email: company.email,
   address: {
     "@type": "PostalAddress",
-    streetAddress: "K/23, Sonal Heavy Industrial Estate, Kachpada, Ramchandra Lane Extension",
+    streetAddress: "K-23, Sonal Heavy Industrial Estate, Kanchpada",
     addressLocality: "Malad West, Mumbai",
     postalCode: "400064",
     addressRegion: "Maharashtra",

@@ -61,8 +61,8 @@ node scripts/qa/journeys.mjs           # browser acceptance checks against a run
 
 ## Before launch (needs Arihant)
 
-- **Direct phone number.** 080 4730 5878 is the number on the IndiaMART listing.
-- **WhatsApp number and email** (none published). WhatsApp buttons are left out until we have the number.
+- **Contact details** now come from the visiting card: Harsh S Jain, +91 8080030494, arihantpolymerk23@gmail.com, K-23 Sonal Heavy Industrial Estate, Kanchpada. Arbaaz to confirm (the old site showed the IndiaMART number 080 4730 5878).
+- **WhatsApp number** (none published). WhatsApp buttons are left out until we have the number.
 - **Logo.** Recreated from the visiting card (`public/brand/README.md`). Replace with original artwork if Arihant has it.
 - **Photos.** All photos are Arihant's own, taken from the old IndiaMART site (product bags and granules, godown, office, building). Newer or higher-resolution shots would help the hero.
 - **Grade list.** Confirm the 236 grades are current. Codes, producers, polymer family and process were derived from the listed names and spec tables.

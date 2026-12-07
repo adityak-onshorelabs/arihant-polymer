@@ -4,12 +4,12 @@
  * Sources (read 22 Oct 2026):
  * - arihantpolymer.in/profile.html and home page (IndiaMART-hosted listing)
  * - arihantpolymer.in/testimonial.html (IndiaMART ratings)
- * Contact person confirmed by Onshore Labs: Harsh Jain.
+ * Contact person, phone, email and address: Arihant's visiting card (delivery brief
+ * section 9), applied 7 Dec 2026. The old site showed the IndiaMART number
+ * 080 4730 5878 and "Kachpada, Ramchandra Lane Extension"; the card reads Kanchpada.
  *
  * Needs confirmation from Arihant before launch (see README):
- * - Direct phone number. 080 4730 5878 is the number on the IndiaMART listing.
- * - WhatsApp number and email address (none published).
- * - Logo. The wordmark here is typeset, not Arihant's mark.
+ * - WhatsApp number (none published; the card's phone may also be WhatsApp).
  * - Turnover band (listed as Rs 100 to 500 Cr) is not shown on the site.
  */
 
@@ -21,12 +21,13 @@ export const company = {
   since: 1991,
   legal: "Partnership",
   nature: "Trader and distributor of polymer granules, with warehouse and depot",
-  contactPerson: "Harsh Jain",
-  phone: { display: "080 4730 5878", tel: "+918047305878", note: "Number listed on IndiaMART; direct line to be confirmed" },
+  contactPerson: "Harsh S Jain",
+  contactRole: "Owner - Business Developer",
+  phone: { display: "+91 8080030494", tel: "+918080030494", note: "From the visiting card" },
   whatsapp: null as string | null,
-  email: null as string | null,
+  email: "arihantpolymerk23@gmail.com",
   address: {
-    lines: ["K/23, Sonal Heavy Industrial Estate", "Kachpada, Ramchandra Lane Extension", "Malad West, Mumbai 400064", "Maharashtra, India"],
+    lines: ["K-23, Sonal Heavy Industrial Estate", "Kanchpada, Malad West", "Mumbai, Maharashtra - 400064"],
     short: "Malad West, Mumbai",
     mapsUrl: "https://maps.google.com/?q=19.18957200,72.83919800",
   },
@@ -90,7 +91,7 @@ export const reviewStates = Array.from(new Set(reviews.recent.map((r) => r.city.
 export const photos = {
   godown: { src: "/images/arihant/godown.jpg", alt: "Inside Arihant's godown in Malad: 25 kg polymer sacks stacked along the wall", placeholder: false },
   office: { src: "/images/arihant/office.jpg", alt: "Arihant Polymer's office in Malad West", placeholder: false },
-  building: { src: "/images/arihant/building.jpg", alt: "The entrance to Arihant Polymer at Sonal Heavy Industrial Estate, Kachpada, Malad West", placeholder: false },
+  building: { src: "/images/arihant/building.jpg", alt: "The entrance to Arihant Polymer at Sonal Heavy Industrial Estate, Kanchpada, Malad West", placeholder: false },
 } as const;
 
 /** From the About Us and factsheet on arihantpolymer.in, rewritten plainly. */

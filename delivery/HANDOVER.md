@@ -178,16 +178,20 @@ Two marketplace fixes were made on request. Nothing else in the marketplace chan
 | **Zero or negative prices.** Before, a seller could publish one, and clearing the price box saved 0 at once. Buyers saw "₹0.00/kg" or "₹-5.00/kg" marked "Lowest price" and could order at that price. Now the box keeps what the seller types and publishes only a valid value. An invalid entry shows "Enter a price above ₹0" and buyers keep the last saved price. The same applies to stock below 0 and dispatch under 1 day. The data store also refuses these values, and browse hides any offer at or below ₹0, including ones saved before the fix (screen `mk-12`). | `src/components/market/seller-dashboard.tsx` (`Num`), `src/lib/demo/store.tsx` (`updateListing`, `marketOrder`), `src/components/market/browse.tsx` |
 | **Out-of-date demo text.** The demo said the marketplace sits "under the Marketplace button", which W06 removed. It now says the marketplace has its own web address and is not linked from the main website. | `src/app/demo/market/page.tsx`, `src/components/demo/tour.tsx` |
 
-### Contact details that differ from the website
+### Contact details: now taken from the visiting card
 
-I have not changed any of these. Please confirm before contact routing changes.
+On 7 Dec, at Niraj's request, the site's contact details were changed to match the card:
+- the footer, the Contact page (which now also shows the email), and every Call button
+- the search-engine business details
 
-| | Visiting card | Current website |
+The brief asks you to confirm these before contact routing changes. Please confirm, or say what to revert. Online enquiries are not routed to this email; the lead destination is still open.
+
+| | Visiting card (now on the site) | Old website |
 |---|---|---|
 | Phone | +91 8080030494 | 080 4730 5878 (IndiaMART number) |
 | Email | arihantpolymerk23@gmail.com | none shown |
 | Contact | Harsh S Jain, Owner - Business Developer | Harsh Jain |
-| Address | K-23, ... **Kanchpada** (card image); the brief's transcription says Kachpada | K/23, ..., **Kachpada**, Ramchandra Lane Extension |
+| Address | K-23, Sonal Heavy Industrial Estate, **Kanchpada**, Malad West, Mumbai, Maharashtra - 400064 (as printed on the card; the brief's transcription says Kachpada) | K/23, ..., **Kachpada**, Ramchandra Lane Extension |
 
 ### Not done in this delivery
 

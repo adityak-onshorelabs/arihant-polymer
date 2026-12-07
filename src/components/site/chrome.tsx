@@ -78,8 +78,12 @@ export function SiteFooter() {
           <div className="md:col-span-3">
             <p className="meta">Contact</p>
             <p className="mt-3">{company.contactPerson}</p>
+            <p className="text-sm text-graphite-2">{company.contactRole}</p>
             <a href={`tel:${company.phone.tel}`} className="mt-1 inline-flex min-h-11 items-center text-xl font-medium tracking-[-0.01em]">
               {company.phone.display}
+            </a>
+            <a href={`mailto:${company.email}`} className="flex min-h-11 items-center break-all text-graphite-2 hover:text-graphite">
+              {company.email}
             </a>
             <ul className="mt-4 space-y-1">
               {nav.map((n) => (

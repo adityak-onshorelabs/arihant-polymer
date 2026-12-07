@@ -44,9 +44,14 @@ export default function ContactPage({ searchParams }: PageProps<"/contact">) {
         <p className="lead settle mt-6 max-w-md" style={{ "--d": "0.5s" } as React.CSSProperties}>Buying or selling: tell Arihant the grade, roughly how much and your city. Quantity is optional.</p>
 
         <div className="settle mt-14 border-t border-seal pt-6" style={{ "--d": "0.65s" } as React.CSSProperties}>
-          <p className="meta">Call {company.contactPerson}</p>
+          <p className="meta">
+            Call {company.contactPerson}, {company.contactRole}
+          </p>
           <a href={`tel:${company.phone.tel}`} className="mt-2 inline-flex min-h-11 items-center text-[1.75rem] font-normal tracking-[-0.02em] hover:text-graphite-2">
             {company.phone.display}
+          </a>
+          <a href={`mailto:${company.email}`} className="flex min-h-11 items-center break-all text-lg underline decoration-rim/60 underline-offset-[6px] hover:decoration-graphite">
+            {company.email}
           </a>
         </div>
         <address className="settle mt-8 border-t border-seal pt-6 not-italic leading-relaxed" style={{ "--d": "0.75s" } as React.CSSProperties}>
