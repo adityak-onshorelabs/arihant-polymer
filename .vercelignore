@@ -1,0 +1,12 @@
+# Never upload local secrets, lead data or client documents
+.env
+.env.local
+.env.*.local
+.data
+*.docx
+reference/*.pdf
+reference/Arihant plan - *.png
+delivery/evidence
+delivery/bag3d
+node_modules
+.next

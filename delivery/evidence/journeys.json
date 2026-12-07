@@ -1,0 +1,221 @@
+{
+ "base": "http://localhost:3000",
+ "ranAt": "2026-12-07T12:42:24.113Z",
+ "results": [
+  {
+   "name": "Logo renders in header (SVG, no card background)",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "name": "Home has Browse by brand / polymer group entry points",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "name": "No marketplace or demo link on home",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "name": "Brand route reaches grade page",
+   "pass": true,
+   "detail": "http://localhost:3000/products/h030sg-reliance"
+  },
+  {
+   "name": "Back from product restores brand/group context",
+   "pass": true,
+   "detail": "http://localhost:3000/products?by=brand&polymer=PP&group=Raffia&brand=Reliance"
+  },
+  {
+   "name": "Group route reaches the same grade URL",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "name": "Code search (spacing/case-insensitive) reaches the same grade URL",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "name": "Approved alias 'Basell' finds LyondellBasell grades",
+   "pass": true,
+   "detail": "34 rows"
+  },
+  {
+   "name": "MFI 8–15 filter: all results inside the range, ends included",
+   "pass": true,
+   "detail": "66 rows, values 8, 9, 9.1, 10, 10.5, 11, 12, 13, 14, 15"
+  },
+  {
+   "name": "MFI 8–15 includes a grade at MFI 10",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "name": "Unknown-MFI grades are distinguishable and can be included",
+   "pass": true,
+   "detail": "66 -> 97"
+  },
+  {
+   "name": "No results offers reset and enquiry",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "name": "Reset returns all grades",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "name": "PVC page shows K-value",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "name": "PET page shows IV",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "name": "No fake datasheet button; enquiry fallback shown",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "name": "Disputed MFI marked as being confirmed",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "name": "Front/Side/Back buttons respond (pressed state)",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "name": "Auto-spin can be started",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "name": "Auto-spin can be stopped",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "name": "Bag is labelled illustrative",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "name": "Enquiry keeps grade and quantity",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "name": "Required-field errors shown",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "name": "Double tap records one lead",
+   "pass": true,
+   "detail": "1 added"
+  },
+  {
+   "name": "Lead carries intent, product ID and quantity",
+   "pass": true,
+   "detail": "AP-20261207-1A7TZ reliance--mi3530 12 tonnes"
+  },
+  {
+   "name": "Failed send shows an error and keeps the input",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "name": "Closing the registration popup returns to browsing",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "name": "Seller registration recorded with intent and interests",
+   "pass": true,
+   "detail": "AP-20261207-8HU6C"
+  },
+  {
+   "name": "Exhibition form has no quantity field",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "name": "Exhibition registration recorded without grade or quantity",
+   "pass": true,
+   "detail": "AP-20261207-8V858"
+  },
+  {
+   "name": "Chatbot answer links to a working product page",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "name": "API failure keeps the question and offers Retry + enquiry",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "name": "Retry succeeds once the API is back",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "name": "Application question without evidence gets an honest fallback",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "name": "Marketplace opens by direct URL",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "name": "Platform demo marketplace opens by direct URL",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "name": "No page errors on desktop run",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "name": "Phone home has no horizontal scroll",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "name": "Bag canvas leaves vertical swipes to the page (touch-action: pan-y)",
+   "pass": true,
+   "detail": "pan-y"
+  },
+  {
+   "name": "Vertical swipe over the bag scrolls the page on a phone",
+   "pass": true,
+   "detail": "scrollY 0 -> 285"
+  },
+  {
+   "name": "Chatbot overlay works on a phone",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "name": "Reduced motion: bag does not auto-spin",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "name": "Without WebGL the static bag fallback is shown",
+   "pass": true,
+   "detail": ""
+  }
+ ]
+}

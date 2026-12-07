@@ -2,7 +2,7 @@
 
 /*
  * Main navigation with the current page marked: the active link turns graphite,
- * carries aria-current="page", and a rubine pellet (the dose) sits under it.
+ * carries aria-current="page", and a brand-blue pellet (the dose) sits under it.
  * The pellet slides to the new tab on navigation (motion layoutId, transform only).
  */
 

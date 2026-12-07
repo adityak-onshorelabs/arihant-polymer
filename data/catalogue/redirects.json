@@ -1,0 +1,134 @@
+{
+ "m24200-reliance-2": {
+  "to": "/products/m24200-reliance",
+  "reason": "merged duplicate"
+ },
+ "tr-144-marlex": {
+  "to": "/products/tr144-marlex",
+  "reason": "merged duplicate"
+ },
+ "hgx030sp-marlex-2": {
+  "to": "/products/hgx030sp-marlex",
+  "reason": "merged duplicate"
+ },
+ "srm100nc-reliance-2": {
+  "to": "/products/srm100nc-reliance",
+  "reason": "merged duplicate"
+ },
+ "hp500n-lyondellbasell-2": {
+  "to": "/products/hp500n-lyondellbasell",
+  "reason": "merged duplicate"
+ },
+ "m12rr-hmel-2": {
+  "to": "/products/m12rr-hmel",
+  "reason": "merged duplicate"
+ },
+ "m12rr-hmel-3": {
+  "to": "/products/m12rr-hmel",
+  "reason": "merged duplicate"
+ },
+ "203-supreme-2": {
+  "to": "/products/203-supreme",
+  "reason": "merged duplicate"
+ },
+ "hd53ea010-reliance-2": {
+  "to": "/products/hd53ea010-reliance",
+  "reason": "merged duplicate"
+ },
+ "f46003e-reliance-2": {
+  "to": "/products/f46003e-reliance",
+  "reason": "merged duplicate"
+ },
+ "i26a500u-gail-2": {
+  "to": "/products/i26a500u-gail",
+  "reason": "merged duplicate"
+ },
+ "m26500-reliance-2": {
+  "to": "/products/m26500-reliance",
+  "reason": "merged duplicate"
+ },
+ "h110-reliance-2": {
+  "to": "/products/h110-reliance",
+  "reason": "merged duplicate"
+ },
+ "ethylene-vinyl-acetate-granules": {
+  "to": "/products?polymer=EVA",
+  "reason": "held: no brand and no grade code"
+ },
+ "natural-hd-plastic-granules": {
+  "to": "/products?polymer=HDPE",
+  "reason": "held: no brand and no grade code"
+ },
+ "transparent-hdpe-granules": {
+  "to": "/products?polymer=HDPE",
+  "reason": "held: no brand and no grade code"
+ },
+ "52b18uv": {
+  "to": "/products?polymer=HDPE",
+  "reason": "held: no brand"
+ },
+ "d22s010": {
+  "to": "/products?polymer=LLDPE",
+  "reason": "held: no brand"
+ },
+ "white-lldpe-granule": {
+  "to": "/products?polymer=LLDPE",
+  "reason": "held: no brand and no grade code"
+ },
+ "0-80-iv-billion-pet-resin": {
+  "to": "/products?polymer=PET",
+  "reason": "held: no brand and no grade code"
+ },
+ "mn70": {
+  "to": "/products?polymer=PP",
+  "reason": "held: no brand"
+ },
+ "white-plastic-granules": {
+  "to": "/products?polymer=PP",
+  "reason": "held: no brand and no grade code"
+ },
+ "white-polycarbonate-granules": {
+  "to": "/products?polymer=OTHER",
+  "reason": "held: no brand and no grade code"
+ },
+ "polycarbonate-virgin-granule-makrolon": {
+  "to": "/products?polymer=OTHER",
+  "reason": "held: no grade code (generic listing)"
+ },
+ "white-hips-plastic-granules-supreme": {
+  "to": "/products?polymer=PS",
+  "reason": "held: no grade code (generic listing)"
+ },
+ "white-natural-pp-granule": {
+  "to": "/products?polymer=PP",
+  "reason": "held: no brand and no grade code"
+ },
+ "r103": {
+  "to": "/products?polymer=PP",
+  "reason": "held: no brand"
+ },
+ "pp-virgin-granules": {
+  "to": "/products?polymer=PP",
+  "reason": "held: no brand and no grade code"
+ },
+ "uhf-reliance-pp-injection-moulding-granules-reliance": {
+  "to": "/products?polymer=PP",
+  "reason": "held: no grade code (generic listing)"
+ },
+ "upph-opal-pp-injection-moulding-granules-opal": {
+  "to": "/products?polymer=PP",
+  "reason": "held: no grade code (generic listing)"
+ },
+ "ogh-hmel-pp-injection-moulding-granules-hmel": {
+  "to": "/products?polymer=PP",
+  "reason": "held: no grade code (generic listing)"
+ },
+ "eva-resin": {
+  "to": "/products?polymer=EVA",
+  "reason": "held: no brand and no grade code"
+ },
+ "white-ldpe-granule": {
+  "to": "/products?polymer=LDPE",
+  "reason": "held: no brand and no grade code"
+ }
+}

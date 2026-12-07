@@ -54,10 +54,20 @@ export function MobileMenu({ items }: { items: readonly { href: string; label: s
                 </Link>
               </li>
             ))}
-            <li className="pb-2 pt-4">
+            <li className="grid gap-2 pb-2 pt-4">
               <Link href="/contact" onClick={() => setOpen(false)} className={`${btnPrimary} w-full`}>
                 Send an enquiry
               </Link>
+              <button
+                type="button"
+                onClick={() => {
+                  setOpen(false);
+                  window.dispatchEvent(new Event("arihant:register"));
+                }}
+                className="inline-flex min-h-12 w-full items-center justify-center rounded-full border border-rim/60 font-medium"
+              >
+                Register as buyer or seller
+              </button>
             </li>
           </ul>
         </nav>

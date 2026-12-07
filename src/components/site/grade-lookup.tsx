@@ -12,7 +12,7 @@
 import Link from "next/link";
 import { useId, useMemo, useRef, useState, type KeyboardEvent, type ReactNode } from "react";
 import { ArrowRight, Search } from "lucide-react";
-import { gradeSlug, gradeTitle, searchGrades, type Grade } from "@/content/catalogue";
+import { searchProducts, type ProductLite } from "@/content/product-logic";
 import { FamilySwatch } from "./bag-face";
 import { GradeSticker, Pouch, PouchFill } from "./pouch";
 import { QuantityToBags } from "./quantity";
@@ -20,24 +20,24 @@ import { textLink } from "./ui";
 
 const SUGGESTIONS = ["MI3530", "Reliance raffia", "GAIL", "HDPE film", "blow moulding", "PVC"];
 
-export function GradeSample({ grades, initial, heading, intro }: { grades: Grade[]; initial: Grade; heading: ReactNode; intro?: ReactNode }) {
+export function GradeSample({ grades, initial, heading, intro, browse }: { grades: ProductLite[]; initial: ProductLite; heading: ReactNode; intro?: ReactNode; browse?: ReactNode }) {
   const [query, setQuery] = useState("");
   const [open, setOpen] = useState(false);
   const [active, setActive] = useState(0);
-  const [picked, setPicked] = useState<Grade>(initial);
+  const [picked, setPicked] = useState<ProductLite>(initial);
   const [pours, setPours] = useState(0);
   const inputRef = useRef<HTMLInputElement>(null);
   const id = useId();
   const listId = `${id}-list`;
 
-  const results = useMemo(() => (query.trim() ? searchGrades(query, grades).slice(0, 8) : []), [query, grades]);
+  const results = useMemo(() => (query.trim() ? searchProducts(query, grades).slice(0, 8) : []), [query, grades]);
   const showList = open && query.trim().length > 0;
 
-  function pick(g: Grade) {
+  function pick(g: ProductLite) {
     setPicked(g);
     setPours((n) => n + 1);
     setOpen(false);
-    setQuery(gradeTitle(g));
+    setQuery(g.code);
   }
 
   function onKey(e: KeyboardEvent<HTMLInputElement>) {
@@ -58,8 +58,8 @@ export function GradeSample({ grades, initial, heading, intro }: { grades: Grade
     }
   }
 
-  const slug = gradeSlug(picked);
-  const title = gradeTitle(picked);
+  const slug = picked.slug;
+  const title = picked.code;
   const first = pours === 0;
 
   return (
@@ -68,6 +68,7 @@ export function GradeSample({ grades, initial, heading, intro }: { grades: Grade
         <div className="lg:col-span-7">
           {heading}
           {intro}
+          {browse}
 
           <div className="settle mt-10 max-w-xl" style={{ "--d": "0.7s" } as React.CSSProperties}>
             <label htmlFor={`${id}-input`} className="meta">
@@ -116,7 +117,7 @@ export function GradeSample({ grades, initial, heading, intro }: { grades: Grade
                   ) : (
                     results.map((g, i) => (
                       <li
-                        key={gradeSlug(g)}
+                        key={g.id}
                         id={`${id}-opt-${i}`}
                         role="option"
                         aria-selected={i === active}
@@ -126,7 +127,7 @@ export function GradeSample({ grades, initial, heading, intro }: { grades: Grade
                         className={`flex min-h-12 cursor-pointer items-center gap-3 px-5 py-2 ${i === active ? "bg-film" : ""}`}
                       >
                         <FamilySwatch family={g.family} />
-                        <span className="d-code w-28 shrink-0 text-lg">{gradeTitle(g)}</span>
+                        <span className="d-code w-28 shrink-0 text-lg">{g.code}</span>
                         <span className="min-w-0 truncate text-sm text-graphite-2">
                           {g.producer ?? "Generic"} · {g.process}
                         </span>
@@ -146,7 +147,7 @@ export function GradeSample({ grades, initial, heading, intro }: { grades: Grade
                       setQuery(s);
                       setActive(0);
                       setOpen(true);
-                      const hit = searchGrades(s, grades)[0];
+                      const hit = searchProducts(s, grades)[0];
                       if (hit) {
                         setPicked(hit);
                         setPours((n) => n + 1);

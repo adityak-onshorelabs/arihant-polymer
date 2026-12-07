@@ -27,7 +27,7 @@ export function MarketBrowse() {
   const all = useMemo(() => {
     const live = new Set(state.sellers.filter((s) => s.status === "Live").map((s) => s.id));
     return state.items
-      .map((i) => ({ item: i, offers: state.listings.filter((l) => l.itemKey === i.key && live.has(l.sellerId) && !l.paused && l.stock > 0).sort((a, b) => a.price - b.price) }))
+      .map((i) => ({ item: i, offers: state.listings.filter((l) => l.itemKey === i.key && live.has(l.sellerId) && !l.paused && l.stock > 0 && l.price > 0).sort((a, b) => a.price - b.price) }))
       .filter((g) => g.offers.length > 0);
   }, [state.items, state.listings, state.sellers]);
 

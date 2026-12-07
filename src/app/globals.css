@@ -50,19 +50,25 @@
   --radius: 0.125rem;
 
   /* site palette: the sample in the light. Cool milky white, pouch film, seal ribs,
-     graphite text, and one rubine "masterbatch" dose. See DESIGN.md. */
+     graphite text, and one brand-blue "masterbatch" dose. See DESIGN.md. */
   --natural: oklch(97.4% 0.005 230);
   --film: oklch(94.6% 0.009 228);
   --film-2: oklch(91.5% 0.012 226);
   --seal: oklch(86.5% 0.012 228);
   --rim: oklch(62% 0.016 235);
   --label: oklch(99.3% 0.002 230);
-  --graphite: oklch(23% 0.018 250);
+  --graphite: oklch(27% 0.008 262);
   --graphite-2: oklch(47% 0.018 245);
-  --dose: oklch(50% 0.2 3);
-  --dose-deep: oklch(40% 0.16 3);
-  --dose-tint: oklch(95% 0.022 5);
-  --on-dose: oklch(97.5% 0.01 0);
+  /* The accent is Arihant's own blue, sampled from the visiting card's AP mark (#0556a7).
+     Token names keep "dose" (the masterbatch metaphor); only the colour changed. */
+  --dose: oklch(45.9% 0.147 255);
+  --dose-deep: oklch(37% 0.12 256);
+  --dose-tint: oklch(94.5% 0.022 262);
+  /* the mark's neutral dot (#60514e) and the card's charcoal text (#29292b) */
+  --brand-dot: oklch(44.9% 0.021 31);
+  /* form errors: a red, so errors never read as the brand accent */
+  --error: oklch(48% 0.17 27);
+  --on-dose: oklch(99% 0.004 250);
 }
 
 /* The marketing site. Scoped so the /demo product mock keeps its own tokens. */
@@ -146,6 +152,8 @@
   --color-dose: var(--dose);
   --color-dose-deep: var(--dose-deep);
   --color-dose-tint: var(--dose-tint);
+  --color-brand-dot: var(--brand-dot);
+  --color-error: var(--error);
   --color-on-dose: var(--on-dose);
 
   --font-sans: var(--font-hanken);
@@ -274,7 +282,7 @@
   font-weight: 500;
   color: var(--graphite-2);
 }
-/* The dose: one rubine pellet. */
+/* The dose: one pellet in Arihant blue. */
 .eyebrow::before,
 .pellet {
   content: "";
@@ -283,7 +291,7 @@
   width: 0.62rem;
   height: 0.46rem;
   border-radius: 50%;
-  background: radial-gradient(circle at 35% 30%, oklch(70% 0.16 5), var(--dose) 60%, var(--dose-deep));
+  background: radial-gradient(circle at 35% 30%, oklch(66% 0.12 252), var(--dose) 60%, var(--dose-deep));
   transform: rotate(-18deg);
 }
 .lead {
@@ -449,7 +457,7 @@
   height: 1.45rem;
   margin-top: -0.48rem;
   border-radius: 50%;
-  background: radial-gradient(circle at 35% 30%, oklch(70% 0.16 5), var(--dose) 60%, var(--dose-deep));
+  background: radial-gradient(circle at 35% 30%, oklch(66% 0.12 252), var(--dose) 60%, var(--dose-deep));
   border: 2px solid var(--label);
   box-shadow: 0 4px 10px -4px oklch(23% 0.018 250 / 0.5);
 }
@@ -457,7 +465,7 @@
   width: 1.9rem;
   height: 1.45rem;
   border-radius: 50%;
-  background: radial-gradient(circle at 35% 30%, oklch(70% 0.16 5), var(--dose) 60%, var(--dose-deep));
+  background: radial-gradient(circle at 35% 30%, oklch(66% 0.12 252), var(--dose) 60%, var(--dose-deep));
   border: 2px solid var(--label);
   box-shadow: 0 4px 10px -4px oklch(23% 0.018 250 / 0.5);
 }
@@ -719,7 +727,7 @@
   height: 0.78rem;
   margin-left: -0.52rem;
   border-radius: 50%;
-  background: radial-gradient(circle at 35% 30%, oklch(70% 0.16 5), var(--dose) 60%, var(--dose-deep));
+  background: radial-gradient(circle at 35% 30%, oklch(66% 0.12 252), var(--dose) 60%, var(--dose-deep));
   transform: rotate(-18deg);
   animation: dose-drop 0.5s cubic-bezier(0.55, 0, 0.85, 0.5) 0.85s backwards;
 }
@@ -800,7 +808,7 @@ html:has(.site)::-webkit-scrollbar {
   height: 0.7rem;
   margin-left: -0.47rem;
   border-radius: 50%;
-  background: radial-gradient(circle at 35% 30%, oklch(70% 0.16 5), var(--dose) 60%, var(--dose-deep));
+  background: radial-gradient(circle at 35% 30%, oklch(66% 0.12 252), var(--dose) 60%, var(--dose-deep));
   rotate: -18deg;
 }
 @media (prefers-reduced-motion: reduce) {

@@ -1,7 +1,7 @@
 import type { ReactNode } from "react";
 import { Settle } from "./motion/effects";
 
-/** Eyebrow (with the rubine pellet), a heading and an optional lead line, settling in on first view. */
+/** Eyebrow (with the brand-blue pellet), a heading and an optional lead line, settling in on first view. */
 export function SectionHead({ label, title, children, className }: { label: string; title: ReactNode; children?: ReactNode; className?: string }) {
   return (
     <Settle stagger className={className ?? "max-w-2xl"}>

@@ -71,11 +71,14 @@ export interface Grade {
 
 export const grades: Grade[] = data as Grade[];
 
+/** The fields the drawn pouch, label and quantity tool need (also met by the normalized products). */
+export type GradeLike = Pick<Grade, "slug" | "code" | "listed" | "producer" | "family" | "type" | "process" | "mfi" | "moq" | "packing" | "delivery">;
+
 export function gradeSlug(g: Grade): string {
   return g.slug;
 }
 
-export function gradeTitle(g: Grade): string {
+export function gradeTitle(g: Pick<Grade, "code" | "listed">): string {
   return g.code ?? g.listed;
 }
 
@@ -109,14 +112,14 @@ export function searchGrades(query: string, list: Grade[] = grades): Grade[] {
 }
 
 /** Kilograms per bag, read from the listed packing. Most grades ship in 25 kg sacks; a few in 1100 kg jumbo bags. */
-export function packKg(g: Grade): number {
+export function packKg(g: Pick<Grade, "packing">): number {
   const p = (g.packing ?? "").toLowerCase();
   if (/1100\s*kg/.test(p)) return 1100;
   return 25;
 }
 
 /** Minimum order in kilograms, from the listing (null when not stated). */
-export function moqKg(g: Grade): number | null {
+export function moqKg(g: Pick<Grade, "moq">): number | null {
   const m = (g.moq ?? "").match(/([\d.]+)\s*kg/i);
   return m ? Number(m[1]) : null;
 }

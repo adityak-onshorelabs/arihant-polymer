@@ -6,14 +6,14 @@
  * (reference: registry.watermelon.sh/r/scrub-slider.json, stepper.json): kept a
  * scrubbable track and +/- steps; rebuilt on a native range input (keyboard and
  * screen reader support for free) with a number field, a seal-rib track and a
- * rubine pellet thumb. Arithmetic only: bags = tonnes x 1000 / bag weight from
+ * brand-blue pellet thumb. Arithmetic only: bags = tonnes x 1000 / bag weight from
  * the grade's listed packing. Minimum order and delivery come from the listing.
  */
 
 import Link from "next/link";
 import { useId, useState } from "react";
 import { ArrowRight, Check, Minus, Plus } from "lucide-react";
-import { gradeTitle, moqKg, packKg, type Grade } from "@/content/catalogue";
+import { gradeTitle, moqKg, packKg, type GradeLike } from "@/content/catalogue";
 import { terms } from "@/content/site";
 import { cn } from "@/lib/utils";
 import { btnDose } from "./ui";
@@ -24,7 +24,7 @@ const STEP = 0.5;
 const PRESETS = [1, 5, 10, 20];
 const fmt = new Intl.NumberFormat("en-IN", { maximumFractionDigits: 2 });
 
-export function QuantityToBags({ grade, initial = 5, className }: { grade: Grade; initial?: number; className?: string }) {
+export function QuantityToBags({ grade, initial = 5, className }: { grade: GradeLike; initial?: number; className?: string }) {
   const [t, setT] = useState(initial);
   const [text, setText] = useState(String(initial));
   const id = useId();
@@ -152,7 +152,7 @@ export function QuantityToBags({ grade, initial = 5, className }: { grade: Grade
         </p>
 
         <ul className="mt-6 flex flex-col gap-x-8 gap-y-2 border-t border-seal pt-5 text-[0.95rem] xl:flex-row">
-          <li className={cn("flex items-start gap-2", belowMoq && "text-dose-deep")}>
+          <li className={cn("flex items-start gap-2", belowMoq && "text-error")}>
             {belowMoq ? <span className="pellet mt-1.5" aria-hidden /> : <Check aria-hidden className="mt-0.5 size-4 shrink-0" />}
             <span>{moq ? (belowMoq ? `Below the listed minimum order of ${fmt.format(moq)} kg` : `Above the listed minimum order of ${fmt.format(moq)} kg`) : `Minimum order: ask Arihant (usually ${terms.moq})`}</span>
           </li>

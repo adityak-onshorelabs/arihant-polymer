@@ -1,0 +1,6606 @@
+{
+ "counts": {
+  "workbookCandidateRows": 578,
+  "workbook": {
+   "rows": 578,
+   "imported": 558,
+   "merged": 14,
+   "held": 6
+  },
+  "distinctExactLabelPairs": 564,
+  "repeatedExactLabelOccurrences": 14,
+  "website": {
+   "rows": 236,
+   "imported": 90,
+   "merged": 126,
+   "held": 20
+  },
+  "publishedProducts": 648,
+  "fromWorkbooks": 558,
+  "withWebsiteListing": 113,
+  "websiteOnly": 90,
+  "heldWorkbookRows": 6,
+  "heldWebsiteListings": 20,
+  "sideNotesHeld": 2,
+  "workbookBalanced": true,
+  "websiteBalanced": true
+ },
+ "tabs": [
+  {
+   "workbook": "LDPE workbook",
+   "tab": "ldpe non slip",
+   "nonEmptyRows": 11,
+   "headerRows": 1,
+   "emptyOrPlaceholder": 0,
+   "candidates": 10
+  },
+  {
+   "workbook": "LDPE workbook",
+   "tab": "LDPE HEAVY DUTY",
+   "nonEmptyRows": 16,
+   "headerRows": 1,
+   "emptyOrPlaceholder": 0,
+   "candidates": 15
+  },
+  {
+   "workbook": "LDPE workbook",
+   "tab": "LD GP",
+   "nonEmptyRows": 15,
+   "headerRows": 1,
+   "emptyOrPlaceholder": 1,
+   "candidates": 13
+  },
+  {
+   "workbook": "LDPE workbook",
+   "tab": "LD MILK POUCH",
+   "nonEmptyRows": 10,
+   "headerRows": 1,
+   "emptyOrPlaceholder": 0,
+   "candidates": 9
+  },
+  {
+   "workbook": "LDPE workbook",
+   "tab": "LD LAMINATION",
+   "nonEmptyRows": 13,
+   "headerRows": 1,
+   "emptyOrPlaceholder": 0,
+   "candidates": 12
+  },
+  {
+   "workbook": "LDPE workbook",
+   "tab": "Sheet6",
+   "nonEmptyRows": 0,
+   "headerRows": 0,
+   "emptyOrPlaceholder": 0,
+   "candidates": 0,
+   "note": "empty tab"
+  },
+  {
+   "workbook": "Mixed polymer workbook",
+   "tab": "GPPS",
+   "nonEmptyRows": 10,
+   "headerRows": 1,
+   "emptyOrPlaceholder": 0,
+   "candidates": 9
+  },
+  {
+   "workbook": "Mixed polymer workbook",
+   "tab": "HIPS",
+   "nonEmptyRows": 6,
+   "headerRows": 1,
+   "emptyOrPlaceholder": 0,
+   "candidates": 5
+  },
+  {
+   "workbook": "Mixed polymer workbook",
+   "tab": "EVA",
+   "nonEmptyRows": 14,
+   "headerRows": 1,
+   "emptyOrPlaceholder": 0,
+   "candidates": 13
+  },
+  {
+   "workbook": "Mixed polymer workbook",
+   "tab": "PVC",
+   "nonEmptyRows": 32,
+   "headerRows": 1,
+   "emptyOrPlaceholder": 0,
+   "candidates": 31
+  },
+  {
+   "workbook": "Mixed polymer workbook",
+   "tab": "PET",
+   "nonEmptyRows": 7,
+   "headerRows": 1,
+   "emptyOrPlaceholder": 0,
+   "candidates": 6
+  },
+  {
+   "workbook": "Mixed polymer workbook",
+   "tab": "LLDPE",
+   "nonEmptyRows": 131,
+   "headerRows": 1,
+   "emptyOrPlaceholder": 0,
+   "candidates": 130
+  },
+  {
+   "workbook": "Mixed polymer workbook",
+   "tab": "HDPE",
+   "nonEmptyRows": 133,
+   "headerRows": 1,
+   "emptyOrPlaceholder": 0,
+   "candidates": 132
+  },
+  {
+   "workbook": "Mixed polymer workbook",
+   "tab": "ABS",
+   "nonEmptyRows": 1,
+   "headerRows": 1,
+   "emptyOrPlaceholder": 0,
+   "candidates": 0
+  },
+  {
+   "workbook": "PP Raffia workbook",
+   "tab": "PP Raffia",
+   "nonEmptyRows": 23,
+   "headerRows": 1,
+   "emptyOrPlaceholder": 0,
+   "candidates": 22
+  },
+  {
+   "workbook": "PP Raffia workbook",
+   "tab": "Sheet2",
+   "nonEmptyRows": 0,
+   "headerRows": 0,
+   "emptyOrPlaceholder": 0,
+   "candidates": 0,
+   "note": "empty tab"
+  },
+  {
+   "workbook": "Grade List for Website",
+   "tab": "PP RANDOM",
+   "nonEmptyRows": 42,
+   "headerRows": 4,
+   "emptyOrPlaceholder": 0,
+   "candidates": 38
+  },
+  {
+   "workbook": "Grade List for Website",
+   "tab": "PP HOMO",
+   "nonEmptyRows": 39,
+   "headerRows": 2,
+   "emptyOrPlaceholder": 1,
+   "candidates": 36
+  },
+  {
+   "workbook": "Grade List for Website",
+   "tab": "PP RANDOM 30+",
+   "nonEmptyRows": 13,
+   "headerRows": 1,
+   "emptyOrPlaceholder": 0,
+   "candidates": 12
+  },
+  {
+   "workbook": "Grade List for Website",
+   "tab": "PPTQ",
+   "nonEmptyRows": 15,
+   "headerRows": 1,
+   "emptyOrPlaceholder": 5,
+   "candidates": 9
+  },
+  {
+   "workbook": "Grade List for Website",
+   "tab": "PP LAMINATION",
+   "nonEmptyRows": 24,
+   "headerRows": 1,
+   "emptyOrPlaceholder": 8,
+   "candidates": 15
+  },
+  {
+   "workbook": "Grade List for Website",
+   "tab": "PP FIBRE",
+   "nonEmptyRows": 3,
+   "headerRows": 1,
+   "emptyOrPlaceholder": 0,
+   "candidates": 2
+  },
+  {
+   "workbook": "Grade List for Website",
+   "tab": "VISTAMAXX",
+   "nonEmptyRows": 15,
+   "headerRows": 1,
+   "emptyOrPlaceholder": 8,
+   "candidates": 6
+  },
+  {
+   "workbook": "Grade List for Website",
+   "tab": "PP THERMOFORMING",
+   "nonEmptyRows": 10,
+   "headerRows": 1,
+   "emptyOrPlaceholder": 6,
+   "candidates": 3
+  },
+  {
+   "workbook": "Grade List for Website",
+   "tab": "PP CO POLYMER",
+   "nonEmptyRows": 54,
+   "headerRows": 4,
+   "emptyOrPlaceholder": 0,
+   "candidates": 50
+  }
+ ],
+ "perPolymer": {
+  "PP": 212,
+  "HDPE": 154,
+  "LLDPE": 135,
+  "LDPE": 65,
+  "PS": 22,
+  "PVC": 33,
+  "PET": 10,
+  "EVA": 13,
+  "OTHER": 4
+ },
+ "perGroup": {
+  "LDPE / Non-slip": 11,
+  "LDPE / Heavy Duty": 15,
+  "LDPE / General Purpose": 13,
+  "LDPE / Milk Pouch": 8,
+  "LDPE / Lamination": 14,
+  "PS / GPPS": 16,
+  "PS / HIPS": 6,
+  "EVA / Moulding": 5,
+  "EVA / Film": 1,
+  "EVA / Hot Melt Adhesive": 3,
+  "EVA / 28% VA": 4,
+  "PVC / Suspension Resin": 33,
+  "PET / Bottle Grade": 10,
+  "LLDPE / Film": 98,
+  "LLDPE / Drip Irrigation": 7,
+  "LLDPE / Rotomoulding": 11,
+  "LLDPE / Extrusion Coating / Lamination": 7,
+  "LLDPE / Moulding": 9,
+  "HDPE / Blow Moulding": 46,
+  "HDPE / (unassigned)": 4,
+  "HDPE / Film / HM Film": 27,
+  "HDPE / Cable": 1,
+  "HDPE / Moulding": 25,
+  "HDPE / Pipe": 31,
+  "HDPE / Raffia": 21,
+  "PP / Raffia": 26,
+  "PP / Random": 44,
+  "PP / Copolymer": 56,
+  "PP / Homopolymer": 44,
+  "PP / TQ Film": 11,
+  "PP / Lamination": 15,
+  "PP / Fibre": 2,
+  "PP / Vistamaxx": 6,
+  "PP / Thermoforming": 4,
+  "OTHER / ABS": 3,
+  "PP / (unassigned)": 9,
+  "LDPE / (unassigned)": 4,
+  "LDPE / Injection": 1,
+  "LLDPE / (unassigned)": 3,
+  "OTHER / Additives": 1
+ },
+ "flagCount": {
+  "approved-alias": 104,
+  "auto-linked-code": 3,
+  "code-has-annotation": 8,
+  "mfi-missing": 38,
+  "value-disputed": 27,
+  "numeric-cell-code": 19,
+  "mdpe-label-review": 1,
+  "subgroup-unassigned": 20,
+  "website-code-written": 2,
+  "multiple-uses-in-one-label": 1,
+  "possible-duplicate": 2,
+  "possible-duplicate-pending-alias": 4,
+  "multiple-groups": 2,
+  "brand-misspelt": 8,
+  "website-only": 90,
+  "not-in-client-workbooks": 4,
+  "possible-match": 30
+ },
+ "datasheetStates": {
+  "verified": 0,
+  "provided-flag": 50,
+  "na": 1,
+  "unknown": 597
+ },
+ "disputes": [
+  {
+   "id": "reliance--1070la17",
+   "workbook": "7 g/10 min",
+   "website": "8.5 g/10 min"
+  },
+  {
+   "id": "lg-chem--ls100h",
+   "workbook": "66",
+   "website": "67"
+  },
+  {
+   "id": "opal--f2001s",
+   "workbook": "1 g/10 min",
+   "website": "0.9 g/10 min"
+  },
+  {
+   "id": "reliance--e19010",
+   "workbook": "1 g/10 min",
+   "website": "20 g/10 min"
+  },
+  {
+   "id": "reliance--jf18020",
+   "workbook": "2 g/10 min",
+   "website": "2.3 g/10 min"
+  },
+  {
+   "id": "hmel--b0155d",
+   "workbook": "35 g/10 min",
+   "website": "0.35 g/10 min"
+  },
+  {
+   "id": "reliance--f46003",
+   "workbook": "3 g/10 min",
+   "website": "0.3 g/10 min"
+  },
+  {
+   "id": "reliance--s42005",
+   "workbook": "5 g/10 min",
+   "website": "0.55 g/10 min"
+  },
+  {
+   "id": "haldia--t9",
+   "workbook": "1 g/10 min",
+   "website": "1.1 g/10 min"
+  },
+  {
+   "id": "marlex--tr144",
+   "workbook": "18 g/10 min",
+   "website": "0.18 g/10 min"
+  },
+  {
+   "id": "hmel--f0050d",
+   "workbook": "5 g/10 min",
+   "website": "0.05 g/10 min"
+  },
+  {
+   "id": "haldia--f5400",
+   "workbook": "9 g/10 min",
+   "website": "0.09 g/10 min"
+  },
+  {
+   "id": "reliance--46gp009",
+   "workbook": "1 g/10 min",
+   "website": "0.9 g/10 min"
+  },
+  {
+   "id": "hmel--f0146d",
+   "workbook": "18 g/10 min",
+   "website": "0.18 g/10 min"
+  },
+  {
+   "id": "opal--rh03",
+   "workbook": "3 g/10 min",
+   "website": "3.3 g/10 min"
+  },
+  {
+   "id": "reliance--h030sg",
+   "workbook": "3.2 g/10 min",
+   "website": "3.4 g/10 min"
+  },
+  {
+   "id": "lyondellbasell--hp456j",
+   "workbook": "3.3 g/10 min",
+   "website": "3.4 g/10 min"
+  },
+  {
+   "id": "mrpl--hr003",
+   "workbook": "3.4 g/10 min",
+   "website": "3.5 g/10 min"
+  },
+  {
+   "id": "hmel--r03rr",
+   "workbook": "4.5 g/10 min",
+   "website": "3.4 g/10 min"
+  },
+  {
+   "id": "reliance--sr20nc",
+   "workbook": "2 g/10 min",
+   "website": "1.9 g/10 min"
+  },
+  {
+   "id": "opal--mh13",
+   "workbook": "13 g/10 min",
+   "website": "13.5 g/10 min"
+  },
+  {
+   "id": "mrpl--hf010",
+   "workbook": "10 g/10 min",
+   "website": "10.5 g/10 min"
+  },
+  {
+   "id": "reliance--h100ey",
+   "workbook": "10 g/10 min",
+   "website": "11 g/10 min"
+  },
+  {
+   "id": "reliance--mi3530",
+   "workbook": "3.5 g/10 min",
+   "website": "3 g/10 min"
+  },
+  {
+   "id": "reliance--c080mt",
+   "workbook": "8 g/10 min",
+   "website": "9.5 g/10 min"
+  },
+  {
+   "id": "reliance--b650mn",
+   "workbook": "65 g/10 min",
+   "website": "70 g/10 min"
+  },
+  {
+   "id": "reliance--b400mn",
+   "workbook": "35 g/10 min",
+   "website": "38 g/10 min"
+  }
+ ],
+ "possibleDupes": [
+  [
+   "lyondellbasell--5831-d",
+   "lyondellbasell--5831d"
+  ]
+ ],
+ "crossBrand": [
+  {
+   "code": "1540",
+   "brands": [
+    "Tabriz",
+    "Megabiz"
+   ],
+   "ids": [
+    "tabriz--1540",
+    "megabiz--1540"
+   ],
+   "pendingAlias": false
+  },
+  {
+   "code": "SP660",
+   "brands": [
+    "TPC",
+    "SCG"
+   ],
+   "ids": [
+    "tpc--sp660",
+    "scg--sp660"
+   ],
+   "pendingAlias": false
+  },
+  {
+   "code": "SG-5",
+   "brands": [
+    "Dongxing",
+    "Xinfa",
+    "East Hope",
+    "Erdos",
+    "Zhongtai"
+   ],
+   "ids": [
+    "dongxing--sg-5",
+    "xinfa--sg-5",
+    "east-hope--sg-5",
+    "erdos--sg-5",
+    "zhongtai--sg-5"
+   ],
+   "pendingAlias": false
+  },
+  {
+   "code": "5502BN",
+   "brands": [
+    "GS Caltex",
+    "Lotrene",
+    "Marlex"
+   ],
+   "ids": [
+    "gs-caltex--5502bn",
+    "lotrene--5502bn",
+    "marlex--5502bn"
+   ],
+   "pendingAlias": false
+  },
+  {
+   "code": "TR144",
+   "brands": [
+    "Lotrene",
+    "Marlex"
+   ],
+   "ids": [
+    "lotrene--tr144",
+    "marlex--tr144"
+   ],
+   "pendingAlias": false
+  },
+  {
+   "code": "004DP44",
+   "brands": [
+    "IOCL",
+    "OPaL"
+   ],
+   "ids": [
+    "iocl--004dp44",
+    "opal--004dp44"
+   ],
+   "pendingAlias": false
+  },
+  {
+   "code": "HR003",
+   "brands": [
+    "MRPL",
+    "Mangpol"
+   ],
+   "ids": [
+    "mrpl--hr003",
+    "mangpol--hr003"
+   ],
+   "pendingAlias": true
+  },
+  {
+   "code": "H154X",
+   "brands": [
+    "Advanced",
+    "Advance Petro"
+   ],
+   "ids": [
+    "advanced--h154x",
+    "advance-petro--h154x"
+   ],
+   "pendingAlias": true
+  }
+ ],
+ "datasheetMap": [],
+ "rows": [
+  {
+   "file": "LDPE workbook",
+   "tab": "ldpe non slip",
+   "row": 2,
+   "outcome": "imported",
+   "id": "exxonmobil--ft5230"
+  },
+  {
+   "file": "LDPE workbook",
+   "tab": "ldpe non slip",
+   "row": 3,
+   "outcome": "imported",
+   "id": "lyondellbasell--2421h"
+  },
+  {
+   "file": "LDPE workbook",
+   "tab": "ldpe non slip",
+   "row": 4,
+   "outcome": "imported",
+   "id": "sabic--hp2023nn"
+  },
+  {
+   "file": "LDPE workbook",
+   "tab": "ldpe non slip",
+   "row": 5,
+   "outcome": "imported",
+   "id": "borouge--ft6230"
+  },
+  {
+   "file": "LDPE workbook",
+   "tab": "ldpe non slip",
+   "row": 6,
+   "outcome": "imported",
+   "id": "reliance--j1020ff20"
+  },
+  {
+   "file": "LDPE workbook",
+   "tab": "ldpe non slip",
+   "row": 7,
+   "outcome": "imported",
+   "id": "reliance--j1020fa20"
+  },
+  {
+   "file": "LDPE workbook",
+   "tab": "ldpe non slip",
+   "row": 8,
+   "outcome": "imported",
+   "id": "exxonmobil--2022-bw"
+  },
+  {
+   "file": "LDPE workbook",
+   "tab": "ldpe non slip",
+   "row": 9,
+   "outcome": "imported",
+   "id": "sabic--2025nn"
+  },
+  {
+   "file": "LDPE workbook",
+   "tab": "ldpe non slip",
+   "row": 10,
+   "outcome": "imported",
+   "id": "plaslene--ld020d"
+  },
+  {
+   "file": "LDPE workbook",
+   "tab": "ldpe non slip",
+   "row": 11,
+   "outcome": "imported",
+   "id": "star-resin--l2920"
+  },
+  {
+   "file": "LDPE workbook",
+   "tab": "LDPE HEAVY DUTY",
+   "row": 2,
+   "outcome": "imported",
+   "id": "reliance--22fa002-baroda"
+  },
+  {
+   "file": "LDPE workbook",
+   "tab": "LDPE HEAVY DUTY",
+   "row": 3,
+   "outcome": "imported",
+   "id": "reliance--j22fa002"
+  },
+  {
+   "file": "LDPE workbook",
+   "tab": "LDPE HEAVY DUTY",
+   "row": 4,
+   "outcome": "imported",
+   "id": "velogy--l0400"
+  },
+  {
+   "file": "LDPE workbook",
+   "tab": "LDPE HEAVY DUTY",
+   "row": 5,
+   "outcome": "imported",
+   "id": "lyondellbasell--2221d"
+  },
+  {
+   "file": "LDPE workbook",
+   "tab": "LDPE HEAVY DUTY",
+   "row": 6,
+   "outcome": "imported",
+   "id": "dow--150e"
+  },
+  {
+   "file": "LDPE workbook",
+   "tab": "LDPE HEAVY DUTY",
+   "row": 7,
+   "outcome": "imported",
+   "id": "lyondellbasell--2420d"
+  },
+  {
+   "file": "LDPE workbook",
+   "tab": "LDPE HEAVY DUTY",
+   "row": 8,
+   "outcome": "imported",
+   "id": "gc--ld2420d"
+  },
+  {
+   "file": "LDPE workbook",
+   "tab": "LDPE HEAVY DUTY",
+   "row": 9,
+   "outcome": "imported",
+   "id": "lotrene--fe3000"
+  },
+  {
+   "file": "LDPE workbook",
+   "tab": "LDPE HEAVY DUTY",
+   "row": 10,
+   "outcome": "imported",
+   "id": "exxonmobil--03322-bw1"
+  },
+  {
+   "file": "LDPE workbook",
+   "tab": "LDPE HEAVY DUTY",
+   "row": 11,
+   "outcome": "imported",
+   "id": "lotte--ldf265yz"
+  },
+  {
+   "file": "LDPE workbook",
+   "tab": "LDPE HEAVY DUTY",
+   "row": 12,
+   "outcome": "imported",
+   "id": "formosa--fr2233c"
+  },
+  {
+   "file": "LDPE workbook",
+   "tab": "LDPE HEAVY DUTY",
+   "row": 13,
+   "outcome": "imported",
+   "id": "reliance--j22fa002e"
+  },
+  {
+   "file": "LDPE workbook",
+   "tab": "LDPE HEAVY DUTY",
+   "row": 14,
+   "outcome": "imported",
+   "id": "reliance--j1007fa20"
+  },
+  {
+   "file": "LDPE workbook",
+   "tab": "LDPE HEAVY DUTY",
+   "row": 15,
+   "outcome": "imported",
+   "id": "lotrene--fe8000"
+  },
+  {
+   "file": "LDPE workbook",
+   "tab": "LDPE HEAVY DUTY",
+   "row": 16,
+   "outcome": "imported",
+   "id": "borouge--fb3003"
+  },
+  {
+   "file": "LDPE workbook",
+   "tab": "LD GP",
+   "row": 3,
+   "outcome": "imported",
+   "id": "reliance--j24fx030"
+  },
+  {
+   "file": "LDPE workbook",
+   "tab": "LD GP",
+   "row": 4,
+   "outcome": "imported",
+   "id": "dow--582e"
+  },
+  {
+   "file": "LDPE workbook",
+   "tab": "LD GP",
+   "row": 5,
+   "outcome": "imported",
+   "id": "tasnee--4025as"
+  },
+  {
+   "file": "LDPE workbook",
+   "tab": "LD GP",
+   "row": 6,
+   "outcome": "imported",
+   "id": "lyondellbasell--2427k"
+  },
+  {
+   "file": "LDPE workbook",
+   "tab": "LD GP",
+   "row": 7,
+   "outcome": "imported",
+   "id": "sabic--hp4024wn"
+  },
+  {
+   "file": "LDPE workbook",
+   "tab": "LD GP",
+   "row": 8,
+   "outcome": "imported",
+   "id": "exxonmobil--4023-at"
+  },
+  {
+   "file": "LDPE workbook",
+   "tab": "LD GP",
+   "row": 9,
+   "outcome": "imported",
+   "id": "lyondellbasell--2227k"
+  },
+  {
+   "file": "LDPE workbook",
+   "tab": "LD GP",
+   "row": 10,
+   "outcome": "imported",
+   "id": "reliance--j24fs040"
+  },
+  {
+   "file": "LDPE workbook",
+   "tab": "LD GP",
+   "row": 11,
+   "outcome": "imported",
+   "id": "lyondellbasell--2421k"
+  },
+  {
+   "file": "LDPE workbook",
+   "tab": "LD GP",
+   "row": 12,
+   "outcome": "imported",
+   "id": "reliance--j24fa040"
+  },
+  {
+   "file": "LDPE workbook",
+   "tab": "LD GP",
+   "row": 13,
+   "outcome": "imported",
+   "id": "lotrene--fd0474"
+  },
+  {
+   "file": "LDPE workbook",
+   "tab": "LD GP",
+   "row": 14,
+   "outcome": "imported",
+   "id": "lotte--ldf260gg"
+  },
+  {
+   "file": "LDPE workbook",
+   "tab": "LD GP",
+   "row": 15,
+   "outcome": "imported",
+   "id": "sabic--hp4023"
+  },
+  {
+   "file": "LDPE workbook",
+   "tab": "LD MILK POUCH",
+   "row": 2,
+   "outcome": "imported",
+   "id": "reliance--j1005fy20"
+  },
+  {
+   "file": "LDPE workbook",
+   "tab": "LD MILK POUCH",
+   "row": 3,
+   "outcome": "imported",
+   "id": "lyondellbasell--2427f"
+  },
+  {
+   "file": "LDPE workbook",
+   "tab": "LD MILK POUCH",
+   "row": 4,
+   "outcome": "imported",
+   "id": "innoplus--2426f"
+  },
+  {
+   "file": "LDPE workbook",
+   "tab": "LD MILK POUCH",
+   "row": 5,
+   "outcome": "imported",
+   "id": "velogy--l0650"
+  },
+  {
+   "file": "LDPE workbook",
+   "tab": "LD MILK POUCH",
+   "row": 6,
+   "outcome": "imported",
+   "id": "dow--312e"
+  },
+  {
+   "file": "LDPE workbook",
+   "tab": "LD MILK POUCH",
+   "row": 7,
+   "outcome": "imported",
+   "id": "sabic--hp0723jn"
+  },
+  {
+   "file": "LDPE workbook",
+   "tab": "LD MILK POUCH",
+   "row": 8,
+   "outcome": "imported",
+   "id": "lyondellbasell--2421f"
+  },
+  {
+   "file": "LDPE workbook",
+   "tab": "LD MILK POUCH",
+   "row": 9,
+   "outcome": "imported",
+   "id": "exxonmobil--07523-bw-nonslip"
+  },
+  {
+   "file": "LDPE workbook",
+   "tab": "LD MILK POUCH",
+   "row": 10,
+   "outcome": "held",
+   "reason": "incomplete grade code '(grade cut off)'"
+  },
+  {
+   "file": "LDPE workbook",
+   "tab": "LD LAMINATION",
+   "row": 2,
+   "outcome": "imported",
+   "id": "dow--ec7000"
+  },
+  {
+   "file": "LDPE workbook",
+   "tab": "LD LAMINATION",
+   "row": 3,
+   "outcome": "imported",
+   "id": "sabic--7019ec"
+  },
+  {
+   "file": "LDPE workbook",
+   "tab": "LD LAMINATION",
+   "row": 4,
+   "outcome": "imported",
+   "id": "scg--d777c"
+  },
+  {
+   "file": "LDPE workbook",
+   "tab": "LD LAMINATION",
+   "row": 5,
+   "outcome": "imported",
+   "id": "titan--801yy"
+  },
+  {
+   "file": "LDPE workbook",
+   "tab": "LD LAMINATION",
+   "row": 6,
+   "outcome": "imported",
+   "id": "reliance--1070la17"
+  },
+  {
+   "file": "LDPE workbook",
+   "tab": "LD LAMINATION",
+   "row": 7,
+   "outcome": "imported",
+   "id": "apc--c7100"
+  },
+  {
+   "file": "LDPE workbook",
+   "tab": "LD LAMINATION",
+   "row": 8,
+   "outcome": "imported",
+   "id": "polene--jm1018"
+  },
+  {
+   "file": "LDPE workbook",
+   "tab": "LD LAMINATION",
+   "row": 9,
+   "outcome": "imported",
+   "id": "formosa--taisox-6520g"
+  },
+  {
+   "file": "LDPE workbook",
+   "tab": "LD LAMINATION",
+   "row": 10,
+   "outcome": "imported",
+   "id": "repsol--1970c"
+  },
+  {
+   "file": "LDPE workbook",
+   "tab": "LD LAMINATION",
+   "row": 11,
+   "outcome": "imported",
+   "id": "hanwha--955"
+  },
+  {
+   "file": "LDPE workbook",
+   "tab": "LD LAMINATION",
+   "row": 12,
+   "outcome": "imported",
+   "id": "dow--722"
+  },
+  {
+   "file": "LDPE workbook",
+   "tab": "LD LAMINATION",
+   "row": 13,
+   "outcome": "imported",
+   "id": "lotrene--la0710-lotrene"
+  },
+  {
+   "file": "Mixed polymer workbook",
+   "tab": "GPPS",
+   "row": 2,
+   "outcome": "imported",
+   "id": "supreme--sc201lv"
+  },
+  {
+   "file": "Mixed polymer workbook",
+   "tab": "GPPS",
+   "row": 3,
+   "outcome": "imported",
+   "id": "supreme--sc200"
+  },
+  {
+   "file": "Mixed polymer workbook",
+   "tab": "GPPS",
+   "row": 4,
+   "outcome": "imported",
+   "id": "supreme--sc203el"
+  },
+  {
+   "file": "Mixed polymer workbook",
+   "tab": "GPPS",
+   "row": 5,
+   "outcome": "imported",
+   "id": "polimaxx--gp150"
+  },
+  {
+   "file": "Mixed polymer workbook",
+   "tab": "GPPS",
+   "row": 6,
+   "outcome": "imported",
+   "id": "stl--stl525"
+  },
+  {
+   "file": "Mixed polymer workbook",
+   "tab": "GPPS",
+   "row": 7,
+   "outcome": "imported",
+   "id": "tabriz--1551"
+  },
+  {
+   "file": "Mixed polymer workbook",
+   "tab": "GPPS",
+   "row": 8,
+   "outcome": "imported",
+   "id": "vercell--324"
+  },
+  {
+   "file": "Mixed polymer workbook",
+   "tab": "GPPS",
+   "row": 9,
+   "outcome": "imported",
+   "id": "tabriz--1540"
+  },
+  {
+   "file": "Mixed polymer workbook",
+   "tab": "GPPS",
+   "row": 10,
+   "outcome": "imported",
+   "id": "supreme--sc206"
+  },
+  {
+   "file": "Mixed polymer workbook",
+   "tab": "HIPS",
+   "row": 2,
+   "outcome": "imported",
+   "id": "supreme--sh731e"
+  },
+  {
+   "file": "Mixed polymer workbook",
+   "tab": "HIPS",
+   "row": 3,
+   "outcome": "imported",
+   "id": "stl--stl88"
+  },
+  {
+   "file": "Mixed polymer workbook",
+   "tab": "HIPS",
+   "row": 4,
+   "outcome": "imported",
+   "id": "supreme--sh300"
+  },
+  {
+   "file": "Mixed polymer workbook",
+   "tab": "HIPS",
+   "row": 5,
+   "outcome": "imported",
+   "id": "supreme--sh450"
+  },
+  {
+   "file": "Mixed polymer workbook",
+   "tab": "HIPS",
+   "row": 6,
+   "outcome": "imported",
+   "id": "polimaxx--hi650"
+  },
+  {
+   "file": "Mixed polymer workbook",
+   "tab": "EVA",
+   "row": 2,
+   "outcome": "imported",
+   "id": "hanwha--6319"
+  },
+  {
+   "file": "Mixed polymer workbook",
+   "tab": "EVA",
+   "row": 3,
+   "outcome": "imported",
+   "id": "sipchem--2518"
+  },
+  {
+   "file": "Mixed polymer workbook",
+   "tab": "EVA",
+   "row": 4,
+   "outcome": "imported",
+   "id": "lotte--lvs430"
+  },
+  {
+   "file": "Mixed polymer workbook",
+   "tab": "EVA",
+   "row": 5,
+   "outcome": "imported",
+   "id": "hanwha--2319"
+  },
+  {
+   "file": "Mixed polymer workbook",
+   "tab": "EVA",
+   "row": 6,
+   "outcome": "imported",
+   "id": "lg-chem--es28005"
+  },
+  {
+   "file": "Mixed polymer workbook",
+   "tab": "EVA",
+   "row": 7,
+   "outcome": "imported",
+   "id": "polene--mv1055"
+  },
+  {
+   "file": "Mixed polymer workbook",
+   "tab": "EVA",
+   "row": 8,
+   "outcome": "imported",
+   "id": "lg-chem--ea-28400"
+  },
+  {
+   "file": "Mixed polymer workbook",
+   "tab": "EVA",
+   "row": 9,
+   "outcome": "imported",
+   "id": "lg-chem--28025"
+  },
+  {
+   "file": "Mixed polymer workbook",
+   "tab": "EVA",
+   "row": 10,
+   "outcome": "imported",
+   "id": "lotte--va800"
+  },
+  {
+   "file": "Mixed polymer workbook",
+   "tab": "EVA",
+   "row": 11,
+   "outcome": "imported",
+   "id": "dow--p2808r"
+  },
+  {
+   "file": "Mixed polymer workbook",
+   "tab": "EVA",
+   "row": 12,
+   "outcome": "imported",
+   "id": "formosa--7760s"
+  },
+  {
+   "file": "Mixed polymer workbook",
+   "tab": "EVA",
+   "row": 13,
+   "outcome": "imported",
+   "id": "hanwha--6631"
+  },
+  {
+   "file": "Mixed polymer workbook",
+   "tab": "EVA",
+   "row": 14,
+   "outcome": "imported",
+   "id": "hanwha--e282pv"
+  },
+  {
+   "file": "Mixed polymer workbook",
+   "tab": "PVC",
+   "row": 2,
+   "outcome": "imported",
+   "id": "formosa--b57"
+  },
+  {
+   "file": "Mixed polymer workbook",
+   "tab": "PVC",
+   "row": 3,
+   "outcome": "imported",
+   "id": "asahimas--fj-57"
+  },
+  {
+   "file": "Mixed polymer workbook",
+   "tab": "PVC",
+   "row": 4,
+   "outcome": "imported",
+   "id": "siamvic--258rb"
+  },
+  {
+   "file": "Mixed polymer workbook",
+   "tab": "PVC",
+   "row": 5,
+   "outcome": "imported",
+   "id": "westlake--1230p"
+  },
+  {
+   "file": "Mixed polymer workbook",
+   "tab": "PVC",
+   "row": 6,
+   "outcome": "imported",
+   "id": "asc--fj-65-r"
+  },
+  {
+   "file": "Mixed polymer workbook",
+   "tab": "PVC",
+   "row": 7,
+   "outcome": "imported",
+   "id": "cgpc--h66"
+  },
+  {
+   "file": "Mixed polymer workbook",
+   "tab": "PVC",
+   "row": 8,
+   "outcome": "held",
+   "reason": "brand label 'Other' is not a brand"
+  },
+  {
+   "file": "Mixed polymer workbook",
+   "tab": "PVC",
+   "row": 9,
+   "outcome": "imported",
+   "id": "taiyo--th1000"
+  },
+  {
+   "file": "Mixed polymer workbook",
+   "tab": "PVC",
+   "row": 10,
+   "outcome": "imported",
+   "id": "tpc--sp660"
+  },
+  {
+   "file": "Mixed polymer workbook",
+   "tab": "PVC",
+   "row": 11,
+   "outcome": "imported",
+   "id": "siamvic--266rc"
+  },
+  {
+   "file": "Mixed polymer workbook",
+   "tab": "PVC",
+   "row": 12,
+   "outcome": "imported",
+   "id": "lg-chem--ls100h"
+  },
+  {
+   "file": "Mixed polymer workbook",
+   "tab": "PVC",
+   "row": 13,
+   "outcome": "imported",
+   "id": "hanwha--p1000f"
+  },
+  {
+   "file": "Mixed polymer workbook",
+   "tab": "PVC",
+   "row": 14,
+   "outcome": "imported",
+   "id": "dongxing--sg-5"
+  },
+  {
+   "file": "Mixed polymer workbook",
+   "tab": "PVC",
+   "row": 15,
+   "outcome": "held",
+   "reason": "brand label 'Other' is not a brand"
+  },
+  {
+   "file": "Mixed polymer workbook",
+   "tab": "PVC",
+   "row": 16,
+   "outcome": "imported",
+   "id": "xinfa--sg-5"
+  },
+  {
+   "file": "Mixed polymer workbook",
+   "tab": "PVC",
+   "row": 17,
+   "outcome": "imported",
+   "id": "east-hope--sg-5"
+  },
+  {
+   "file": "Mixed polymer workbook",
+   "tab": "PVC",
+   "row": 18,
+   "outcome": "imported",
+   "id": "lotrene--k-67"
+  },
+  {
+   "file": "Mixed polymer workbook",
+   "tab": "PVC",
+   "row": 19,
+   "outcome": "imported",
+   "id": "reliance--67ber01"
+  },
+  {
+   "file": "Mixed polymer workbook",
+   "tab": "PVC",
+   "row": 20,
+   "outcome": "imported",
+   "id": "agc--266gb"
+  },
+  {
+   "file": "Mixed polymer workbook",
+   "tab": "PVC",
+   "row": 21,
+   "outcome": "imported",
+   "id": "dcm-shriram--sr10a"
+  },
+  {
+   "file": "Mixed polymer workbook",
+   "tab": "PVC",
+   "row": 22,
+   "outcome": "imported",
+   "id": "formosa--s65"
+  },
+  {
+   "file": "Mixed polymer workbook",
+   "tab": "PVC",
+   "row": 23,
+   "outcome": "imported",
+   "id": "hanwha--p1000"
+  },
+  {
+   "file": "Mixed polymer workbook",
+   "tab": "PVC",
+   "row": 24,
+   "outcome": "imported",
+   "id": "hanwha--p1000sb"
+  },
+  {
+   "file": "Mixed polymer workbook",
+   "tab": "PVC",
+   "row": 25,
+   "outcome": "imported",
+   "id": "kaneka--s1001"
+  },
+  {
+   "file": "Mixed polymer workbook",
+   "tab": "PVC",
+   "row": 26,
+   "outcome": "imported",
+   "id": "mexichem--p-225"
+  },
+  {
+   "file": "Mixed polymer workbook",
+   "tab": "PVC",
+   "row": 27,
+   "outcome": "imported",
+   "id": "reliance--ril-k6701"
+  },
+  {
+   "file": "Mixed polymer workbook",
+   "tab": "PVC",
+   "row": 28,
+   "outcome": "imported",
+   "id": "shin-etsu--tk-1000"
+  },
+  {
+   "file": "Mixed polymer workbook",
+   "tab": "PVC",
+   "row": 29,
+   "outcome": "imported",
+   "id": "erdos--sg-5"
+  },
+  {
+   "file": "Mixed polymer workbook",
+   "tab": "PVC",
+   "row": 30,
+   "outcome": "imported",
+   "id": "zhongtai--sg-5"
+  },
+  {
+   "file": "Mixed polymer workbook",
+   "tab": "PVC",
+   "row": 31,
+   "outcome": "imported",
+   "id": "formosa--s70"
+  },
+  {
+   "file": "Mixed polymer workbook",
+   "tab": "PVC",
+   "row": 32,
+   "outcome": "imported",
+   "id": "hanwha--p1300f"
+  },
+  {
+   "file": "Mixed polymer workbook",
+   "tab": "PET",
+   "row": 2,
+   "outcome": "imported",
+   "id": "billion--31w56-w"
+  },
+  {
+   "file": "Mixed polymer workbook",
+   "tab": "PET",
+   "row": 3,
+   "outcome": "imported",
+   "id": "wankai--wk801"
+  },
+  {
+   "file": "Mixed polymer workbook",
+   "tab": "PET",
+   "row": 4,
+   "outcome": "imported",
+   "id": "innoplus--thaipet-sa135t"
+  },
+  {
+   "file": "Mixed polymer workbook",
+   "tab": "PET",
+   "row": 5,
+   "outcome": "imported",
+   "id": "reliance--g5801"
+  },
+  {
+   "file": "Mixed polymer workbook",
+   "tab": "PET",
+   "row": 6,
+   "outcome": "imported",
+   "id": "indorama--ramapet-n1"
+  },
+  {
+   "file": "Mixed polymer workbook",
+   "tab": "PET",
+   "row": 7,
+   "outcome": "imported",
+   "id": "sumilon--320d-gp"
+  },
+  {
+   "file": "Mixed polymer workbook",
+   "tab": "LLDPE",
+   "row": 2,
+   "outcome": "imported",
+   "id": "borouge--fb1200"
+  },
+  {
+   "file": "Mixed polymer workbook",
+   "tab": "LLDPE",
+   "row": 3,
+   "outcome": "imported",
+   "id": "borouge--le2270"
+  },
+  {
+   "file": "Mixed polymer workbook",
+   "tab": "LLDPE",
+   "row": 4,
+   "outcome": "imported",
+   "id": "borouge--fb2230"
+  },
+  {
+   "file": "Mixed polymer workbook",
+   "tab": "LLDPE",
+   "row": 5,
+   "outcome": "imported",
+   "id": "exxonmobil--4002mc"
+  },
+  {
+   "file": "Mixed polymer workbook",
+   "tab": "LLDPE",
+   "row": 6,
+   "outcome": "imported",
+   "id": "exxonmobil--2005me"
+  },
+  {
+   "file": "Mixed polymer workbook",
+   "tab": "LLDPE",
+   "row": 7,
+   "outcome": "imported",
+   "id": "exxonmobil--2005mc"
+  },
+  {
+   "file": "Mixed polymer workbook",
+   "tab": "LLDPE",
+   "row": 8,
+   "outcome": "imported",
+   "id": "exxonmobil--0520-me"
+  },
+  {
+   "file": "Mixed polymer workbook",
+   "tab": "LLDPE",
+   "row": 9,
+   "outcome": "imported",
+   "id": "dow--2685g"
+  },
+  {
+   "file": "Mixed polymer workbook",
+   "tab": "LLDPE",
+   "row": 10,
+   "outcome": "imported",
+   "id": "exxonmobil--xp-8784mk"
+  },
+  {
+   "file": "Mixed polymer workbook",
+   "tab": "LLDPE",
+   "row": 11,
+   "outcome": "imported",
+   "id": "exxonmobil--0814mk"
+  },
+  {
+   "file": "Mixed polymer workbook",
+   "tab": "LLDPE",
+   "row": 12,
+   "outcome": "imported",
+   "id": "exxonmobil--0814ml"
+  },
+  {
+   "file": "Mixed polymer workbook",
+   "tab": "LLDPE",
+   "row": 13,
+   "outcome": "imported",
+   "id": "exxonmobil--xp-8784ml"
+  },
+  {
+   "file": "Mixed polymer workbook",
+   "tab": "LLDPE",
+   "row": 14,
+   "outcome": "imported",
+   "id": "exxonmobil--8784rk"
+  },
+  {
+   "file": "Mixed polymer workbook",
+   "tab": "LLDPE",
+   "row": 15,
+   "outcome": "imported",
+   "id": "exxonmobil--m0814-rk"
+  },
+  {
+   "file": "Mixed polymer workbook",
+   "tab": "LLDPE",
+   "row": 16,
+   "outcome": "imported",
+   "id": "dow--2645-11g"
+  },
+  {
+   "file": "Mixed polymer workbook",
+   "tab": "LLDPE",
+   "row": 17,
+   "outcome": "imported",
+   "id": "gail--f20s009"
+  },
+  {
+   "file": "Mixed polymer workbook",
+   "tab": "LLDPE",
+   "row": 18,
+   "outcome": "imported",
+   "id": "hmel--f0120l"
+  },
+  {
+   "file": "Mixed polymer workbook",
+   "tab": "LLDPE",
+   "row": 19,
+   "outcome": "imported",
+   "id": "hmel--f0118l"
+  },
+  {
+   "file": "Mixed polymer workbook",
+   "tab": "LLDPE",
+   "row": 20,
+   "outcome": "imported",
+   "id": "gail--f18s010u"
+  },
+  {
+   "file": "Mixed polymer workbook",
+   "tab": "LLDPE",
+   "row": 21,
+   "outcome": "imported",
+   "id": "bcpl--f20s010ia"
+  },
+  {
+   "file": "Mixed polymer workbook",
+   "tab": "LLDPE",
+   "row": 22,
+   "outcome": "imported",
+   "id": "gail--f20s009a"
+  },
+  {
+   "file": "Mixed polymer workbook",
+   "tab": "LLDPE",
+   "row": 23,
+   "outcome": "imported",
+   "id": "opal--f2001s"
+  },
+  {
+   "file": "Mixed polymer workbook",
+   "tab": "LLDPE",
+   "row": 24,
+   "outcome": "imported",
+   "id": "gail--f18a010ua"
+  },
+  {
+   "file": "Mixed polymer workbook",
+   "tab": "LLDPE",
+   "row": 25,
+   "outcome": "imported",
+   "id": "iocl--010f18s"
+  },
+  {
+   "file": "Mixed polymer workbook",
+   "tab": "LLDPE",
+   "row": 26,
+   "outcome": "imported",
+   "id": "haldia--71501s"
+  },
+  {
+   "file": "Mixed polymer workbook",
+   "tab": "LLDPE",
+   "row": 27,
+   "outcome": "imported",
+   "id": "haldia--71601w"
+  },
+  {
+   "file": "Mixed polymer workbook",
+   "tab": "LLDPE",
+   "row": 28,
+   "outcome": "imported",
+   "id": "opal--f2001a"
+  },
+  {
+   "file": "Mixed polymer workbook",
+   "tab": "LLDPE",
+   "row": 29,
+   "outcome": "imported",
+   "id": "luban--dfdc-7080"
+  },
+  {
+   "file": "Mixed polymer workbook",
+   "tab": "LLDPE",
+   "row": 30,
+   "outcome": "imported",
+   "id": "equate--7087"
+  },
+  {
+   "file": "Mixed polymer workbook",
+   "tab": "LLDPE",
+   "row": 31,
+   "outcome": "imported",
+   "id": "reliance--jf19010"
+  },
+  {
+   "file": "Mixed polymer workbook",
+   "tab": "LLDPE",
+   "row": 32,
+   "outcome": "imported",
+   "id": "reliance--jf18010"
+  },
+  {
+   "file": "Mixed polymer workbook",
+   "tab": "LLDPE",
+   "row": 33,
+   "outcome": "imported",
+   "id": "lotrene--q1018h"
+  },
+  {
+   "file": "Mixed polymer workbook",
+   "tab": "LLDPE",
+   "row": 34,
+   "outcome": "imported",
+   "id": "lotrene--q1018n"
+  },
+  {
+   "file": "Mixed polymer workbook",
+   "tab": "LLDPE",
+   "row": 35,
+   "outcome": "imported",
+   "id": "equate--efda-7047"
+  },
+  {
+   "file": "Mixed polymer workbook",
+   "tab": "LLDPE",
+   "row": 36,
+   "outcome": "imported",
+   "id": "sabic--118wm"
+  },
+  {
+   "file": "Mixed polymer workbook",
+   "tab": "LLDPE",
+   "row": 37,
+   "outcome": "imported",
+   "id": "luban--dfda-7047"
+  },
+  {
+   "file": "Mixed polymer workbook",
+   "tab": "LLDPE",
+   "row": 38,
+   "outcome": "imported",
+   "id": "tricon--llb1918"
+  },
+  {
+   "file": "Mixed polymer workbook",
+   "tab": "LLDPE",
+   "row": 39,
+   "outcome": "imported",
+   "id": "reliance--f18010-hazira"
+  },
+  {
+   "file": "Mixed polymer workbook",
+   "tab": "LLDPE",
+   "row": 40,
+   "outcome": "imported",
+   "id": "sabic--118wj"
+  },
+  {
+   "file": "Mixed polymer workbook",
+   "tab": "LLDPE",
+   "row": 41,
+   "outcome": "imported",
+   "id": "qamar--fc21hn"
+  },
+  {
+   "file": "Mixed polymer workbook",
+   "tab": "LLDPE",
+   "row": 42,
+   "outcome": "imported",
+   "id": "reliance--f19010-hazira"
+  },
+  {
+   "file": "Mixed polymer workbook",
+   "tab": "LLDPE",
+   "row": 43,
+   "outcome": "imported",
+   "id": "qamar--fc21hs"
+  },
+  {
+   "file": "Mixed polymer workbook",
+   "tab": "LLDPE",
+   "row": 44,
+   "outcome": "imported",
+   "id": "lg-chem--uf1001dh"
+  },
+  {
+   "file": "Mixed polymer workbook",
+   "tab": "LLDPE",
+   "row": 45,
+   "outcome": "imported",
+   "id": "lyondellbasell--ga1810t"
+  },
+  {
+   "file": "Mixed polymer workbook",
+   "tab": "LLDPE",
+   "row": 46,
+   "outcome": "imported",
+   "id": "dow--2645g"
+  },
+  {
+   "file": "Mixed polymer workbook",
+   "tab": "LLDPE",
+   "row": 47,
+   "outcome": "imported",
+   "id": "dow--2045-11g"
+  },
+  {
+   "file": "Mixed polymer workbook",
+   "tab": "LLDPE",
+   "row": 48,
+   "outcome": "imported",
+   "id": "reliance--ll20fs010"
+  },
+  {
+   "file": "Mixed polymer workbook",
+   "tab": "LLDPE",
+   "row": 49,
+   "outcome": "imported",
+   "id": "reliance--f19010"
+  },
+  {
+   "file": "Mixed polymer workbook",
+   "tab": "LLDPE",
+   "row": 50,
+   "outcome": "imported",
+   "id": "hp--f01019s"
+  },
+  {
+   "file": "Mixed polymer workbook",
+   "tab": "LLDPE",
+   "row": 51,
+   "outcome": "imported",
+   "id": "equate--efdc-7087"
+  },
+  {
+   "file": "Mixed polymer workbook",
+   "tab": "LLDPE",
+   "row": 52,
+   "outcome": "imported",
+   "id": "gail--f18a010u"
+  },
+  {
+   "file": "Mixed polymer workbook",
+   "tab": "LLDPE",
+   "row": 53,
+   "outcome": "imported",
+   "id": "lyondellbasell--ga1810"
+  },
+  {
+   "file": "Mixed polymer workbook",
+   "tab": "LLDPE",
+   "row": 54,
+   "outcome": "imported",
+   "id": "exxonmobil--1018rk"
+  },
+  {
+   "file": "Mixed polymer workbook",
+   "tab": "LLDPE",
+   "row": 55,
+   "outcome": "imported",
+   "id": "exxonmobil--1018mk"
+  },
+  {
+   "file": "Mixed polymer workbook",
+   "tab": "LLDPE",
+   "row": 56,
+   "outcome": "imported",
+   "id": "hmel--f0120lm"
+  },
+  {
+   "file": "Mixed polymer workbook",
+   "tab": "LLDPE",
+   "row": 57,
+   "outcome": "imported",
+   "id": "sabic--7118la"
+  },
+  {
+   "file": "Mixed polymer workbook",
+   "tab": "LLDPE",
+   "row": 58,
+   "outcome": "imported",
+   "id": "exxonmobil--1015mk"
+  },
+  {
+   "file": "Mixed polymer workbook",
+   "tab": "LLDPE",
+   "row": 59,
+   "outcome": "imported",
+   "id": "hmel--f0116lm"
+  },
+  {
+   "file": "Mixed polymer workbook",
+   "tab": "LLDPE",
+   "row": 60,
+   "outcome": "imported",
+   "id": "exxonmobil--1015rk"
+  },
+  {
+   "file": "Mixed polymer workbook",
+   "tab": "LLDPE",
+   "row": 61,
+   "outcome": "imported",
+   "id": "dow--5401gt"
+  },
+  {
+   "file": "Mixed polymer workbook",
+   "tab": "LLDPE",
+   "row": 62,
+   "outcome": "imported",
+   "id": "exxonmobil--1012mk"
+  },
+  {
+   "file": "Mixed polymer workbook",
+   "tab": "LLDPE",
+   "row": 63,
+   "outcome": "imported",
+   "id": "hmel--f0118lm"
+  },
+  {
+   "file": "Mixed polymer workbook",
+   "tab": "LLDPE",
+   "row": 64,
+   "outcome": "imported",
+   "id": "exxonmobil--1018ma"
+  },
+  {
+   "file": "Mixed polymer workbook",
+   "tab": "LLDPE",
+   "row": 65,
+   "outcome": "imported",
+   "id": "sabic--7118a"
+  },
+  {
+   "file": "Mixed polymer workbook",
+   "tab": "LLDPE",
+   "row": 66,
+   "outcome": "imported",
+   "id": "exxonmobil--1018ra"
+  },
+  {
+   "file": "Mixed polymer workbook",
+   "tab": "LLDPE",
+   "row": 67,
+   "outcome": "imported",
+   "id": "gail--d22s010-a"
+  },
+  {
+   "file": "Mixed polymer workbook",
+   "tab": "LLDPE",
+   "row": 68,
+   "outcome": "imported",
+   "id": "hmel--d0120l"
+  },
+  {
+   "file": "Mixed polymer workbook",
+   "tab": "LLDPE",
+   "row": 69,
+   "outcome": "imported",
+   "id": "reliance--e19010"
+  },
+  {
+   "file": "Mixed polymer workbook",
+   "tab": "LLDPE",
+   "row": 70,
+   "outcome": "imported",
+   "id": "dow--4052g"
+  },
+  {
+   "file": "Mixed polymer workbook",
+   "tab": "LLDPE",
+   "row": 71,
+   "outcome": "imported",
+   "id": "borouge--fm1818"
+  },
+  {
+   "file": "Mixed polymer workbook",
+   "tab": "LLDPE",
+   "row": 72,
+   "outcome": "imported",
+   "id": "reliance--jd22010"
+  },
+  {
+   "file": "Mixed polymer workbook",
+   "tab": "LLDPE",
+   "row": 73,
+   "outcome": "imported",
+   "id": "iocl--010l22s"
+  },
+  {
+   "file": "Mixed polymer workbook",
+   "tab": "LLDPE",
+   "row": 74,
+   "outcome": "imported",
+   "id": "borouge--fk1826"
+  },
+  {
+   "file": "Mixed polymer workbook",
+   "tab": "LLDPE",
+   "row": 75,
+   "outcome": "imported",
+   "id": "hmel--f0218l"
+  },
+  {
+   "file": "Mixed polymer workbook",
+   "tab": "LLDPE",
+   "row": 76,
+   "outcome": "imported",
+   "id": "luban--dfda-7059"
+  },
+  {
+   "file": "Mixed polymer workbook",
+   "tab": "LLDPE",
+   "row": 77,
+   "outcome": "imported",
+   "id": "opal--f2002a"
+  },
+  {
+   "file": "Mixed polymer workbook",
+   "tab": "LLDPE",
+   "row": 78,
+   "outcome": "imported",
+   "id": "equate--efdc-7050"
+  },
+  {
+   "file": "Mixed polymer workbook",
+   "tab": "LLDPE",
+   "row": 79,
+   "outcome": "imported",
+   "id": "reliance--jf18020"
+  },
+  {
+   "file": "Mixed polymer workbook",
+   "tab": "LLDPE",
+   "row": 80,
+   "outcome": "imported",
+   "id": "reliance--jf19020"
+  },
+  {
+   "file": "Mixed polymer workbook",
+   "tab": "LLDPE",
+   "row": 81,
+   "outcome": "imported",
+   "id": "luban--dfdc-7050"
+  },
+  {
+   "file": "Mixed polymer workbook",
+   "tab": "LLDPE",
+   "row": 82,
+   "outcome": "imported",
+   "id": "gail--f18a020ua"
+  },
+  {
+   "file": "Mixed polymer workbook",
+   "tab": "LLDPE",
+   "row": 83,
+   "outcome": "imported",
+   "id": "luban--dfda-7042"
+  },
+  {
+   "file": "Mixed polymer workbook",
+   "tab": "LLDPE",
+   "row": 84,
+   "outcome": "imported",
+   "id": "gail--f18s020u"
+  },
+  {
+   "file": "Mixed polymer workbook",
+   "tab": "LLDPE",
+   "row": 85,
+   "outcome": "imported",
+   "id": "bpc-iran--22b02"
+  },
+  {
+   "file": "Mixed polymer workbook",
+   "tab": "LLDPE",
+   "row": 86,
+   "outcome": "imported",
+   "id": "lotrene--q2018n"
+  },
+  {
+   "file": "Mixed polymer workbook",
+   "tab": "LLDPE",
+   "row": 87,
+   "outcome": "imported",
+   "id": "lyondellbasell--ga1820"
+  },
+  {
+   "file": "Mixed polymer workbook",
+   "tab": "LLDPE",
+   "row": 88,
+   "outcome": "imported",
+   "id": "sabic--218nj"
+  },
+  {
+   "file": "Mixed polymer workbook",
+   "tab": "LLDPE",
+   "row": 89,
+   "outcome": "imported",
+   "id": "sabic--218wj"
+  },
+  {
+   "file": "Mixed polymer workbook",
+   "tab": "LLDPE",
+   "row": 90,
+   "outcome": "imported",
+   "id": "dow--dfdc-7059-nt-7"
+  },
+  {
+   "file": "Mixed polymer workbook",
+   "tab": "LLDPE",
+   "row": 91,
+   "outcome": "imported",
+   "id": "hp--f02020"
+  },
+  {
+   "file": "Mixed polymer workbook",
+   "tab": "LLDPE",
+   "row": 92,
+   "outcome": "imported",
+   "id": "luban--ll-c1802"
+  },
+  {
+   "file": "Mixed polymer workbook",
+   "tab": "LLDPE",
+   "row": 93,
+   "outcome": "imported",
+   "id": "chn-energy--dfda-7050"
+  },
+  {
+   "file": "Mixed polymer workbook",
+   "tab": "LLDPE",
+   "row": 94,
+   "outcome": "imported",
+   "id": "sabic--222nj"
+  },
+  {
+   "file": "Mixed polymer workbook",
+   "tab": "LLDPE",
+   "row": 95,
+   "outcome": "imported",
+   "id": "sabic--222wj"
+  },
+  {
+   "file": "Mixed polymer workbook",
+   "tab": "LLDPE",
+   "row": 96,
+   "outcome": "imported",
+   "id": "hmel--f0320l"
+  },
+  {
+   "file": "Mixed polymer workbook",
+   "tab": "LLDPE",
+   "row": 97,
+   "outcome": "imported",
+   "id": "opal--f2003a"
+  },
+  {
+   "file": "Mixed polymer workbook",
+   "tab": "LLDPE",
+   "row": 98,
+   "outcome": "imported",
+   "id": "reliance--f17030"
+  },
+  {
+   "file": "Mixed polymer workbook",
+   "tab": "LLDPE",
+   "row": 99,
+   "outcome": "imported",
+   "id": "reliance--jf18030"
+  },
+  {
+   "file": "Mixed polymer workbook",
+   "tab": "LLDPE",
+   "row": 100,
+   "outcome": "imported",
+   "id": "dow--5220g"
+  },
+  {
+   "file": "Mixed polymer workbook",
+   "tab": "LLDPE",
+   "row": 101,
+   "outcome": "imported",
+   "id": "exxonmobil--3518cb"
+  },
+  {
+   "file": "Mixed polymer workbook",
+   "tab": "LLDPE",
+   "row": 102,
+   "outcome": "imported",
+   "id": "hmel--f0418lm"
+  },
+  {
+   "file": "Mixed polymer workbook",
+   "tab": "LLDPE",
+   "row": 103,
+   "outcome": "imported",
+   "id": "exxonmobil--3518pa"
+  },
+  {
+   "file": "Mixed polymer workbook",
+   "tab": "LLDPE",
+   "row": 104,
+   "outcome": "imported",
+   "id": "opal--t3804"
+  },
+  {
+   "file": "Mixed polymer workbook",
+   "tab": "LLDPE",
+   "row": 105,
+   "outcome": "imported",
+   "id": "opal--t3804u"
+  },
+  {
+   "file": "Mixed polymer workbook",
+   "tab": "LLDPE",
+   "row": 106,
+   "outcome": "imported",
+   "id": "dow--2429-01g"
+  },
+  {
+   "file": "Mixed polymer workbook",
+   "tab": "LLDPE",
+   "row": 107,
+   "outcome": "imported",
+   "id": "gail--r36u050u"
+  },
+  {
+   "file": "Mixed polymer workbook",
+   "tab": "LLDPE",
+   "row": 108,
+   "outcome": "imported",
+   "id": "gail--r36a050u"
+  },
+  {
+   "file": "Mixed polymer workbook",
+   "tab": "LLDPE",
+   "row": 109,
+   "outcome": "imported",
+   "id": "reliance--o35042"
+  },
+  {
+   "file": "Mixed polymer workbook",
+   "tab": "LLDPE",
+   "row": 110,
+   "outcome": "imported",
+   "id": "reliance--ll36ra045uv"
+  },
+  {
+   "file": "Mixed polymer workbook",
+   "tab": "LLDPE",
+   "row": 111,
+   "outcome": "imported",
+   "id": "reliance--jll36ra045"
+  },
+  {
+   "file": "Mixed polymer workbook",
+   "tab": "LLDPE",
+   "row": 112,
+   "outcome": "imported",
+   "id": "iocl--042r35a"
+  },
+  {
+   "file": "Mixed polymer workbook",
+   "tab": "LLDPE",
+   "row": 113,
+   "outcome": "imported",
+   "id": "hmel--r0536l"
+  },
+  {
+   "file": "Mixed polymer workbook",
+   "tab": "LLDPE",
+   "row": 114,
+   "outcome": "imported",
+   "id": "haldia--73005t"
+  },
+  {
+   "file": "Mixed polymer workbook",
+   "tab": "LLDPE",
+   "row": 115,
+   "outcome": "imported",
+   "id": "reliance--e24065"
+  },
+  {
+   "file": "Mixed polymer workbook",
+   "tab": "LLDPE",
+   "row": 116,
+   "outcome": "imported",
+   "id": "iocl--065e24a"
+  },
+  {
+   "file": "Mixed polymer workbook",
+   "tab": "LLDPE",
+   "row": 117,
+   "outcome": "imported",
+   "id": "hmel--e0725l"
+  },
+  {
+   "file": "Mixed polymer workbook",
+   "tab": "LLDPE",
+   "row": 118,
+   "outcome": "imported",
+   "id": "opal--e2507"
+  },
+  {
+   "file": "Mixed polymer workbook",
+   "tab": "LLDPE",
+   "row": 119,
+   "outcome": "imported",
+   "id": "haldia--72307e"
+  },
+  {
+   "file": "Mixed polymer workbook",
+   "tab": "LLDPE",
+   "row": 120,
+   "outcome": "imported",
+   "id": "exxonmobil--0015xc"
+  },
+  {
+   "file": "Mixed polymer workbook",
+   "tab": "LLDPE",
+   "row": 121,
+   "outcome": "imported",
+   "id": "exxonmobil--15018xc"
+  },
+  {
+   "file": "Mixed polymer workbook",
+   "tab": "LLDPE",
+   "row": 122,
+   "outcome": "imported",
+   "id": "reliance--m24200"
+  },
+  {
+   "file": "Mixed polymer workbook",
+   "tab": "LLDPE",
+   "row": 123,
+   "outcome": "imported",
+   "id": "sabic--m200024"
+  },
+  {
+   "file": "Mixed polymer workbook",
+   "tab": "LLDPE",
+   "row": 124,
+   "outcome": "imported",
+   "id": "opal--m2525"
+  },
+  {
+   "file": "Mixed polymer workbook",
+   "tab": "LLDPE",
+   "row": 125,
+   "outcome": "imported",
+   "id": "reliance--m24300"
+  },
+  {
+   "file": "Mixed polymer workbook",
+   "tab": "LLDPE",
+   "row": 126,
+   "outcome": "imported",
+   "id": "hmel--m5026l"
+  },
+  {
+   "file": "Mixed polymer workbook",
+   "tab": "LLDPE",
+   "row": 127,
+   "outcome": "imported",
+   "id": "opal--m2550"
+  },
+  {
+   "file": "Mixed polymer workbook",
+   "tab": "LLDPE",
+   "row": 128,
+   "outcome": "imported",
+   "id": "sabic--m500026"
+  },
+  {
+   "file": "Mixed polymer workbook",
+   "tab": "LLDPE",
+   "row": 129,
+   "outcome": "imported",
+   "id": "iocl--500m24a"
+  },
+  {
+   "file": "Mixed polymer workbook",
+   "tab": "LLDPE",
+   "row": 130,
+   "outcome": "imported",
+   "id": "exxonmobil--50026-xr"
+  },
+  {
+   "file": "Mixed polymer workbook",
+   "tab": "LLDPE",
+   "row": 131,
+   "outcome": "imported",
+   "id": "reliance--jd19010"
+  },
+  {
+   "file": "Mixed polymer workbook",
+   "tab": "HDPE",
+   "row": 2,
+   "outcome": "imported",
+   "id": "hmel--b0155d"
+  },
+  {
+   "file": "Mixed polymer workbook",
+   "tab": "HDPE",
+   "row": 3,
+   "outcome": "imported",
+   "id": "asia-chemical--ac5502"
+  },
+  {
+   "file": "Mixed polymer workbook",
+   "tab": "HDPE",
+   "row": 4,
+   "outcome": "imported",
+   "id": "gs-caltex--5502bn"
+  },
+  {
+   "file": "Mixed polymer workbook",
+   "tab": "HDPE",
+   "row": 5,
+   "outcome": "imported",
+   "id": "titan--hb5502"
+  },
+  {
+   "file": "Mixed polymer workbook",
+   "tab": "HDPE",
+   "row": 6,
+   "outcome": "imported",
+   "id": "lotrene--5502bn"
+  },
+  {
+   "file": "Mixed polymer workbook",
+   "tab": "HDPE",
+   "row": 7,
+   "outcome": "imported",
+   "id": "marlex--5502bn"
+  },
+  {
+   "file": "Mixed polymer workbook",
+   "tab": "HDPE",
+   "row": 8,
+   "outcome": "imported",
+   "id": "gail--b52a003a"
+  },
+  {
+   "file": "Mixed polymer workbook",
+   "tab": "HDPE",
+   "row": 9,
+   "outcome": "imported",
+   "id": "lotrene--q50100"
+  },
+  {
+   "file": "Mixed polymer workbook",
+   "tab": "HDPE",
+   "row": 10,
+   "outcome": "imported",
+   "id": "opal--b55h02"
+  },
+  {
+   "file": "Mixed polymer workbook",
+   "tab": "HDPE",
+   "row": 11,
+   "outcome": "imported",
+   "id": "iocl--003db52"
+  },
+  {
+   "file": "Mixed polymer workbook",
+   "tab": "HDPE",
+   "row": 12,
+   "outcome": "imported",
+   "id": "marlex--hxm50100p"
+  },
+  {
+   "file": "Mixed polymer workbook",
+   "tab": "HDPE",
+   "row": 13,
+   "outcome": "imported",
+   "id": "lotrene--tr571"
+  },
+  {
+   "file": "Mixed polymer workbook",
+   "tab": "HDPE",
+   "row": 14,
+   "outcome": "imported",
+   "id": "borouge--fb1350"
+  },
+  {
+   "file": "Mixed polymer workbook",
+   "tab": "HDPE",
+   "row": 15,
+   "outcome": "imported",
+   "id": "gail--e45a003a"
+  },
+  {
+   "file": "Mixed polymer workbook",
+   "tab": "HDPE",
+   "row": 16,
+   "outcome": "imported",
+   "id": "reliance--f46003"
+  },
+  {
+   "file": "Mixed polymer workbook",
+   "tab": "HDPE",
+   "row": 17,
+   "outcome": "imported",
+   "id": "sabic--fj00952"
+  },
+  {
+   "file": "Mixed polymer workbook",
+   "tab": "HDPE",
+   "row": 18,
+   "outcome": "imported",
+   "id": "sabic--fi0851p"
+  },
+  {
+   "file": "Mixed polymer workbook",
+   "tab": "HDPE",
+   "row": 19,
+   "outcome": "imported",
+   "id": "lotrene--tr144"
+  },
+  {
+   "file": "Mixed polymer workbook",
+   "tab": "HDPE",
+   "row": 20,
+   "outcome": "imported",
+   "id": "reliance--s42005"
+  },
+  {
+   "file": "Mixed polymer workbook",
+   "tab": "HDPE",
+   "row": 21,
+   "outcome": "imported",
+   "id": "bpc-iran--bg-hd62n07-uv"
+  },
+  {
+   "file": "Mixed polymer workbook",
+   "tab": "HDPE",
+   "row": 22,
+   "outcome": "imported",
+   "id": "reliance--m60075"
+  },
+  {
+   "file": "Mixed polymer workbook",
+   "tab": "HDPE",
+   "row": 23,
+   "outcome": "imported",
+   "id": "hmel--m2050s"
+  },
+  {
+   "file": "Mixed polymer workbook",
+   "tab": "HDPE",
+   "row": 24,
+   "outcome": "imported",
+   "id": "borouge--he1490"
+  },
+  {
+   "file": "Mixed polymer workbook",
+   "tab": "HDPE",
+   "row": 25,
+   "outcome": "imported",
+   "id": "iocl--010dp45"
+  },
+  {
+   "file": "Mixed polymer workbook",
+   "tab": "HDPE",
+   "row": 26,
+   "outcome": "imported",
+   "id": "opal--p5002"
+  },
+  {
+   "file": "Mixed polymer workbook",
+   "tab": "HDPE",
+   "row": 27,
+   "outcome": "imported",
+   "id": "borouge--he1440-black-nonpressure"
+  },
+  {
+   "file": "Mixed polymer workbook",
+   "tab": "HDPE",
+   "row": 28,
+   "outcome": "imported",
+   "id": "iocl--004dp44"
+  },
+  {
+   "file": "Mixed polymer workbook",
+   "tab": "HDPE",
+   "row": 29,
+   "outcome": "imported",
+   "id": "opal--004dp44"
+  },
+  {
+   "file": "Mixed polymer workbook",
+   "tab": "HDPE",
+   "row": 30,
+   "outcome": "imported",
+   "id": "asrene--sp4808"
+  },
+  {
+   "file": "Mixed polymer workbook",
+   "tab": "HDPE",
+   "row": 31,
+   "outcome": "imported",
+   "id": "lotte--m7100"
+  },
+  {
+   "file": "Mixed polymer workbook",
+   "tab": "HDPE",
+   "row": 32,
+   "outcome": "imported",
+   "id": "opal--p50h03"
+  },
+  {
+   "file": "Mixed polymer workbook",
+   "tab": "HDPE",
+   "row": 33,
+   "outcome": "imported",
+   "id": "scg--h1000pc-black"
+  },
+  {
+   "file": "Mixed polymer workbook",
+   "tab": "HDPE",
+   "row": 34,
+   "outcome": "imported",
+   "id": "lyondellbasell--crp100-black"
+  },
+  {
+   "file": "Mixed polymer workbook",
+   "tab": "HDPE",
+   "row": 35,
+   "outcome": "imported",
+   "id": "borouge--he3490ls-black"
+  },
+  {
+   "file": "Mixed polymer workbook",
+   "tab": "HDPE",
+   "row": 36,
+   "outcome": "imported",
+   "id": "sabic--p4808-nonpressure"
+  },
+  {
+   "file": "Mixed polymer workbook",
+   "tab": "HDPE",
+   "row": 37,
+   "outcome": "imported",
+   "id": "sabic--p4808na-nonpressure"
+  },
+  {
+   "file": "Mixed polymer workbook",
+   "tab": "HDPE",
+   "row": 39,
+   "outcome": "imported",
+   "id": "haldia--t9"
+  },
+  {
+   "file": "Mixed polymer workbook",
+   "tab": "HDPE",
+   "row": 40,
+   "outcome": "imported",
+   "id": "gail--y50a010u"
+  },
+  {
+   "file": "Mixed polymer workbook",
+   "tab": "HDPE",
+   "row": 41,
+   "outcome": "imported",
+   "id": "gail--t50a010"
+  },
+  {
+   "file": "Mixed polymer workbook",
+   "tab": "HDPE",
+   "row": 42,
+   "outcome": "imported",
+   "id": "dow--6200"
+  },
+  {
+   "file": "Mixed polymer workbook",
+   "tab": "HDPE",
+   "row": 43,
+   "outcome": "imported",
+   "id": "borouge--bb2588"
+  },
+  {
+   "file": "Mixed polymer workbook",
+   "tab": "HDPE",
+   "row": 44,
+   "outcome": "imported",
+   "id": "gail--b63a003"
+  },
+  {
+   "file": "Mixed polymer workbook",
+   "tab": "HDPE",
+   "row": 45,
+   "outcome": "imported",
+   "id": "gail--b52a003"
+  },
+  {
+   "file": "Mixed polymer workbook",
+   "tab": "HDPE",
+   "row": 46,
+   "outcome": "imported",
+   "id": "reliance--b56003"
+  },
+  {
+   "file": "Mixed polymer workbook",
+   "tab": "HDPE",
+   "row": 47,
+   "outcome": "imported",
+   "id": "luban--hd-b5333"
+  },
+  {
+   "file": "Mixed polymer workbook",
+   "tab": "HDPE",
+   "row": 48,
+   "outcome": "imported",
+   "id": "iocl--012db54"
+  },
+  {
+   "file": "Mixed polymer workbook",
+   "tab": "HDPE",
+   "row": 49,
+   "outcome": "imported",
+   "id": "iocl--010db50"
+  },
+  {
+   "file": "Mixed polymer workbook",
+   "tab": "HDPE",
+   "row": 50,
+   "outcome": "imported",
+   "id": "iocl--012db60"
+  },
+  {
+   "file": "Mixed polymer workbook",
+   "tab": "HDPE",
+   "row": 51,
+   "outcome": "imported",
+   "id": "opal--b5004"
+  },
+  {
+   "file": "Mixed polymer workbook",
+   "tab": "HDPE",
+   "row": 52,
+   "outcome": "imported",
+   "id": "haldia--b6401"
+  },
+  {
+   "file": "Mixed polymer workbook",
+   "tab": "HDPE",
+   "row": 53,
+   "outcome": "imported",
+   "id": "bpc--bl3"
+  },
+  {
+   "file": "Mixed polymer workbook",
+   "tab": "HDPE",
+   "row": 54,
+   "outcome": "imported",
+   "id": "hmel--y0154s"
+  },
+  {
+   "file": "Mixed polymer workbook",
+   "tab": "HDPE",
+   "row": 55,
+   "outcome": "imported",
+   "id": "opal--r5410"
+  },
+  {
+   "file": "Mixed polymer workbook",
+   "tab": "HDPE",
+   "row": 56,
+   "outcome": "imported",
+   "id": "sabic--m5603"
+  },
+  {
+   "file": "Mixed polymer workbook",
+   "tab": "HDPE",
+   "row": 57,
+   "outcome": "imported",
+   "id": "reliance--ee20"
+  },
+  {
+   "file": "Mixed polymer workbook",
+   "tab": "HDPE",
+   "row": 58,
+   "outcome": "imported",
+   "id": "gail--w50a009"
+  },
+  {
+   "file": "Mixed polymer workbook",
+   "tab": "HDPE",
+   "row": 59,
+   "outcome": "imported",
+   "id": "haldia--hdt10s"
+  },
+  {
+   "file": "Mixed polymer workbook",
+   "tab": "HDPE",
+   "row": 60,
+   "outcome": "held",
+   "reason": "grade stored as a number in scientific format (656534.0, shown 0.00E+00); exact code unknown"
+  },
+  {
+   "file": "Mixed polymer workbook",
+   "tab": "HDPE",
+   "row": 61,
+   "outcome": "held",
+   "reason": "grade stored as a number in scientific format (1e+53, shown 0.00E+00); exact code unknown"
+  },
+  {
+   "file": "Mixed polymer workbook",
+   "tab": "HDPE",
+   "row": 62,
+   "outcome": "imported",
+   "id": "reliance--53ea010"
+  },
+  {
+   "file": "Mixed polymer workbook",
+   "tab": "HDPE",
+   "row": 63,
+   "outcome": "imported",
+   "id": "reliance--e52009"
+  },
+  {
+   "file": "Mixed polymer workbook",
+   "tab": "HDPE",
+   "row": 64,
+   "outcome": "imported",
+   "id": "reliance--hd55ef010"
+  },
+  {
+   "file": "Mixed polymer workbook",
+   "tab": "HDPE",
+   "row": 65,
+   "outcome": "imported",
+   "id": "iocl--002df50"
+  },
+  {
+   "file": "Mixed polymer workbook",
+   "tab": "HDPE",
+   "row": 66,
+   "outcome": "imported",
+   "id": "marlex--tr144"
+  },
+  {
+   "file": "Mixed polymer workbook",
+   "tab": "HDPE",
+   "row": 67,
+   "outcome": "imported",
+   "id": "sabic--fi0750"
+  },
+  {
+   "file": "Mixed polymer workbook",
+   "tab": "HDPE",
+   "row": 68,
+   "outcome": "imported",
+   "id": "sabic--f00851"
+  },
+  {
+   "file": "Mixed polymer workbook",
+   "tab": "HDPE",
+   "row": 69,
+   "outcome": "imported",
+   "id": "luban--hd-f4811"
+  },
+  {
+   "file": "Mixed polymer workbook",
+   "tab": "HDPE",
+   "row": 70,
+   "outcome": "imported",
+   "id": "equate--egda-6888"
+  },
+  {
+   "file": "Mixed polymer workbook",
+   "tab": "HDPE",
+   "row": 71,
+   "outcome": "imported",
+   "id": "innoplus--hd7000f"
+  },
+  {
+   "file": "Mixed polymer workbook",
+   "tab": "HDPE",
+   "row": 72,
+   "outcome": "imported",
+   "id": "gail--f55hm0003"
+  },
+  {
+   "file": "Mixed polymer workbook",
+   "tab": "HDPE",
+   "row": 73,
+   "outcome": "imported",
+   "id": "hmel--f0050d"
+  },
+  {
+   "file": "Mixed polymer workbook",
+   "tab": "HDPE",
+   "row": 74,
+   "outcome": "imported",
+   "id": "scg--h5604f"
+  },
+  {
+   "file": "Mixed polymer workbook",
+   "tab": "HDPE",
+   "row": 75,
+   "outcome": "imported",
+   "id": "haldia--f5400"
+  },
+  {
+   "file": "Mixed polymer workbook",
+   "tab": "HDPE",
+   "row": 76,
+   "outcome": "imported",
+   "id": "bpc--ex5"
+  },
+  {
+   "file": "Mixed polymer workbook",
+   "tab": "HDPE",
+   "row": 77,
+   "outcome": "imported",
+   "id": "luban--hd-b4809"
+  },
+  {
+   "file": "Mixed polymer workbook",
+   "tab": "HDPE",
+   "row": 78,
+   "outcome": "imported",
+   "id": "hmel--p0049d"
+  },
+  {
+   "file": "Mixed polymer workbook",
+   "tab": "HDPE",
+   "row": 79,
+   "outcome": "imported",
+   "id": "gail--p52a003"
+  },
+  {
+   "file": "Mixed polymer workbook",
+   "tab": "HDPE",
+   "row": 80,
+   "outcome": "imported",
+   "id": "reliance--46gp003"
+  },
+  {
+   "file": "Mixed polymer workbook",
+   "tab": "HDPE",
+   "row": 81,
+   "outcome": "imported",
+   "id": "iocl--002dp48"
+  },
+  {
+   "file": "Mixed polymer workbook",
+   "tab": "HDPE",
+   "row": 82,
+   "outcome": "imported",
+   "id": "borouge--he3490-ls"
+  },
+  {
+   "file": "Mixed polymer workbook",
+   "tab": "HDPE",
+   "row": 83,
+   "outcome": "imported",
+   "id": "sabic--p6006"
+  },
+  {
+   "file": "Mixed polymer workbook",
+   "tab": "HDPE",
+   "row": 84,
+   "outcome": "imported",
+   "id": "haldia--p5300"
+  },
+  {
+   "file": "Mixed polymer workbook",
+   "tab": "HDPE",
+   "row": 85,
+   "outcome": "imported",
+   "id": "borouge--he3364-np"
+  },
+  {
+   "file": "Mixed polymer workbook",
+   "tab": "HDPE",
+   "row": 86,
+   "outcome": "imported",
+   "id": "dow--17450n"
+  },
+  {
+   "file": "Mixed polymer workbook",
+   "tab": "HDPE",
+   "row": 87,
+   "outcome": "imported",
+   "id": "dow--dmda-8920-nt-7"
+  },
+  {
+   "file": "Mixed polymer workbook",
+   "tab": "HDPE",
+   "row": 88,
+   "outcome": "imported",
+   "id": "gail--i50a180"
+  },
+  {
+   "file": "Mixed polymer workbook",
+   "tab": "HDPE",
+   "row": 89,
+   "outcome": "imported",
+   "id": "reliance--50ma180"
+  },
+  {
+   "file": "Mixed polymer workbook",
+   "tab": "HDPE",
+   "row": 90,
+   "outcome": "imported",
+   "id": "iocl--180m50"
+  },
+  {
+   "file": "Mixed polymer workbook",
+   "tab": "HDPE",
+   "row": 91,
+   "outcome": "imported",
+   "id": "gail--i56a200u"
+  },
+  {
+   "file": "Mixed polymer workbook",
+   "tab": "HDPE",
+   "row": 92,
+   "outcome": "imported",
+   "id": "haldia--m5018l"
+  },
+  {
+   "file": "Mixed polymer workbook",
+   "tab": "HDPE",
+   "row": 93,
+   "outcome": "imported",
+   "id": "hp--m50200"
+  },
+  {
+   "file": "Mixed polymer workbook",
+   "tab": "HDPE",
+   "row": 94,
+   "outcome": "imported",
+   "id": "gail--e52a003"
+  },
+  {
+   "file": "Mixed polymer workbook",
+   "tab": "HDPE",
+   "row": 95,
+   "outcome": "imported",
+   "id": "reliance--46gp009"
+  },
+  {
+   "file": "Mixed polymer workbook",
+   "tab": "HDPE",
+   "row": 96,
+   "outcome": "imported",
+   "id": "hmel--b0148d"
+  },
+  {
+   "file": "Mixed polymer workbook",
+   "tab": "HDPE",
+   "row": 97,
+   "outcome": "imported",
+   "id": "reliance--52gb002"
+  },
+  {
+   "file": "Mixed polymer workbook",
+   "tab": "HDPE",
+   "row": 98,
+   "outcome": "imported",
+   "id": "reliance--52gb003"
+  },
+  {
+   "file": "Mixed polymer workbook",
+   "tab": "HDPE",
+   "row": 99,
+   "outcome": "imported",
+   "id": "hmel--m0861s"
+  },
+  {
+   "file": "Mixed polymer workbook",
+   "tab": "HDPE",
+   "row": 100,
+   "outcome": "imported",
+   "id": "gail--i60a080"
+  },
+  {
+   "file": "Mixed polymer workbook",
+   "tab": "HDPE",
+   "row": 101,
+   "outcome": "imported",
+   "id": "haldia--m6007l"
+  },
+  {
+   "file": "Mixed polymer workbook",
+   "tab": "HDPE",
+   "row": 102,
+   "outcome": "imported",
+   "id": "hmel--n0861s"
+  },
+  {
+   "file": "Mixed polymer workbook",
+   "tab": "HDPE",
+   "row": 103,
+   "outcome": "imported",
+   "id": "hmel--f0146d"
+  },
+  {
+   "file": "Mixed polymer workbook",
+   "tab": "HDPE",
+   "row": 104,
+   "outcome": "imported",
+   "id": "hmel--f0153s"
+  },
+  {
+   "file": "Mixed polymer workbook",
+   "tab": "HDPE",
+   "row": 105,
+   "outcome": "imported",
+   "id": "gail--e45a003"
+  },
+  {
+   "file": "Mixed polymer workbook",
+   "tab": "HDPE",
+   "row": 106,
+   "outcome": "imported",
+   "id": "opal--p51h10"
+  },
+  {
+   "file": "Mixed polymer workbook",
+   "tab": "HDPE",
+   "row": 107,
+   "outcome": "imported",
+   "id": "reliance--45gp004"
+  },
+  {
+   "file": "Mixed polymer workbook",
+   "tab": "HDPE",
+   "row": 108,
+   "outcome": "imported",
+   "id": "sabic--5161"
+  },
+  {
+   "file": "Mixed polymer workbook",
+   "tab": "HDPE",
+   "row": 109,
+   "outcome": "imported",
+   "id": "lyondellbasell--5831-d"
+  },
+  {
+   "file": "Mixed polymer workbook",
+   "tab": "HDPE",
+   "row": 110,
+   "outcome": "imported",
+   "id": "bpc--7000f"
+  },
+  {
+   "file": "Mixed polymer workbook",
+   "tab": "HDPE",
+   "row": 111,
+   "outcome": "imported",
+   "id": "lyondellbasell--5831d"
+  },
+  {
+   "file": "Mixed polymer workbook",
+   "tab": "HDPE",
+   "row": 112,
+   "outcome": "imported",
+   "id": "lyondellbasell--lh735100"
+  },
+  {
+   "file": "Mixed polymer workbook",
+   "tab": "HDPE",
+   "row": 113,
+   "outcome": "imported",
+   "id": "haldia--e5201s"
+  },
+  {
+   "file": "Mixed polymer workbook",
+   "tab": "HDPE",
+   "row": 114,
+   "outcome": "imported",
+   "id": "luban--b5333-6200"
+  },
+  {
+   "file": "Mixed polymer workbook",
+   "tab": "HDPE",
+   "row": 115,
+   "outcome": "imported",
+   "id": "sabic--b5429"
+  },
+  {
+   "file": "Mixed polymer workbook",
+   "tab": "HDPE",
+   "row": 116,
+   "outcome": "imported",
+   "id": "tasnee--b1258"
+  },
+  {
+   "file": "Mixed polymer workbook",
+   "tab": "HDPE",
+   "row": 117,
+   "outcome": "imported",
+   "id": "hmel--b0053d"
+  },
+  {
+   "file": "Mixed polymer workbook",
+   "tab": "HDPE",
+   "row": 118,
+   "outcome": "imported",
+   "id": "opal--b48h02u"
+  },
+  {
+   "file": "Mixed polymer workbook",
+   "tab": "HDPE",
+   "row": 119,
+   "outcome": "imported",
+   "id": "sabic--bm1052j"
+  },
+  {
+   "file": "Mixed polymer workbook",
+   "tab": "HDPE",
+   "row": 120,
+   "outcome": "imported",
+   "id": "formosa--7001"
+  },
+  {
+   "file": "Mixed polymer workbook",
+   "tab": "HDPE",
+   "row": 121,
+   "outcome": "imported",
+   "id": "gail--b55hm0003n"
+  },
+  {
+   "file": "Mixed polymer workbook",
+   "tab": "HDPE",
+   "row": 122,
+   "outcome": "imported",
+   "id": "haldia--b5500"
+  },
+  {
+   "file": "Mixed polymer workbook",
+   "tab": "HDPE",
+   "row": 123,
+   "outcome": "imported",
+   "id": "luban--b4809-6147"
+  },
+  {
+   "file": "Mixed polymer workbook",
+   "tab": "HDPE",
+   "row": 124,
+   "outcome": "imported",
+   "id": "opal--b55h03"
+  },
+  {
+   "file": "Mixed polymer workbook",
+   "tab": "HDPE",
+   "row": 125,
+   "outcome": "imported",
+   "id": "borouge--mb5569"
+  },
+  {
+   "file": "Mixed polymer workbook",
+   "tab": "HDPE",
+   "row": 126,
+   "outcome": "imported",
+   "id": "borouge--mb6502"
+  },
+  {
+   "file": "Mixed polymer workbook",
+   "tab": "HDPE",
+   "row": 127,
+   "outcome": "imported",
+   "id": "dow--xz89609"
+  },
+  {
+   "file": "Mixed polymer workbook",
+   "tab": "HDPE",
+   "row": 128,
+   "outcome": "imported",
+   "id": "haldia--m5002l"
+  },
+  {
+   "file": "Mixed polymer workbook",
+   "tab": "HDPE",
+   "row": 129,
+   "outcome": "imported",
+   "id": "luban--hd-m6408"
+  },
+  {
+   "file": "Mixed polymer workbook",
+   "tab": "HDPE",
+   "row": 130,
+   "outcome": "imported",
+   "id": "plaslene--hd8007"
+  },
+  {
+   "file": "Mixed polymer workbook",
+   "tab": "HDPE",
+   "row": 131,
+   "outcome": "imported",
+   "id": "reliance--54gc016"
+  },
+  {
+   "file": "Mixed polymer workbook",
+   "tab": "HDPE",
+   "row": 132,
+   "outcome": "imported",
+   "id": "reliance--54gc017"
+  },
+  {
+   "file": "Mixed polymer workbook",
+   "tab": "HDPE",
+   "row": 133,
+   "outcome": "imported",
+   "id": "gail--e52u003"
+  },
+  {
+   "file": "Mixed polymer workbook",
+   "tab": "HDPE",
+   "row": 134,
+   "outcome": "imported",
+   "id": "haldia--p5200"
+  },
+  {
+   "file": "PP Raffia workbook",
+   "tab": "PP Raffia",
+   "row": 2,
+   "outcome": "imported",
+   "id": "sabic--500p"
+  },
+  {
+   "file": "PP Raffia workbook",
+   "tab": "PP Raffia",
+   "row": 3,
+   "outcome": "imported",
+   "id": "marlex--hgx030sp"
+  },
+  {
+   "file": "PP Raffia workbook",
+   "tab": "PP Raffia",
+   "row": 4,
+   "outcome": "imported",
+   "id": "sabic--5001p"
+  },
+  {
+   "file": "PP Raffia workbook",
+   "tab": "PP Raffia",
+   "row": 5,
+   "outcome": "imported",
+   "id": "nayara--h036rg"
+  },
+  {
+   "file": "PP Raffia workbook",
+   "tab": "PP Raffia",
+   "row": 6,
+   "outcome": "imported",
+   "id": "opal--rh03"
+  },
+  {
+   "file": "PP Raffia workbook",
+   "tab": "PP Raffia",
+   "row": 7,
+   "outcome": "imported",
+   "id": "reliance--h030sg"
+  },
+  {
+   "file": "PP Raffia workbook",
+   "tab": "PP Raffia",
+   "row": 8,
+   "outcome": "imported",
+   "id": "advanced--h312"
+  },
+  {
+   "file": "PP Raffia workbook",
+   "tab": "PP Raffia",
+   "row": 9,
+   "outcome": "imported",
+   "id": "sipchem--h034em"
+  },
+  {
+   "file": "PP Raffia workbook",
+   "tab": "PP Raffia",
+   "row": 10,
+   "outcome": "imported",
+   "id": "borouge--hc116fb"
+  },
+  {
+   "file": "PP Raffia workbook",
+   "tab": "PP Raffia",
+   "row": 11,
+   "outcome": "imported",
+   "id": "lyondellbasell--hp456j"
+  },
+  {
+   "file": "PP Raffia workbook",
+   "tab": "PP Raffia",
+   "row": 12,
+   "outcome": "imported",
+   "id": "advanced--h316"
+  },
+  {
+   "file": "PP Raffia workbook",
+   "tab": "PP Raffia",
+   "row": 13,
+   "outcome": "imported",
+   "id": "lyondellbasell--hp450jn"
+  },
+  {
+   "file": "PP Raffia workbook",
+   "tab": "PP Raffia",
+   "row": 14,
+   "outcome": "imported",
+   "id": "mrpl--hr003"
+  },
+  {
+   "file": "PP Raffia workbook",
+   "tab": "PP Raffia",
+   "row": 15,
+   "outcome": "imported",
+   "id": "hmel--r03rr1"
+  },
+  {
+   "file": "PP Raffia workbook",
+   "tab": "PP Raffia",
+   "row": 16,
+   "outcome": "imported",
+   "id": "jenneng--hp550j"
+  },
+  {
+   "file": "PP Raffia workbook",
+   "tab": "PP Raffia",
+   "row": 17,
+   "outcome": "imported",
+   "id": "petrochina--t30s"
+  },
+  {
+   "file": "PP Raffia workbook",
+   "tab": "PP Raffia",
+   "row": 18,
+   "outcome": "imported",
+   "id": "gail--whp035a"
+  },
+  {
+   "file": "PP Raffia workbook",
+   "tab": "PP Raffia",
+   "row": 19,
+   "outcome": "imported",
+   "id": "sabic--5061p"
+  },
+  {
+   "file": "PP Raffia workbook",
+   "tab": "PP Raffia",
+   "row": 20,
+   "outcome": "imported",
+   "id": "iocl--p1030rg"
+  },
+  {
+   "file": "PP Raffia workbook",
+   "tab": "PP Raffia",
+   "row": 21,
+   "outcome": "imported",
+   "id": "haldia--r103"
+  },
+  {
+   "file": "PP Raffia workbook",
+   "tab": "PP Raffia",
+   "row": 22,
+   "outcome": "imported",
+   "id": "hmel--r03rr"
+  },
+  {
+   "file": "PP Raffia workbook",
+   "tab": "PP Raffia",
+   "row": 23,
+   "outcome": "imported",
+   "id": "nsrp--nsy-114g"
+  },
+  {
+   "file": "Grade List for Website",
+   "tab": "PP RANDOM",
+   "row": 2,
+   "outcome": "imported",
+   "id": "advance-petro--r84"
+  },
+  {
+   "file": "Grade List for Website",
+   "tab": "PP RANDOM",
+   "row": 3,
+   "outcome": "imported",
+   "id": "luban--rp7248g"
+  },
+  {
+   "file": "Grade List for Website",
+   "tab": "PP RANDOM",
+   "row": 4,
+   "outcome": "imported",
+   "id": "hmel--rb02rr"
+  },
+  {
+   "file": "Grade List for Website",
+   "tab": "PP RANDOM",
+   "row": 5,
+   "outcome": "imported",
+   "id": "hmel--rb02cr"
+  },
+  {
+   "file": "Grade List for Website",
+   "tab": "PP RANDOM",
+   "row": 6,
+   "outcome": "imported",
+   "id": "borouge--rb307mo"
+  },
+  {
+   "file": "Grade List for Website",
+   "tab": "PP RANDOM",
+   "row": 7,
+   "outcome": "imported",
+   "id": "reliance--sr20nc"
+  },
+  {
+   "file": "Grade List for Website",
+   "tab": "PP RANDOM",
+   "row": 8,
+   "outcome": "imported",
+   "id": "reliance--am010n"
+  },
+  {
+   "file": "Grade List for Website",
+   "tab": "PP RANDOM",
+   "row": 9,
+   "outcome": "imported",
+   "id": "reliance--aer003n"
+  },
+  {
+   "file": "Grade List for Website",
+   "tab": "PP RANDOM",
+   "row": 10,
+   "outcome": "imported",
+   "id": "borouge--ra150e"
+  },
+  {
+   "file": "Grade List for Website",
+   "tab": "PP RANDOM",
+   "row": 16,
+   "outcome": "imported",
+   "id": "sabic--qr6701k"
+  },
+  {
+   "file": "Grade List for Website",
+   "tab": "PP RANDOM",
+   "row": 17,
+   "outcome": "imported",
+   "id": "advanced--r126c"
+  },
+  {
+   "file": "Grade List for Website",
+   "tab": "PP RANDOM",
+   "row": 18,
+   "outcome": "imported",
+   "id": "advanced--h126c"
+  },
+  {
+   "file": "Grade List for Website",
+   "tab": "PP RANDOM",
+   "row": 19,
+   "outcome": "imported",
+   "id": "luban--rp2248n"
+  },
+  {
+   "file": "Grade List for Website",
+   "tab": "PP RANDOM",
+   "row": 20,
+   "outcome": "imported",
+   "id": "reliance--srm100nc"
+  },
+  {
+   "file": "Grade List for Website",
+   "tab": "PP RANDOM",
+   "row": 21,
+   "outcome": "imported",
+   "id": "reliance--srx100"
+  },
+  {
+   "file": "Grade List for Website",
+   "tab": "PP RANDOM",
+   "row": 22,
+   "outcome": "imported",
+   "id": "hmel--rm12cr"
+  },
+  {
+   "file": "Grade List for Website",
+   "tab": "PP RANDOM",
+   "row": 23,
+   "outcome": "imported",
+   "id": "iocl--2120mc"
+  },
+  {
+   "file": "Grade List for Website",
+   "tab": "PP RANDOM",
+   "row": 24,
+   "outcome": "imported",
+   "id": "opal--mr12c"
+  },
+  {
+   "file": "Grade List for Website",
+   "tab": "PP RANDOM",
+   "row": 25,
+   "outcome": "imported",
+   "id": "haldia--m212s"
+  },
+  {
+   "file": "Grade List for Website",
+   "tab": "PP RANDOM",
+   "row": 26,
+   "outcome": "imported",
+   "id": "borouge--re420mo"
+  },
+  {
+   "file": "Grade List for Website",
+   "tab": "PP RANDOM",
+   "row": 27,
+   "outcome": "imported",
+   "id": "borouge--re425mo"
+  },
+  {
+   "file": "Grade List for Website",
+   "tab": "PP RANDOM",
+   "row": 38,
+   "outcome": "imported",
+   "id": "advanced--r140c"
+  },
+  {
+   "file": "Grade List for Website",
+   "tab": "PP RANDOM",
+   "row": 39,
+   "outcome": "imported",
+   "id": "luban--rp2248r"
+  },
+  {
+   "file": "Grade List for Website",
+   "tab": "PP RANDOM",
+   "row": 40,
+   "outcome": "imported",
+   "id": "reliance--srm250nc"
+  },
+  {
+   "file": "Grade List for Website",
+   "tab": "PP RANDOM",
+   "row": 41,
+   "outcome": "imported",
+   "id": "borouge--rg568mo"
+  },
+  {
+   "file": "Grade List for Website",
+   "tab": "PP RANDOM",
+   "row": 42,
+   "outcome": "imported",
+   "id": "hmel--rm30cr"
+  },
+  {
+   "file": "Grade List for Website",
+   "tab": "PP RANDOM",
+   "row": 43,
+   "outcome": "imported",
+   "id": "iocl--2300mc"
+  },
+  {
+   "file": "Grade List for Website",
+   "tab": "PP RANDOM",
+   "row": 51,
+   "outcome": "imported",
+   "id": "lyondellbasell--rp348s"
+  },
+  {
+   "file": "Grade List for Website",
+   "tab": "PP RANDOM",
+   "row": 52,
+   "outcome": "imported",
+   "id": "borouge--rh668mo"
+  },
+  {
+   "file": "Grade List for Website",
+   "tab": "PP RANDOM",
+   "row": 53,
+   "outcome": "imported",
+   "id": "advanced--r146c"
+  },
+  {
+   "file": "Grade List for Website",
+   "tab": "PP RANDOM",
+   "row": 54,
+   "outcome": "imported",
+   "id": "luban--rp2251t"
+  },
+  {
+   "file": "Grade List for Website",
+   "tab": "PP RANDOM",
+   "row": 55,
+   "outcome": "imported",
+   "id": "opal--mr53c"
+  },
+  {
+   "file": "Grade List for Website",
+   "tab": "PP RANDOM",
+   "row": 56,
+   "outcome": "imported",
+   "id": "sabic--674kf"
+  },
+  {
+   "file": "Grade List for Website",
+   "tab": "PP RANDOM",
+   "row": 57,
+   "outcome": "imported",
+   "id": "hmel--rm70cr"
+  },
+  {
+   "file": "Grade List for Website",
+   "tab": "PP RANDOM",
+   "row": 58,
+   "outcome": "imported",
+   "id": "borouge--rj768mo"
+  },
+  {
+   "file": "Grade List for Website",
+   "tab": "PP RANDOM",
+   "row": 59,
+   "outcome": "imported",
+   "id": "lotte--j-595k"
+  },
+  {
+   "file": "Grade List for Website",
+   "tab": "PP RANDOM",
+   "row": 60,
+   "outcome": "imported",
+   "id": "lyondellbasell--ep348u"
+  },
+  {
+   "file": "Grade List for Website",
+   "tab": "PP RANDOM",
+   "row": 61,
+   "outcome": "imported",
+   "id": "oriental--mn70"
+  },
+  {
+   "file": "Grade List for Website",
+   "tab": "PP HOMO",
+   "row": 2,
+   "outcome": "imported",
+   "id": "reliance--h110mg"
+  },
+  {
+   "file": "Grade List for Website",
+   "tab": "PP HOMO",
+   "row": 3,
+   "outcome": "imported",
+   "id": "sabic--5704pr"
+  },
+  {
+   "file": "Grade List for Website",
+   "tab": "PP HOMO",
+   "row": 4,
+   "outcome": "held",
+   "reason": "brand label 'Vietnam' is not a brand"
+  },
+  {
+   "file": "Grade List for Website",
+   "tab": "PP HOMO",
+   "row": 5,
+   "outcome": "imported",
+   "id": "reliance--h110ma"
+  },
+  {
+   "file": "Grade List for Website",
+   "tab": "PP HOMO",
+   "row": 6,
+   "outcome": "imported",
+   "id": "iocl--p1110mg"
+  },
+  {
+   "file": "Grade List for Website",
+   "tab": "PP HOMO",
+   "row": 7,
+   "outcome": "imported",
+   "id": "reliance--h110eg"
+  },
+  {
+   "file": "Grade List for Website",
+   "tab": "PP HOMO",
+   "row": 8,
+   "outcome": "imported",
+   "id": "iocl--1110mas"
+  },
+  {
+   "file": "Grade List for Website",
+   "tab": "PP HOMO",
+   "row": 9,
+   "outcome": "imported",
+   "id": "advanced--apc-h129"
+  },
+  {
+   "file": "Grade List for Website",
+   "tab": "PP HOMO",
+   "row": 10,
+   "outcome": "imported",
+   "id": "nayara--h120ig"
+  },
+  {
+   "file": "Grade List for Website",
+   "tab": "PP HOMO",
+   "row": 11,
+   "outcome": "imported",
+   "id": "jinneng--hp500n-jinneng"
+  },
+  {
+   "file": "Grade List for Website",
+   "tab": "PP HOMO",
+   "row": 12,
+   "outcome": "imported",
+   "id": "tasnee--h4120"
+  },
+  {
+   "file": "Grade List for Website",
+   "tab": "PP HOMO",
+   "row": 13,
+   "outcome": "imported",
+   "id": "borouge--he125mo"
+  },
+  {
+   "file": "Grade List for Website",
+   "tab": "PP HOMO",
+   "row": 14,
+   "outcome": "imported",
+   "id": "mrpl--hm012t"
+  },
+  {
+   "file": "Grade List for Website",
+   "tab": "PP HOMO",
+   "row": 15,
+   "outcome": "imported",
+   "id": "lyondellbasell--hp500n"
+  },
+  {
+   "file": "Grade List for Website",
+   "tab": "PP HOMO",
+   "row": 16,
+   "outcome": "imported",
+   "id": "lotte--gj-150"
+  },
+  {
+   "file": "Grade List for Website",
+   "tab": "PP HOMO",
+   "row": 17,
+   "outcome": "imported",
+   "id": "hpcl--hm120a"
+  },
+  {
+   "file": "Grade List for Website",
+   "tab": "PP HOMO",
+   "row": 18,
+   "outcome": "imported",
+   "id": "hmel--m12rr"
+  },
+  {
+   "file": "Grade List for Website",
+   "tab": "PP HOMO",
+   "row": 19,
+   "outcome": "imported",
+   "id": "reliance--am120n"
+  },
+  {
+   "file": "Grade List for Website",
+   "tab": "PP HOMO",
+   "row": 20,
+   "outcome": "imported",
+   "id": "gail--ihp120"
+  },
+  {
+   "file": "Grade List for Website",
+   "tab": "PP HOMO",
+   "row": 21,
+   "outcome": "imported",
+   "id": "hmel--m12rr-1"
+  },
+  {
+   "file": "Grade List for Website",
+   "tab": "PP HOMO",
+   "row": 22,
+   "outcome": "imported",
+   "id": "lyondellbasell--hp5001"
+  },
+  {
+   "file": "Grade List for Website",
+   "tab": "PP HOMO",
+   "row": 23,
+   "outcome": "imported",
+   "id": "opal--mh13"
+  },
+  {
+   "file": "Grade List for Website",
+   "tab": "PP HOMO",
+   "row": 24,
+   "outcome": "imported",
+   "id": "sabic--5705p"
+  },
+  {
+   "file": "Grade List for Website",
+   "tab": "PP HOMO",
+   "row": 31,
+   "outcome": "imported",
+   "id": "reliance--h200mg"
+  },
+  {
+   "file": "Grade List for Website",
+   "tab": "PP HOMO",
+   "row": 32,
+   "outcome": "imported",
+   "id": "lyondellbasell--401r"
+  },
+  {
+   "file": "Grade List for Website",
+   "tab": "PP HOMO",
+   "row": 33,
+   "outcome": "imported",
+   "id": "borouge--hg385mo"
+  },
+  {
+   "file": "Grade List for Website",
+   "tab": "PP HOMO",
+   "row": 34,
+   "outcome": "imported",
+   "id": "reliance--h200ma"
+  },
+  {
+   "file": "Grade List for Website",
+   "tab": "PP HOMO",
+   "row": 35,
+   "outcome": "imported",
+   "id": "advance--h151cx"
+  },
+  {
+   "file": "Grade List for Website",
+   "tab": "PP HOMO",
+   "row": 36,
+   "outcome": "imported",
+   "id": "luban--hp2151t"
+  },
+  {
+   "file": "Grade List for Website",
+   "tab": "PP HOMO",
+   "row": 37,
+   "outcome": "imported",
+   "id": "reliance--am650n"
+  },
+  {
+   "file": "Grade List for Website",
+   "tab": "PP HOMO",
+   "row": 38,
+   "outcome": "imported",
+   "id": "mrpl--hm065at"
+  },
+  {
+   "file": "Grade List for Website",
+   "tab": "PP HOMO",
+   "row": 39,
+   "outcome": "imported",
+   "id": "advanced--h154x"
+  },
+  {
+   "file": "Grade List for Website",
+   "tab": "PP HOMO",
+   "row": 40,
+   "outcome": "imported",
+   "id": "lyondellbasell--hp3442"
+  },
+  {
+   "file": "Grade List for Website",
+   "tab": "PP HOMO",
+   "row": 41,
+   "outcome": "imported",
+   "id": "advance-petro--h154x"
+  },
+  {
+   "file": "Grade List for Website",
+   "tab": "PP HOMO",
+   "row": 42,
+   "outcome": "merged",
+   "into": "reliance--h200ma",
+   "reason": "same brand + grade as PP HOMO row 34"
+  },
+  {
+   "file": "Grade List for Website",
+   "tab": "PP HOMO",
+   "row": 43,
+   "outcome": "imported",
+   "id": "reliance--h700mn"
+  },
+  {
+   "file": "Grade List for Website",
+   "tab": "PP RANDOM 30+",
+   "row": 2,
+   "outcome": "merged",
+   "into": "lyondellbasell--rp348s",
+   "reason": "same brand + grade as PP RANDOM row 51"
+  },
+  {
+   "file": "Grade List for Website",
+   "tab": "PP RANDOM 30+",
+   "row": 3,
+   "outcome": "imported",
+   "id": "opal--mr35k"
+  },
+  {
+   "file": "Grade List for Website",
+   "tab": "PP RANDOM 30+",
+   "row": 4,
+   "outcome": "merged",
+   "into": "borouge--rh668mo",
+   "reason": "same brand + grade as PP RANDOM row 52"
+  },
+  {
+   "file": "Grade List for Website",
+   "tab": "PP RANDOM 30+",
+   "row": 5,
+   "outcome": "merged",
+   "into": "advanced--r146c",
+   "reason": "same brand + grade as PP RANDOM row 53"
+  },
+  {
+   "file": "Grade List for Website",
+   "tab": "PP RANDOM 30+",
+   "row": 6,
+   "outcome": "merged",
+   "into": "luban--rp2251t",
+   "reason": "same brand + grade as PP RANDOM row 54"
+  },
+  {
+   "file": "Grade List for Website",
+   "tab": "PP RANDOM 30+",
+   "row": 7,
+   "outcome": "merged",
+   "into": "opal--mr53c",
+   "reason": "same brand + grade as PP RANDOM row 55"
+  },
+  {
+   "file": "Grade List for Website",
+   "tab": "PP RANDOM 30+",
+   "row": 8,
+   "outcome": "merged",
+   "into": "sabic--674kf",
+   "reason": "same brand + grade as PP RANDOM row 56"
+  },
+  {
+   "file": "Grade List for Website",
+   "tab": "PP RANDOM 30+",
+   "row": 9,
+   "outcome": "merged",
+   "into": "hmel--rm70cr",
+   "reason": "same brand + grade as PP RANDOM row 57"
+  },
+  {
+   "file": "Grade List for Website",
+   "tab": "PP RANDOM 30+",
+   "row": 10,
+   "outcome": "merged",
+   "into": "borouge--rj768mo",
+   "reason": "same brand + grade as PP RANDOM row 58"
+  },
+  {
+   "file": "Grade List for Website",
+   "tab": "PP RANDOM 30+",
+   "row": 11,
+   "outcome": "merged",
+   "into": "lotte--j-595k",
+   "reason": "same brand + grade as PP RANDOM row 59"
+  },
+  {
+   "file": "Grade List for Website",
+   "tab": "PP RANDOM 30+",
+   "row": 12,
+   "outcome": "imported",
+   "id": "lyondellbasell--rp348u"
+  },
+  {
+   "file": "Grade List for Website",
+   "tab": "PP RANDOM 30+",
+   "row": 13,
+   "outcome": "merged",
+   "into": "oriental--mn70",
+   "reason": "same brand + grade as PP RANDOM row 61"
+  },
+  {
+   "file": "Grade List for Website",
+   "tab": "PPTQ",
+   "row": 2,
+   "outcome": "imported",
+   "id": "nayara--h110qs"
+  },
+  {
+   "file": "Grade List for Website",
+   "tab": "PPTQ",
+   "row": 3,
+   "outcome": "imported",
+   "id": "borouge--hd631cf"
+  },
+  {
+   "file": "Grade List for Website",
+   "tab": "PPTQ",
+   "row": 4,
+   "outcome": "imported",
+   "id": "hmel--f10sr1"
+  },
+  {
+   "file": "Grade List for Website",
+   "tab": "PPTQ",
+   "row": 5,
+   "outcome": "imported",
+   "id": "hmel--f10sr"
+  },
+  {
+   "file": "Grade List for Website",
+   "tab": "PPTQ",
+   "row": 6,
+   "outcome": "imported",
+   "id": "mrpl--hf010"
+  },
+  {
+   "file": "Grade List for Website",
+   "tab": "PPTQ",
+   "row": 7,
+   "outcome": "imported",
+   "id": "opal--fh10s"
+  },
+  {
+   "file": "Grade List for Website",
+   "tab": "PPTQ",
+   "row": 8,
+   "outcome": "imported",
+   "id": "reliance--h100ey"
+  },
+  {
+   "file": "Grade List for Website",
+   "tab": "PPTQ",
+   "row": 9,
+   "outcome": "imported",
+   "id": "sabic--520l"
+  },
+  {
+   "file": "Grade List for Website",
+   "tab": "PPTQ",
+   "row": 10,
+   "outcome": "imported",
+   "id": "haldia--f110"
+  },
+  {
+   "file": "Grade List for Website",
+   "tab": "PP LAMINATION",
+   "row": 2,
+   "outcome": "imported",
+   "id": "sabic--519a"
+  },
+  {
+   "file": "Grade List for Website",
+   "tab": "PP LAMINATION",
+   "row": 3,
+   "outcome": "imported",
+   "id": "advance--h244gx"
+  },
+  {
+   "file": "Grade List for Website",
+   "tab": "PP LAMINATION",
+   "row": 4,
+   "outcome": "imported",
+   "id": "shandong-petrochina--dg45s"
+  },
+  {
+   "file": "Grade List for Website",
+   "tab": "PP LAMINATION",
+   "row": 5,
+   "outcome": "imported",
+   "id": "exxonmobil--3655-e1"
+  },
+  {
+   "file": "Grade List for Website",
+   "tab": "PP LAMINATION",
+   "row": 6,
+   "outcome": "imported",
+   "id": "advance--h245x"
+  },
+  {
+   "file": "Grade List for Website",
+   "tab": "PP LAMINATION",
+   "row": 7,
+   "outcome": "imported",
+   "id": "lyondellbasell--hp462s"
+  },
+  {
+   "file": "Grade List for Website",
+   "tab": "PP LAMINATION",
+   "row": 8,
+   "outcome": "imported",
+   "id": "reliance--h350fg"
+  },
+  {
+   "file": "Grade List for Website",
+   "tab": "PP LAMINATION",
+   "row": 9,
+   "outcome": "imported",
+   "id": "mrpl--hy035r"
+  },
+  {
+   "file": "Grade List for Website",
+   "tab": "PP LAMINATION",
+   "row": 10,
+   "outcome": "imported",
+   "id": "iocl--1350eg"
+  },
+  {
+   "file": "Grade List for Website",
+   "tab": "PP LAMINATION",
+   "row": 11,
+   "outcome": "imported",
+   "id": "reliance--h350ec"
+  },
+  {
+   "file": "Grade List for Website",
+   "tab": "PP LAMINATION",
+   "row": 12,
+   "outcome": "imported",
+   "id": "exxonmobil--3155"
+  },
+  {
+   "file": "Grade List for Website",
+   "tab": "PP LAMINATION",
+   "row": 13,
+   "outcome": "imported",
+   "id": "lyondellbasell--hp3842"
+  },
+  {
+   "file": "Grade List for Website",
+   "tab": "PP LAMINATION",
+   "row": 14,
+   "outcome": "imported",
+   "id": "oriental--y40"
+  },
+  {
+   "file": "Grade List for Website",
+   "tab": "PP LAMINATION",
+   "row": 15,
+   "outcome": "imported",
+   "id": "hmel--y35gr1"
+  },
+  {
+   "file": "Grade List for Website",
+   "tab": "PP LAMINATION",
+   "row": 16,
+   "outcome": "imported",
+   "id": "haldia--f135"
+  },
+  {
+   "file": "Grade List for Website",
+   "tab": "PP FIBRE",
+   "row": 2,
+   "outcome": "imported",
+   "id": "advance--1101s-h239g"
+  },
+  {
+   "file": "Grade List for Website",
+   "tab": "PP FIBRE",
+   "row": 3,
+   "outcome": "imported",
+   "id": "lyondellbasell--hp462r"
+  },
+  {
+   "file": "Grade List for Website",
+   "tab": "VISTAMAXX",
+   "row": 2,
+   "outcome": "imported",
+   "id": "exxonmobil--6202"
+  },
+  {
+   "file": "Grade List for Website",
+   "tab": "VISTAMAXX",
+   "row": 3,
+   "outcome": "imported",
+   "id": "exxonmobil--6102fl"
+  },
+  {
+   "file": "Grade List for Website",
+   "tab": "VISTAMAXX",
+   "row": 4,
+   "outcome": "imported",
+   "id": "exxonmobil--6102"
+  },
+  {
+   "file": "Grade List for Website",
+   "tab": "VISTAMAXX",
+   "row": 6,
+   "outcome": "imported",
+   "id": "exxonmobil--6502"
+  },
+  {
+   "file": "Grade List for Website",
+   "tab": "VISTAMAXX",
+   "row": 7,
+   "outcome": "imported",
+   "id": "exxonmobil--3000"
+  },
+  {
+   "file": "Grade List for Website",
+   "tab": "VISTAMAXX",
+   "row": 8,
+   "outcome": "imported",
+   "id": "exxonmobil--3980fl"
+  },
+  {
+   "file": "Grade List for Website",
+   "tab": "PP THERMOFORMING",
+   "row": 2,
+   "outcome": "imported",
+   "id": "reliance--h050mn"
+  },
+  {
+   "file": "Grade List for Website",
+   "tab": "PP THERMOFORMING",
+   "row": 3,
+   "outcome": "imported",
+   "id": "borouge--hc205tf"
+  },
+  {
+   "file": "Grade List for Website",
+   "tab": "PP THERMOFORMING",
+   "row": 4,
+   "outcome": "imported",
+   "id": "mrpl--ht003t"
+  },
+  {
+   "file": "Grade List for Website",
+   "tab": "PP CO POLYMER",
+   "row": 2,
+   "outcome": "imported",
+   "id": "sibur--1013-gp3"
+  },
+  {
+   "file": "Grade List for Website",
+   "tab": "PP CO POLYMER",
+   "row": 3,
+   "outcome": "imported",
+   "id": "reliance--b030mg"
+  },
+  {
+   "file": "Grade List for Website",
+   "tab": "PP CO POLYMER",
+   "row": 4,
+   "outcome": "imported",
+   "id": "reliance--mi3530"
+  },
+  {
+   "file": "Grade List for Website",
+   "tab": "PP CO POLYMER",
+   "row": 5,
+   "outcome": "imported",
+   "id": "exxonmobil--7032-e3"
+  },
+  {
+   "file": "Grade List for Website",
+   "tab": "PP CO POLYMER",
+   "row": 6,
+   "outcome": "imported",
+   "id": "lyondellbasell--332k"
+  },
+  {
+   "file": "Grade List for Website",
+   "tab": "PP CO POLYMER",
+   "row": 7,
+   "outcome": "merged",
+   "into": "reliance--sr20nc",
+   "reason": "same brand + grade as PP RANDOM row 7"
+  },
+  {
+   "file": "Grade List for Website",
+   "tab": "PP CO POLYMER",
+   "row": 8,
+   "outcome": "merged",
+   "into": "reliance--am010n",
+   "reason": "same brand + grade as PP RANDOM row 8"
+  },
+  {
+   "file": "Grade List for Website",
+   "tab": "PP CO POLYMER",
+   "row": 16,
+   "outcome": "imported",
+   "id": "advance--129n"
+  },
+  {
+   "file": "Grade List for Website",
+   "tab": "PP CO POLYMER",
+   "row": 17,
+   "outcome": "imported",
+   "id": "advance--i120n"
+  },
+  {
+   "file": "Grade List for Website",
+   "tab": "PP CO POLYMER",
+   "row": 18,
+   "outcome": "imported",
+   "id": "lyondellbasell--ep332l"
+  },
+  {
+   "file": "Grade List for Website",
+   "tab": "PP CO POLYMER",
+   "row": 19,
+   "outcome": "imported",
+   "id": "borouge--961mo"
+  },
+  {
+   "file": "Grade List for Website",
+   "tab": "PP CO POLYMER",
+   "row": 20,
+   "outcome": "imported",
+   "id": "borouge--bd265mo"
+  },
+  {
+   "file": "Grade List for Website",
+   "tab": "PP CO POLYMER",
+   "row": 21,
+   "outcome": "imported",
+   "id": "exxonmobil--7033-e3"
+  },
+  {
+   "file": "Grade List for Website",
+   "tab": "PP CO POLYMER",
+   "row": 22,
+   "outcome": "imported",
+   "id": "haldia--m310"
+  },
+  {
+   "file": "Grade List for Website",
+   "tab": "PP CO POLYMER",
+   "row": 23,
+   "outcome": "imported",
+   "id": "haldia--m312"
+  },
+  {
+   "file": "Grade List for Website",
+   "tab": "PP CO POLYMER",
+   "row": 24,
+   "outcome": "imported",
+   "id": "haldia--m307"
+  },
+  {
+   "file": "Grade List for Website",
+   "tab": "PP CO POLYMER",
+   "row": 25,
+   "outcome": "imported",
+   "id": "haldia--m308s"
+  },
+  {
+   "file": "Grade List for Website",
+   "tab": "PP CO POLYMER",
+   "row": 26,
+   "outcome": "imported",
+   "id": "hmel--cm12rr"
+  },
+  {
+   "file": "Grade List for Website",
+   "tab": "PP CO POLYMER",
+   "row": 27,
+   "outcome": "imported",
+   "id": "hmel--cm08nr"
+  },
+  {
+   "file": "Grade List for Website",
+   "tab": "PP CO POLYMER",
+   "row": 28,
+   "outcome": "imported",
+   "id": "luban--ep2340p"
+  },
+  {
+   "file": "Grade List for Website",
+   "tab": "PP CO POLYMER",
+   "row": 29,
+   "outcome": "imported",
+   "id": "luban--ep2340l"
+  },
+  {
+   "file": "Grade List for Website",
+   "tab": "PP CO POLYMER",
+   "row": 30,
+   "outcome": "imported",
+   "id": "luban--rp4202m"
+  },
+  {
+   "file": "Grade List for Website",
+   "tab": "PP CO POLYMER",
+   "row": 31,
+   "outcome": "imported",
+   "id": "luban--ep2380m"
+  },
+  {
+   "file": "Grade List for Website",
+   "tab": "PP CO POLYMER",
+   "row": 32,
+   "outcome": "imported",
+   "id": "opal--mi08n"
+  },
+  {
+   "file": "Grade List for Website",
+   "tab": "PP CO POLYMER",
+   "row": 33,
+   "outcome": "imported",
+   "id": "reliance--b120ma"
+  },
+  {
+   "file": "Grade List for Website",
+   "tab": "PP CO POLYMER",
+   "row": 34,
+   "outcome": "imported",
+   "id": "reliance--c120mn"
+  },
+  {
+   "file": "Grade List for Website",
+   "tab": "PP CO POLYMER",
+   "row": 35,
+   "outcome": "imported",
+   "id": "reliance--d120ma"
+  },
+  {
+   "file": "Grade List for Website",
+   "tab": "PP CO POLYMER",
+   "row": 36,
+   "outcome": "imported",
+   "id": "reliance--c080mt"
+  },
+  {
+   "file": "Grade List for Website",
+   "tab": "PP CO POLYMER",
+   "row": 37,
+   "outcome": "imported",
+   "id": "reliance--c080ma"
+  },
+  {
+   "file": "Grade List for Website",
+   "tab": "PP CO POLYMER",
+   "row": 38,
+   "outcome": "imported",
+   "id": "sabic--36mk10"
+  },
+  {
+   "file": "Grade List for Website",
+   "tab": "PP CO POLYMER",
+   "row": 39,
+   "outcome": "imported",
+   "id": "sabic--37mk10"
+  },
+  {
+   "file": "Grade List for Website",
+   "tab": "PP CO POLYMER",
+   "row": 46,
+   "outcome": "imported",
+   "id": "luban--ep2348r"
+  },
+  {
+   "file": "Grade List for Website",
+   "tab": "PP CO POLYMER",
+   "row": 47,
+   "outcome": "imported",
+   "id": "lyondellbasell--ep548p"
+  },
+  {
+   "file": "Grade List for Website",
+   "tab": "PP CO POLYMER",
+   "row": 48,
+   "outcome": "imported",
+   "id": "sabic--310mk40"
+  },
+  {
+   "file": "Grade List for Website",
+   "tab": "PP CO POLYMER",
+   "row": 49,
+   "outcome": "imported",
+   "id": "luban--ep2348s"
+  },
+  {
+   "file": "Grade List for Website",
+   "tab": "PP CO POLYMER",
+   "row": 50,
+   "outcome": "imported",
+   "id": "sabic--310mk10"
+  },
+  {
+   "file": "Grade List for Website",
+   "tab": "PP CO POLYMER",
+   "row": 51,
+   "outcome": "imported",
+   "id": "reliance--b220mn"
+  },
+  {
+   "file": "Grade List for Website",
+   "tab": "PP CO POLYMER",
+   "row": 52,
+   "outcome": "imported",
+   "id": "reliance--c320mn"
+  },
+  {
+   "file": "Grade List for Website",
+   "tab": "PP CO POLYMER",
+   "row": 53,
+   "outcome": "imported",
+   "id": "borouge--bf970mo"
+  },
+  {
+   "file": "Grade List for Website",
+   "tab": "PP CO POLYMER",
+   "row": 54,
+   "outcome": "imported",
+   "id": "haldia--m320"
+  },
+  {
+   "file": "Grade List for Website",
+   "tab": "PP CO POLYMER",
+   "row": 58,
+   "outcome": "imported",
+   "id": "lyondellbasell--ep546u"
+  },
+  {
+   "file": "Grade List for Website",
+   "tab": "PP CO POLYMER",
+   "row": 59,
+   "outcome": "imported",
+   "id": "lyondellbasell--ep548s"
+  },
+  {
+   "file": "Grade List for Website",
+   "tab": "PP CO POLYMER",
+   "row": 60,
+   "outcome": "imported",
+   "id": "exxonmobil--7555kne2"
+  },
+  {
+   "file": "Grade List for Website",
+   "tab": "PP CO POLYMER",
+   "row": 61,
+   "outcome": "imported",
+   "id": "borouge--bh975mo"
+  },
+  {
+   "file": "Grade List for Website",
+   "tab": "PP CO POLYMER",
+   "row": 62,
+   "outcome": "imported",
+   "id": "exxonmobil--7755kne1"
+  },
+  {
+   "file": "Grade List for Website",
+   "tab": "PP CO POLYMER",
+   "row": 63,
+   "outcome": "imported",
+   "id": "haldia--m365"
+  },
+  {
+   "file": "Grade List for Website",
+   "tab": "PP CO POLYMER",
+   "row": 64,
+   "outcome": "imported",
+   "id": "reliance--b650mn"
+  },
+  {
+   "file": "Grade List for Website",
+   "tab": "PP CO POLYMER",
+   "row": 65,
+   "outcome": "imported",
+   "id": "reliance--b400mn"
+  },
+  {
+   "file": "Grade List for Website",
+   "tab": "PP CO POLYMER",
+   "row": 66,
+   "outcome": "merged",
+   "into": "haldia--m320",
+   "reason": "same brand + grade as PP CO POLYMER row 54"
+  },
+  {
+   "file": "Grade List for Website",
+   "tab": "PP CO POLYMER",
+   "row": 67,
+   "outcome": "imported",
+   "id": "borouge--bj368mo"
+  },
+  {
+   "file": "Current website (arihantpolymer.in crawl, 22 Oct 2026)",
+   "tab": "ABS plastic granule",
+   "row": 1,
+   "slug": "700-absolac",
+   "outcome": "imported",
+   "id": "absolac--700",
+   "reason": "website-only (not in workbooks)"
+  },
+  {
+   "file": "Current website (arihantpolymer.in crawl, 22 Oct 2026)",
+   "tab": "ABS plastic granule",
+   "row": 2,
+   "slug": "ga850-polimaxx",
+   "outcome": "imported",
+   "id": "polimaxx--ga850",
+   "reason": "website-only (not in workbooks)"
+  },
+  {
+   "file": "Current website (arihantpolymer.in crawl, 22 Oct 2026)",
+   "tab": "ABS plastic granule",
+   "row": 3,
+   "slug": "5000w-taitalac",
+   "outcome": "imported",
+   "id": "taitalac--5000w",
+   "reason": "website-only (not in workbooks)"
+  },
+  {
+   "file": "Current website (arihantpolymer.in crawl, 22 Oct 2026)",
+   "tab": "Ethylene vinyl acetate granules",
+   "row": 4,
+   "slug": "ethylene-vinyl-acetate-granules",
+   "outcome": "held",
+   "reason": "no brand and no grade code"
+  },
+  {
+   "file": "Current website (arihantpolymer.in crawl, 22 Oct 2026)",
+   "tab": "GPPS injection moulding granules",
+   "row": 5,
+   "slug": "203el-supreme",
+   "outcome": "imported",
+   "id": "supreme--203el",
+   "reason": "website-only (not in workbooks)"
+  },
+  {
+   "file": "Current website (arihantpolymer.in crawl, 22 Oct 2026)",
+   "tab": "GPPS injection moulding granules",
+   "row": 6,
+   "slug": "1115-petro-paak",
+   "outcome": "imported",
+   "id": "petro-paak--1115",
+   "reason": "website-only (not in workbooks)"
+  },
+  {
+   "file": "Current website (arihantpolymer.in crawl, 22 Oct 2026)",
+   "tab": "GPPS injection moulding granules",
+   "row": 7,
+   "slug": "206-supreme",
+   "outcome": "imported",
+   "id": "supreme--206",
+   "reason": "website-only (not in workbooks)"
+  },
+  {
+   "file": "Current website (arihantpolymer.in crawl, 22 Oct 2026)",
+   "tab": "GPPS injection moulding granules",
+   "row": 8,
+   "slug": "147f-ineos",
+   "outcome": "imported",
+   "id": "ineos--147f",
+   "reason": "website-only (not in workbooks)"
+  },
+  {
+   "file": "Current website (arihantpolymer.in crawl, 22 Oct 2026)",
+   "tab": "GPPS injection moulding granules",
+   "row": 9,
+   "slug": "203-supreme",
+   "outcome": "imported",
+   "id": "supreme--203",
+   "reason": "website-only (not in workbooks)"
+  },
+  {
+   "file": "Current website (arihantpolymer.in crawl, 22 Oct 2026)",
+   "tab": "GPPS injection moulding granules",
+   "row": 10,
+   "slug": "g1551-tjpapc",
+   "outcome": "imported",
+   "id": "tjpapc--g1551",
+   "reason": "website-only (not in workbooks)"
+  },
+  {
+   "file": "Current website (arihantpolymer.in crawl, 22 Oct 2026)",
+   "tab": "GPPS injection moulding granules",
+   "row": 11,
+   "slug": "1540-megabiz",
+   "outcome": "imported",
+   "id": "megabiz--1540",
+   "reason": "website-only (not in workbooks)"
+  },
+  {
+   "file": "Current website (arihantpolymer.in crawl, 22 Oct 2026)",
+   "tab": "HD plastic granules",
+   "row": 12,
+   "slug": "b56003-reliance",
+   "outcome": "merged",
+   "reason": "matches a workbook product"
+  },
+  {
+   "file": "Current website (arihantpolymer.in crawl, 22 Oct 2026)",
+   "tab": "HD plastic granules",
+   "row": 13,
+   "slug": "52gb002-reliance",
+   "outcome": "merged",
+   "reason": "matches a workbook product"
+  },
+  {
+   "file": "Current website (arihantpolymer.in crawl, 22 Oct 2026)",
+   "tab": "HD plastic granules",
+   "row": 14,
+   "slug": "natural-hd-plastic-granules",
+   "outcome": "held",
+   "reason": "no brand and no grade code"
+  },
+  {
+   "file": "Current website (arihantpolymer.in crawl, 22 Oct 2026)",
+   "tab": "HDPE blow moulding",
+   "row": 15,
+   "slug": "b0155d-hmel",
+   "outcome": "merged",
+   "reason": "matches a workbook product"
+  },
+  {
+   "file": "Current website (arihantpolymer.in crawl, 22 Oct 2026)",
+   "tab": "HDPE blow moulding",
+   "row": 16,
+   "slug": "54gb012-reliance",
+   "outcome": "imported",
+   "id": "reliance--54gb012",
+   "reason": "website-only (not in workbooks)"
+  },
+  {
+   "file": "Current website (arihantpolymer.in crawl, 22 Oct 2026)",
+   "tab": "HDPE blow moulding",
+   "row": 17,
+   "slug": "52gb003-reliance",
+   "outcome": "merged",
+   "reason": "matches a workbook product"
+  },
+  {
+   "file": "Current website (arihantpolymer.in crawl, 22 Oct 2026)",
+   "tab": "HDPE blow moulding",
+   "row": 18,
+   "slug": "b53a003u-gail",
+   "outcome": "imported",
+   "id": "gail--b53a003u",
+   "reason": "website-only (not in workbooks)"
+  },
+  {
+   "file": "Current website (arihantpolymer.in crawl, 22 Oct 2026)",
+   "tab": "HDPE granules",
+   "row": 19,
+   "slug": "p1xhf-iocl",
+   "outcome": "imported",
+   "id": "iocl--p1xhf",
+   "reason": "website-only (not in workbooks)"
+  },
+  {
+   "file": "Current website (arihantpolymer.in crawl, 22 Oct 2026)",
+   "tab": "HDPE granules",
+   "row": 20,
+   "slug": "hd53ea010-reliance",
+   "outcome": "imported",
+   "id": "reliance--hd53ea010",
+   "reason": "website-only (not in workbooks)"
+  },
+  {
+   "file": "Current website (arihantpolymer.in crawl, 22 Oct 2026)",
+   "tab": "HDPE granules",
+   "row": 21,
+   "slug": "100-lyondellbasell",
+   "outcome": "imported",
+   "id": "lyondellbasell--100",
+   "reason": "website-only (not in workbooks)"
+  },
+  {
+   "file": "Current website (arihantpolymer.in crawl, 22 Oct 2026)",
+   "tab": "HDPE granules",
+   "row": 22,
+   "slug": "transparent-hdpe-granules",
+   "outcome": "held",
+   "reason": "no brand and no grade code"
+  },
+  {
+   "file": "Current website (arihantpolymer.in crawl, 22 Oct 2026)",
+   "tab": "HDPE granules",
+   "row": 23,
+   "slug": "m5618-opal",
+   "outcome": "imported",
+   "id": "opal--m5618",
+   "reason": "website-only (not in workbooks)"
+  },
+  {
+   "file": "Current website (arihantpolymer.in crawl, 22 Oct 2026)",
+   "tab": "HDPE granules",
+   "row": 24,
+   "slug": "46gp009-reliance",
+   "outcome": "merged",
+   "reason": "matches a workbook product"
+  },
+  {
+   "file": "Current website (arihantpolymer.in crawl, 22 Oct 2026)",
+   "tab": "HDPE granules",
+   "row": 25,
+   "slug": "46gp003-reliance",
+   "outcome": "merged",
+   "reason": "matches a workbook product"
+  },
+  {
+   "file": "Current website (arihantpolymer.in crawl, 22 Oct 2026)",
+   "tab": "HDPE granules",
+   "row": 26,
+   "slug": "m5026l-hmel",
+   "outcome": "merged",
+   "reason": "matches a workbook product"
+  },
+  {
+   "file": "Current website (arihantpolymer.in crawl, 22 Oct 2026)",
+   "tab": "HDPE granules",
+   "row": 27,
+   "slug": "r0536l-hmel",
+   "outcome": "merged",
+   "reason": "matches a workbook product"
+  },
+  {
+   "file": "Current website (arihantpolymer.in crawl, 22 Oct 2026)",
+   "tab": "HDPE granules",
+   "row": 28,
+   "slug": "hd50ma180-reliance",
+   "outcome": "imported",
+   "id": "reliance--hd50ma180",
+   "reason": "website-only (not in workbooks)"
+  },
+  {
+   "file": "Current website (arihantpolymer.in crawl, 22 Oct 2026)",
+   "tab": "HDPE HM-HDPE film granules",
+   "row": 29,
+   "slug": "f52h04-opal",
+   "outcome": "imported",
+   "id": "opal--f52h04",
+   "reason": "website-only (not in workbooks)"
+  },
+  {
+   "file": "Current website (arihantpolymer.in crawl, 22 Oct 2026)",
+   "tab": "HDPE HM-HDPE film granules",
+   "row": 30,
+   "slug": "tr144-marlex",
+   "outcome": "merged",
+   "reason": "matches a workbook product"
+  },
+  {
+   "file": "Current website (arihantpolymer.in crawl, 22 Oct 2026)",
+   "tab": "HDPE HM-HDPE film granules",
+   "row": 31,
+   "slug": "hfi5110-sasol",
+   "outcome": "imported",
+   "id": "sasol--hfi5110",
+   "reason": "website-only (not in workbooks)"
+  },
+  {
+   "file": "Current website (arihantpolymer.in crawl, 22 Oct 2026)",
+   "tab": "HDPE HM-HDPE film granules",
+   "row": 32,
+   "slug": "f0146d-hmel",
+   "outcome": "merged",
+   "reason": "matches a workbook product"
+  },
+  {
+   "file": "Current website (arihantpolymer.in crawl, 22 Oct 2026)",
+   "tab": "HDPE HM-HDPE film granules",
+   "row": 33,
+   "slug": "fb1520-borouge",
+   "outcome": "imported",
+   "id": "borouge--fb1520",
+   "reason": "website-only (not in workbooks)"
+  },
+  {
+   "file": "Current website (arihantpolymer.in crawl, 22 Oct 2026)",
+   "tab": "HDPE HM-HDPE film granules",
+   "row": 34,
+   "slug": "tr-144-marlex",
+   "outcome": "merged",
+   "reason": "matches a workbook product"
+  },
+  {
+   "file": "Current website (arihantpolymer.in crawl, 22 Oct 2026)",
+   "tab": "HDPE HM-HDPE film granules",
+   "row": 35,
+   "slug": "f55hm003-gail",
+   "outcome": "imported",
+   "id": "gail--f55hm003",
+   "reason": "website-only (not in workbooks)"
+  },
+  {
+   "file": "Current website (arihantpolymer.in crawl, 22 Oct 2026)",
+   "tab": "HDPE HM-HDPE film granules",
+   "row": 36,
+   "slug": "f46003-reliance",
+   "outcome": "merged",
+   "reason": "matches a workbook product"
+  },
+  {
+   "file": "Current website (arihantpolymer.in crawl, 22 Oct 2026)",
+   "tab": "HDPE HM-HDPE film granules",
+   "row": 37,
+   "slug": "fb1490-borouge",
+   "outcome": "imported",
+   "id": "borouge--fb1490",
+   "reason": "website-only (not in workbooks)"
+  },
+  {
+   "file": "Current website (arihantpolymer.in crawl, 22 Oct 2026)",
+   "tab": "HDPE HM-HDPE film granules",
+   "row": 38,
+   "slug": "tr-144-lotrene",
+   "outcome": "merged",
+   "reason": "matches a workbook product"
+  },
+  {
+   "file": "Current website (arihantpolymer.in crawl, 22 Oct 2026)",
+   "tab": "HDPE HM-HDPE film granules",
+   "row": 39,
+   "slug": "002df50-iocl",
+   "outcome": "merged",
+   "reason": "matches a workbook product"
+  },
+  {
+   "file": "Current website (arihantpolymer.in crawl, 22 Oct 2026)",
+   "tab": "HDPE HM-HDPE film granules",
+   "row": 40,
+   "slug": "f5400-haldia",
+   "outcome": "merged",
+   "reason": "matches a workbook product"
+  },
+  {
+   "file": "Current website (arihantpolymer.in crawl, 22 Oct 2026)",
+   "tab": "HDPE HM-HDPE film granules",
+   "row": 41,
+   "slug": "fb1460-borouge",
+   "outcome": "imported",
+   "id": "borouge--fb1460",
+   "reason": "website-only (not in workbooks)"
+  },
+  {
+   "file": "Current website (arihantpolymer.in crawl, 22 Oct 2026)",
+   "tab": "HDPE HM-HDPE film granules",
+   "row": 42,
+   "slug": "45gp004-reliance",
+   "outcome": "merged",
+   "reason": "matches a workbook product"
+  },
+  {
+   "file": "Current website (arihantpolymer.in crawl, 22 Oct 2026)",
+   "tab": "HDPE HM-HDPE film granules",
+   "row": 43,
+   "slug": "s42005-reliance",
+   "outcome": "merged",
+   "reason": "matches a workbook product"
+  },
+  {
+   "file": "Current website (arihantpolymer.in crawl, 22 Oct 2026)",
+   "tab": "HDPE HM-HDPE film granules",
+   "row": 44,
+   "slug": "f0050d-hmel",
+   "outcome": "merged",
+   "reason": "matches a workbook product"
+  },
+  {
+   "file": "Current website (arihantpolymer.in crawl, 22 Oct 2026)",
+   "tab": "HDPE injection moulding granules",
+   "row": 45,
+   "slug": "m2050s-hmel",
+   "outcome": "merged",
+   "reason": "matches a workbook product"
+  },
+  {
+   "file": "Current website (arihantpolymer.in crawl, 22 Oct 2026)",
+   "tab": "HDPE injection moulding granules",
+   "row": 46,
+   "slug": "m5018l-haldia",
+   "outcome": "merged",
+   "reason": "matches a workbook product"
+  },
+  {
+   "file": "Current website (arihantpolymer.in crawl, 22 Oct 2026)",
+   "tab": "HDPE injection moulding granules",
+   "row": 47,
+   "slug": "180m50-iocl",
+   "outcome": "merged",
+   "reason": "matches a workbook product"
+  },
+  {
+   "file": "Current website (arihantpolymer.in crawl, 22 Oct 2026)",
+   "tab": "HDPE injection moulding granules",
+   "row": 48,
+   "slug": "m5220-opal",
+   "outcome": "imported",
+   "id": "opal--m5220",
+   "reason": "website-only (not in workbooks)"
+  },
+  {
+   "file": "Current website (arihantpolymer.in crawl, 22 Oct 2026)",
+   "tab": "HDPE injection moulding granules",
+   "row": 49,
+   "slug": "i50a180-gail",
+   "outcome": "merged",
+   "reason": "matches a workbook product"
+  },
+  {
+   "file": "Current website (arihantpolymer.in crawl, 22 Oct 2026)",
+   "tab": "HDPE injection moulding granules",
+   "row": 50,
+   "slug": "m60075-reliance",
+   "outcome": "merged",
+   "reason": "matches a workbook product"
+  },
+  {
+   "file": "Current website (arihantpolymer.in crawl, 22 Oct 2026)",
+   "tab": "HDPE injection moulding granules",
+   "row": 51,
+   "slug": "i56a200ua-gail",
+   "outcome": "imported",
+   "id": "gail--i56a200ua",
+   "reason": "website-only (not in workbooks)"
+  },
+  {
+   "file": "Current website (arihantpolymer.in crawl, 22 Oct 2026)",
+   "tab": "HDPE injection moulding granules",
+   "row": 52,
+   "slug": "52b18uv",
+   "outcome": "held",
+   "reason": "no brand"
+  },
+  {
+   "file": "Current website (arihantpolymer.in crawl, 22 Oct 2026)",
+   "tab": "HDPE injection moulding granules",
+   "row": 53,
+   "slug": "50ma180-reliance",
+   "outcome": "merged",
+   "reason": "matches a workbook product"
+  },
+  {
+   "file": "Current website (arihantpolymer.in crawl, 22 Oct 2026)",
+   "tab": "HDPE polymer",
+   "row": 54,
+   "slug": "p4609-reliance",
+   "outcome": "imported",
+   "id": "reliance--p4609",
+   "reason": "website-only (not in workbooks)"
+  },
+  {
+   "file": "Current website (arihantpolymer.in crawl, 22 Oct 2026)",
+   "tab": "HDPE polymer",
+   "row": 55,
+   "slug": "111np-borouge",
+   "outcome": "imported",
+   "id": "borouge--111np",
+   "reason": "website-only (not in workbooks)"
+  },
+  {
+   "file": "Current website (arihantpolymer.in crawl, 22 Oct 2026)",
+   "tab": "HDPE product",
+   "row": 56,
+   "slug": "f46003e-reliance",
+   "outcome": "imported",
+   "id": "reliance--f46003e",
+   "reason": "website-only (not in workbooks)"
+  },
+  {
+   "file": "Current website (arihantpolymer.in crawl, 22 Oct 2026)",
+   "tab": "HDPE raffia granules",
+   "row": 57,
+   "slug": "r5410-opal",
+   "outcome": "merged",
+   "reason": "matches a workbook product"
+  },
+  {
+   "file": "Current website (arihantpolymer.in crawl, 22 Oct 2026)",
+   "tab": "HDPE raffia granules",
+   "row": 58,
+   "slug": "t9-haldia",
+   "outcome": "merged",
+   "reason": "matches a workbook product"
+  },
+  {
+   "file": "Current website (arihantpolymer.in crawl, 22 Oct 2026)",
+   "tab": "HDPE raffia granules",
+   "row": 59,
+   "slug": "t50a010a-gail",
+   "outcome": "imported",
+   "id": "gail--t50a010a",
+   "reason": "website-only (not in workbooks)"
+  },
+  {
+   "file": "Current website (arihantpolymer.in crawl, 22 Oct 2026)",
+   "tab": "HDPE raffia granules",
+   "row": 60,
+   "slug": "010e52-iocl",
+   "outcome": "imported",
+   "id": "iocl--010e52",
+   "reason": "website-only (not in workbooks)"
+  },
+  {
+   "file": "Current website (arihantpolymer.in crawl, 22 Oct 2026)",
+   "tab": "HDPE raffia granules",
+   "row": 61,
+   "slug": "w50a009a-gail",
+   "outcome": "imported",
+   "id": "gail--w50a009a",
+   "reason": "website-only (not in workbooks)"
+  },
+  {
+   "file": "Current website (arihantpolymer.in crawl, 22 Oct 2026)",
+   "tab": "HDPE raffia granules",
+   "row": 62,
+   "slug": "e52a003n-gail",
+   "outcome": "imported",
+   "id": "gail--e52a003n",
+   "reason": "website-only (not in workbooks)"
+  },
+  {
+   "file": "Current website (arihantpolymer.in crawl, 22 Oct 2026)",
+   "tab": "HDPE raffia granules",
+   "row": 63,
+   "slug": "e52009-reliance",
+   "outcome": "merged",
+   "reason": "matches a workbook product"
+  },
+  {
+   "file": "Current website (arihantpolymer.in crawl, 22 Oct 2026)",
+   "tab": "HDPE raffia granules",
+   "row": 64,
+   "slug": "hd53ea010-reliance-2",
+   "outcome": "merged",
+   "into": "reliance--hd53ea010",
+   "reason": "duplicate website listing"
+  },
+  {
+   "file": "Current website (arihantpolymer.in crawl, 22 Oct 2026)",
+   "tab": "HDPE raffia granules",
+   "row": 65,
+   "slug": "y50a010ua-gail",
+   "outcome": "imported",
+   "id": "gail--y50a010ua",
+   "reason": "website-only (not in workbooks)"
+  },
+  {
+   "file": "Current website (arihantpolymer.in crawl, 22 Oct 2026)",
+   "tab": "HDPE raffia granules",
+   "row": 66,
+   "slug": "012e50-iocl",
+   "outcome": "imported",
+   "id": "iocl--012e50",
+   "reason": "website-only (not in workbooks)"
+  },
+  {
+   "file": "Current website (arihantpolymer.in crawl, 22 Oct 2026)",
+   "tab": "HDPE raffia granules",
+   "row": 67,
+   "slug": "y5808-opal",
+   "outcome": "imported",
+   "id": "opal--y5808",
+   "reason": "website-only (not in workbooks)"
+  },
+  {
+   "file": "Current website (arihantpolymer.in crawl, 22 Oct 2026)",
+   "tab": "HDPE raffia granules",
+   "row": 68,
+   "slug": "b5502-reliance",
+   "outcome": "imported",
+   "id": "reliance--b5502",
+   "reason": "website-only (not in workbooks)"
+  },
+  {
+   "file": "Current website (arihantpolymer.in crawl, 22 Oct 2026)",
+   "tab": "LDPE film granules",
+   "row": 69,
+   "slug": "j24fs040-reliance",
+   "outcome": "merged",
+   "reason": "matches a workbook product"
+  },
+  {
+   "file": "Current website (arihantpolymer.in crawl, 22 Oct 2026)",
+   "tab": "LDPE film granules",
+   "row": 70,
+   "slug": "24fs040-reliance",
+   "outcome": "imported",
+   "id": "reliance--24fs040",
+   "reason": "website-only (not in workbooks)"
+  },
+  {
+   "file": "Current website (arihantpolymer.in crawl, 22 Oct 2026)",
+   "tab": "LDPE film granules",
+   "row": 71,
+   "slug": "1005fy20-reliance",
+   "outcome": "imported",
+   "id": "reliance--1005fy20",
+   "reason": "website-only (not in workbooks)"
+  },
+  {
+   "file": "Current website (arihantpolymer.in crawl, 22 Oct 2026)",
+   "tab": "LDPE film granules",
+   "row": 72,
+   "slug": "j1005fy20-reliance",
+   "outcome": "merged",
+   "reason": "matches a workbook product"
+  },
+  {
+   "file": "Current website (arihantpolymer.in crawl, 22 Oct 2026)",
+   "tab": "LDPE film granules",
+   "row": 73,
+   "slug": "22fa002-reliance",
+   "outcome": "imported",
+   "id": "reliance--22fa002",
+   "reason": "website-only (not in workbooks)"
+  },
+  {
+   "file": "Current website (arihantpolymer.in crawl, 22 Oct 2026)",
+   "tab": "LDPE film granules",
+   "row": 74,
+   "slug": "j1020fa20-reliance",
+   "outcome": "merged",
+   "reason": "matches a workbook product"
+  },
+  {
+   "file": "Current website (arihantpolymer.in crawl, 22 Oct 2026)",
+   "tab": "LDPE film granules",
+   "row": 75,
+   "slug": "1020fa20-reliance",
+   "outcome": "imported",
+   "id": "reliance--1020fa20",
+   "reason": "website-only (not in workbooks)"
+  },
+  {
+   "file": "Current website (arihantpolymer.in crawl, 22 Oct 2026)",
+   "tab": "LDPE granule",
+   "row": 76,
+   "slug": "2025nn-sabic",
+   "outcome": "merged",
+   "reason": "matches a workbook product"
+  },
+  {
+   "file": "Current website (arihantpolymer.in crawl, 22 Oct 2026)",
+   "tab": "LDPE lamination extrusion coating granules",
+   "row": 77,
+   "slug": "19n430-ineos",
+   "outcome": "imported",
+   "id": "ineos--19n430",
+   "reason": "website-only (not in workbooks)"
+  },
+  {
+   "file": "Current website (arihantpolymer.in crawl, 22 Oct 2026)",
+   "tab": "LDPE lamination extrusion coating granules",
+   "row": 78,
+   "slug": "d777c-scg",
+   "outcome": "merged",
+   "reason": "matches a workbook product"
+  },
+  {
+   "file": "Current website (arihantpolymer.in crawl, 22 Oct 2026)",
+   "tab": "LDPE lamination extrusion coating granules",
+   "row": 79,
+   "slug": "801yy-titan",
+   "outcome": "merged",
+   "reason": "matches a workbook product"
+  },
+  {
+   "file": "Current website (arihantpolymer.in crawl, 22 Oct 2026)",
+   "tab": "LDPE lamination extrusion coating granules",
+   "row": 80,
+   "slug": "e1970-aramco",
+   "outcome": "imported",
+   "id": "aramco--e1970",
+   "reason": "website-only (not in workbooks)"
+  },
+  {
+   "file": "Current website (arihantpolymer.in crawl, 22 Oct 2026)",
+   "tab": "LDPE lamination extrusion coating granules",
+   "row": 81,
+   "slug": "1070la17-reliance",
+   "outcome": "merged",
+   "reason": "matches a workbook product"
+  },
+  {
+   "file": "Current website (arihantpolymer.in crawl, 22 Oct 2026)",
+   "tab": "LDPE moulding",
+   "row": 82,
+   "slug": "16ma400-reliance",
+   "outcome": "imported",
+   "id": "reliance--16ma400",
+   "reason": "website-only (not in workbooks)"
+  },
+  {
+   "file": "Current website (arihantpolymer.in crawl, 22 Oct 2026)",
+   "tab": "LLDPE drip irrigation extrusion",
+   "row": 83,
+   "slug": "d22s010",
+   "outcome": "held",
+   "reason": "no brand"
+  },
+  {
+   "file": "Current website (arihantpolymer.in crawl, 22 Oct 2026)",
+   "tab": "LLDPE film granules",
+   "row": 84,
+   "slug": "f0120l-hmel",
+   "outcome": "merged",
+   "reason": "matches a workbook product"
+  },
+  {
+   "file": "Current website (arihantpolymer.in crawl, 22 Oct 2026)",
+   "tab": "LLDPE film granules",
+   "row": 85,
+   "slug": "jf19010-reliance",
+   "outcome": "merged",
+   "reason": "matches a workbook product"
+  },
+  {
+   "file": "Current website (arihantpolymer.in crawl, 22 Oct 2026)",
+   "tab": "LLDPE film granules",
+   "row": 86,
+   "slug": "f19010-reliance",
+   "outcome": "merged",
+   "reason": "matches a workbook product"
+  },
+  {
+   "file": "Current website (arihantpolymer.in crawl, 22 Oct 2026)",
+   "tab": "LLDPE film granules",
+   "row": 87,
+   "slug": "f18a010u-gail",
+   "outcome": "merged",
+   "reason": "matches a workbook product"
+  },
+  {
+   "file": "Current website (arihantpolymer.in crawl, 22 Oct 2026)",
+   "tab": "LLDPE film granules",
+   "row": 88,
+   "slug": "jf18010-reliance",
+   "outcome": "merged",
+   "reason": "matches a workbook product"
+  },
+  {
+   "file": "Current website (arihantpolymer.in crawl, 22 Oct 2026)",
+   "tab": "LLDPE film granules",
+   "row": 89,
+   "slug": "f20s009-gail",
+   "outcome": "merged",
+   "reason": "matches a workbook product"
+  },
+  {
+   "file": "Current website (arihantpolymer.in crawl, 22 Oct 2026)",
+   "tab": "LLDPE film granules",
+   "row": 90,
+   "slug": "f18s010u-gail",
+   "outcome": "merged",
+   "reason": "matches a workbook product"
+  },
+  {
+   "file": "Current website (arihantpolymer.in crawl, 22 Oct 2026)",
+   "tab": "LLDPE film granules",
+   "row": 91,
+   "slug": "jf18020-reliance",
+   "outcome": "merged",
+   "reason": "matches a workbook product"
+  },
+  {
+   "file": "Current website (arihantpolymer.in crawl, 22 Oct 2026)",
+   "tab": "LLDPE film granules",
+   "row": 92,
+   "slug": "jd22010-reliance",
+   "outcome": "merged",
+   "reason": "matches a workbook product"
+  },
+  {
+   "file": "Current website (arihantpolymer.in crawl, 22 Oct 2026)",
+   "tab": "LLDPE film granules",
+   "row": 93,
+   "slug": "jf19020-reliance",
+   "outcome": "merged",
+   "reason": "matches a workbook product"
+  },
+  {
+   "file": "Current website (arihantpolymer.in crawl, 22 Oct 2026)",
+   "tab": "LLDPE film granules",
+   "row": 94,
+   "slug": "ll36ra045-reliance",
+   "outcome": "imported",
+   "id": "reliance--ll36ra045",
+   "reason": "website-only (not in workbooks)"
+  },
+  {
+   "file": "Current website (arihantpolymer.in crawl, 22 Oct 2026)",
+   "tab": "LLDPE film granules",
+   "row": 95,
+   "slug": "e19010-reliance",
+   "outcome": "merged",
+   "reason": "matches a workbook product"
+  },
+  {
+   "file": "Current website (arihantpolymer.in crawl, 22 Oct 2026)",
+   "tab": "LLDPE film granules",
+   "row": 96,
+   "slug": "f18a020u-gail",
+   "outcome": "imported",
+   "id": "gail--f18a020u",
+   "reason": "website-only (not in workbooks)"
+  },
+  {
+   "file": "Current website (arihantpolymer.in crawl, 22 Oct 2026)",
+   "tab": "LLDPE granule",
+   "row": 97,
+   "slug": "500m24a-iocl",
+   "outcome": "merged",
+   "reason": "matches a workbook product"
+  },
+  {
+   "file": "Current website (arihantpolymer.in crawl, 22 Oct 2026)",
+   "tab": "LLDPE granule",
+   "row": 98,
+   "slug": "i26a500u-gail",
+   "outcome": "imported",
+   "id": "gail--i26a500u",
+   "reason": "website-only (not in workbooks)"
+  },
+  {
+   "file": "Current website (arihantpolymer.in crawl, 22 Oct 2026)",
+   "tab": "LLDPE granule",
+   "row": 99,
+   "slug": "r36a050u-gail",
+   "outcome": "merged",
+   "reason": "matches a workbook product"
+  },
+  {
+   "file": "Current website (arihantpolymer.in crawl, 22 Oct 2026)",
+   "tab": "LLDPE granule",
+   "row": 100,
+   "slug": "m24200-reliance",
+   "outcome": "merged",
+   "reason": "matches a workbook product"
+  },
+  {
+   "file": "Current website (arihantpolymer.in crawl, 22 Oct 2026)",
+   "tab": "LLDPE granule",
+   "row": 101,
+   "slug": "e24065-reliance",
+   "outcome": "merged",
+   "reason": "matches a workbook product"
+  },
+  {
+   "file": "Current website (arihantpolymer.in crawl, 22 Oct 2026)",
+   "tab": "LLDPE granule",
+   "row": 102,
+   "slug": "ll36ra045uv-reliance",
+   "outcome": "merged",
+   "reason": "matches a workbook product"
+  },
+  {
+   "file": "Current website (arihantpolymer.in crawl, 22 Oct 2026)",
+   "tab": "LLDPE granule",
+   "row": 103,
+   "slug": "f18010-reliance",
+   "outcome": "imported",
+   "id": "reliance--f18010",
+   "reason": "website-only (not in workbooks)"
+  },
+  {
+   "file": "Current website (arihantpolymer.in crawl, 22 Oct 2026)",
+   "tab": "LLDPE granule",
+   "row": 104,
+   "slug": "white-lldpe-granule",
+   "outcome": "held",
+   "reason": "no brand and no grade code"
+  },
+  {
+   "file": "Current website (arihantpolymer.in crawl, 22 Oct 2026)",
+   "tab": "LLDPE granule",
+   "row": 105,
+   "slug": "m26500-reliance",
+   "outcome": "imported",
+   "id": "reliance--m26500",
+   "reason": "website-only (not in workbooks)"
+  },
+  {
+   "file": "Current website (arihantpolymer.in crawl, 22 Oct 2026)",
+   "tab": "LLDPE injection moulding granules",
+   "row": 106,
+   "slug": "m2550-opal",
+   "outcome": "merged",
+   "reason": "matches a workbook product"
+  },
+  {
+   "file": "Current website (arihantpolymer.in crawl, 22 Oct 2026)",
+   "tab": "LLDPE injection moulding granules",
+   "row": 107,
+   "slug": "m26500-reliance-2",
+   "outcome": "merged",
+   "into": "reliance--m26500",
+   "reason": "duplicate website listing"
+  },
+  {
+   "file": "Current website (arihantpolymer.in crawl, 22 Oct 2026)",
+   "tab": "LLDPE injection moulding granules",
+   "row": 108,
+   "slug": "i26a500u-gail-2",
+   "outcome": "merged",
+   "into": "gail--i26a500u",
+   "reason": "duplicate website listing"
+  },
+  {
+   "file": "Current website (arihantpolymer.in crawl, 22 Oct 2026)",
+   "tab": "LLDPE injection moulding granules",
+   "row": 109,
+   "slug": "m24200-reliance-2",
+   "outcome": "merged",
+   "reason": "matches a workbook product"
+  },
+  {
+   "file": "Current website (arihantpolymer.in crawl, 22 Oct 2026)",
+   "tab": "LLDPE polymer",
+   "row": 110,
+   "slug": "f2001s-opal",
+   "outcome": "merged",
+   "reason": "matches a workbook product"
+  },
+  {
+   "file": "Current website (arihantpolymer.in crawl, 22 Oct 2026)",
+   "tab": "Monolayer blown film plant",
+   "row": 111,
+   "slug": "f46003e-reliance-2",
+   "outcome": "merged",
+   "into": "reliance--f46003e",
+   "reason": "duplicate website listing"
+  },
+  {
+   "file": "Current website (arihantpolymer.in crawl, 22 Oct 2026)",
+   "tab": "PET resin",
+   "row": 112,
+   "slug": "801-wankai",
+   "outcome": "imported",
+   "id": "wankai--801",
+   "reason": "website-only (not in workbooks)"
+  },
+  {
+   "file": "Current website (arihantpolymer.in crawl, 22 Oct 2026)",
+   "tab": "PET resin",
+   "row": 113,
+   "slug": "n1-indorama",
+   "outcome": "imported",
+   "id": "indorama--n1",
+   "reason": "website-only (not in workbooks)"
+  },
+  {
+   "file": "Current website (arihantpolymer.in crawl, 22 Oct 2026)",
+   "tab": "PET resin",
+   "row": 114,
+   "slug": "s1-indorama",
+   "outcome": "imported",
+   "id": "indorama--s1",
+   "reason": "website-only (not in workbooks)"
+  },
+  {
+   "file": "Current website (arihantpolymer.in crawl, 22 Oct 2026)",
+   "tab": "PET resin",
+   "row": 115,
+   "slug": "0-80-iv-billion-pet-resin",
+   "outcome": "held",
+   "reason": "no brand and no grade code"
+  },
+  {
+   "file": "Current website (arihantpolymer.in crawl, 22 Oct 2026)",
+   "tab": "PET resin",
+   "row": 116,
+   "slug": "wk-881-wankai",
+   "outcome": "imported",
+   "id": "wankai--wk-881",
+   "reason": "website-only (not in workbooks)"
+  },
+  {
+   "file": "Current website (arihantpolymer.in crawl, 22 Oct 2026)",
+   "tab": "Pipe fitting",
+   "row": 117,
+   "slug": "mn70",
+   "outcome": "held",
+   "reason": "no brand"
+  },
+  {
+   "file": "Current website (arihantpolymer.in crawl, 22 Oct 2026)",
+   "tab": "Plastic granule",
+   "row": 118,
+   "slug": "h350ec-reliance",
+   "outcome": "merged",
+   "reason": "matches a workbook product"
+  },
+  {
+   "file": "Current website (arihantpolymer.in crawl, 22 Oct 2026)",
+   "tab": "Plastic granule",
+   "row": 119,
+   "slug": "nsy114g-nsrp",
+   "outcome": "merged",
+   "reason": "matches a workbook product"
+  },
+  {
+   "file": "Current website (arihantpolymer.in crawl, 22 Oct 2026)",
+   "tab": "Plastic granule",
+   "row": 120,
+   "slug": "mh13a-opal",
+   "outcome": "imported",
+   "id": "opal--mh13a",
+   "reason": "website-only (not in workbooks)"
+  },
+  {
+   "file": "Current website (arihantpolymer.in crawl, 22 Oct 2026)",
+   "tab": "Plastic granule",
+   "row": 121,
+   "slug": "white-plastic-granules",
+   "outcome": "held",
+   "reason": "no brand and no grade code"
+  },
+  {
+   "file": "Current website (arihantpolymer.in crawl, 22 Oct 2026)",
+   "tab": "Plastic granule",
+   "row": 122,
+   "slug": "6102-exxonmobil",
+   "outcome": "merged",
+   "reason": "matches a workbook product"
+  },
+  {
+   "file": "Current website (arihantpolymer.in crawl, 22 Oct 2026)",
+   "tab": "Plastic granule",
+   "row": 123,
+   "slug": "6202-exxonmobil",
+   "outcome": "merged",
+   "reason": "matches a workbook product"
+  },
+  {
+   "file": "Current website (arihantpolymer.in crawl, 22 Oct 2026)",
+   "tab": "Polycarbonate granules",
+   "row": 124,
+   "slug": "white-polycarbonate-granules",
+   "outcome": "held",
+   "reason": "no brand and no grade code"
+  },
+  {
+   "file": "Current website (arihantpolymer.in crawl, 22 Oct 2026)",
+   "tab": "Polycarbonate virgin granule",
+   "row": 125,
+   "slug": "polycarbonate-virgin-granule-makrolon",
+   "outcome": "held",
+   "reason": "no grade code (generic listing)"
+  },
+  {
+   "file": "Current website (arihantpolymer.in crawl, 22 Oct 2026)",
+   "tab": "Polypropylene homopolymer",
+   "row": 126,
+   "slug": "t03nr-hmel",
+   "outcome": "imported",
+   "id": "hmel--t03nr",
+   "reason": "website-only (not in workbooks)"
+  },
+  {
+   "file": "Current website (arihantpolymer.in crawl, 22 Oct 2026)",
+   "tab": "Polypropylene homopolymer",
+   "row": 127,
+   "slug": "hp2106n-luban",
+   "outcome": "imported",
+   "id": "luban--hp2106n",
+   "reason": "website-only (not in workbooks)"
+  },
+  {
+   "file": "Current website (arihantpolymer.in crawl, 22 Oct 2026)",
+   "tab": "Polypropylene homopolymer",
+   "row": 128,
+   "slug": "h350fg-reliance",
+   "outcome": "merged",
+   "reason": "matches a workbook product"
+  },
+  {
+   "file": "Current website (arihantpolymer.in crawl, 22 Oct 2026)",
+   "tab": "Polypropylene homopolymer",
+   "row": 129,
+   "slug": "h200ma-reliance",
+   "outcome": "merged",
+   "reason": "matches a workbook product"
+  },
+  {
+   "file": "Current website (arihantpolymer.in crawl, 22 Oct 2026)",
+   "tab": "Polypropylene homopolymer",
+   "row": 130,
+   "slug": "168mo-borouge",
+   "outcome": "imported",
+   "id": "borouge--168mo",
+   "reason": "website-only (not in workbooks)"
+  },
+  {
+   "file": "Current website (arihantpolymer.in crawl, 22 Oct 2026)",
+   "tab": "Polypropylene homopolymer",
+   "row": 131,
+   "slug": "125mo-borouge",
+   "outcome": "imported",
+   "id": "borouge--125mo",
+   "reason": "website-only (not in workbooks)"
+  },
+  {
+   "file": "Current website (arihantpolymer.in crawl, 22 Oct 2026)",
+   "tab": "Polypropylene homopolymer",
+   "row": 132,
+   "slug": "hp500n-lyondellbasell",
+   "outcome": "merged",
+   "reason": "matches a workbook product"
+  },
+  {
+   "file": "Current website (arihantpolymer.in crawl, 22 Oct 2026)",
+   "tab": "Polypropylene homopolymer",
+   "row": 133,
+   "slug": "hp2100n-luban",
+   "outcome": "imported",
+   "id": "luban--hp2100n",
+   "reason": "website-only (not in workbooks)"
+  },
+  {
+   "file": "Current website (arihantpolymer.in crawl, 22 Oct 2026)",
+   "tab": "Polystyrene granules",
+   "row": 134,
+   "slug": "sh03-supreme",
+   "outcome": "imported",
+   "id": "supreme--sh03",
+   "reason": "website-only (not in workbooks)"
+  },
+  {
+   "file": "Current website (arihantpolymer.in crawl, 22 Oct 2026)",
+   "tab": "Polystyrene granules",
+   "row": 135,
+   "slug": "sh300-supreme",
+   "outcome": "merged",
+   "reason": "matches a workbook product"
+  },
+  {
+   "file": "Current website (arihantpolymer.in crawl, 22 Oct 2026)",
+   "tab": "Polystyrene granules",
+   "row": 136,
+   "slug": "sh450-supreme",
+   "outcome": "merged",
+   "reason": "matches a workbook product"
+  },
+  {
+   "file": "Current website (arihantpolymer.in crawl, 22 Oct 2026)",
+   "tab": "Polystyrene granules",
+   "row": 137,
+   "slug": "white-hips-plastic-granules-supreme",
+   "outcome": "held",
+   "reason": "no grade code (generic listing)"
+  },
+  {
+   "file": "Current website (arihantpolymer.in crawl, 22 Oct 2026)",
+   "tab": "PP granules",
+   "row": 138,
+   "slug": "bd265mo-borouge",
+   "outcome": "merged",
+   "reason": "matches a workbook product"
+  },
+  {
+   "file": "Current website (arihantpolymer.in crawl, 22 Oct 2026)",
+   "tab": "PP granules",
+   "row": 139,
+   "slug": "cm08nr-hmel",
+   "outcome": "merged",
+   "reason": "matches a workbook product"
+  },
+  {
+   "file": "Current website (arihantpolymer.in crawl, 22 Oct 2026)",
+   "tab": "PP granules",
+   "row": 140,
+   "slug": "2120-propel",
+   "outcome": "imported",
+   "id": "propel--2120",
+   "reason": "website-only (not in workbooks)"
+  },
+  {
+   "file": "Current website (arihantpolymer.in crawl, 22 Oct 2026)",
+   "tab": "PP granules",
+   "row": 141,
+   "slug": "m12rr-hmel",
+   "outcome": "merged",
+   "reason": "matches a workbook product"
+  },
+  {
+   "file": "Current website (arihantpolymer.in crawl, 22 Oct 2026)",
+   "tab": "PP granules",
+   "row": 142,
+   "slug": "hr003-mangpol",
+   "outcome": "imported",
+   "id": "mangpol--hr003",
+   "reason": "website-only (not in workbooks)"
+  },
+  {
+   "file": "Current website (arihantpolymer.in crawl, 22 Oct 2026)",
+   "tab": "PP granules",
+   "row": 143,
+   "slug": "6502-exxonmobil",
+   "outcome": "merged",
+   "reason": "matches a workbook product"
+  },
+  {
+   "file": "Current website (arihantpolymer.in crawl, 22 Oct 2026)",
+   "tab": "PP granules",
+   "row": 144,
+   "slug": "am120n-reliance",
+   "outcome": "merged",
+   "reason": "matches a workbook product"
+  },
+  {
+   "file": "Current website (arihantpolymer.in crawl, 22 Oct 2026)",
+   "tab": "PP granules",
+   "row": 145,
+   "slug": "650n-reliance",
+   "outcome": "imported",
+   "id": "reliance--650n",
+   "reason": "website-only (not in workbooks)"
+  },
+  {
+   "file": "Current website (arihantpolymer.in crawl, 22 Oct 2026)",
+   "tab": "PP granules",
+   "row": 146,
+   "slug": "h080ey-reliance",
+   "outcome": "imported",
+   "id": "reliance--h080ey",
+   "reason": "website-only (not in workbooks)"
+  },
+  {
+   "file": "Current website (arihantpolymer.in crawl, 22 Oct 2026)",
+   "tab": "PP granules",
+   "row": 147,
+   "slug": "white-natural-pp-granule",
+   "outcome": "held",
+   "reason": "no brand and no grade code"
+  },
+  {
+   "file": "Current website (arihantpolymer.in crawl, 22 Oct 2026)",
+   "tab": "PP granules",
+   "row": 148,
+   "slug": "r103",
+   "outcome": "held",
+   "reason": "no brand"
+  },
+  {
+   "file": "Current website (arihantpolymer.in crawl, 22 Oct 2026)",
+   "tab": "PP granules",
+   "row": 149,
+   "slug": "pp-virgin-granules",
+   "outcome": "held",
+   "reason": "no brand and no grade code"
+  },
+  {
+   "file": "Current website (arihantpolymer.in crawl, 22 Oct 2026)",
+   "tab": "PP granules",
+   "row": 150,
+   "slug": "m12rr-hmel-2",
+   "outcome": "merged",
+   "reason": "matches a workbook product"
+  },
+  {
+   "file": "Current website (arihantpolymer.in crawl, 22 Oct 2026)",
+   "tab": "PP injection moulding granules",
+   "row": 151,
+   "slug": "h200mk-reliance",
+   "outcome": "imported",
+   "id": "reliance--h200mk",
+   "reason": "website-only (not in workbooks)"
+  },
+  {
+   "file": "Current website (arihantpolymer.in crawl, 22 Oct 2026)",
+   "tab": "PP injection moulding granules",
+   "row": 152,
+   "slug": "h120ig-nayara",
+   "outcome": "merged",
+   "reason": "matches a workbook product"
+  },
+  {
+   "file": "Current website (arihantpolymer.in crawl, 22 Oct 2026)",
+   "tab": "PP injection moulding granules",
+   "row": 153,
+   "slug": "1110mas-iocl",
+   "outcome": "merged",
+   "reason": "matches a workbook product"
+  },
+  {
+   "file": "Current website (arihantpolymer.in crawl, 22 Oct 2026)",
+   "tab": "PP injection moulding granules",
+   "row": 154,
+   "slug": "he125mo-borouge",
+   "outcome": "merged",
+   "reason": "matches a workbook product"
+  },
+  {
+   "file": "Current website (arihantpolymer.in crawl, 22 Oct 2026)",
+   "tab": "PP injection moulding granules",
+   "row": 155,
+   "slug": "h110-reliance",
+   "outcome": "imported",
+   "id": "reliance--h110",
+   "reason": "website-only (not in workbooks)"
+  },
+  {
+   "file": "Current website (arihantpolymer.in crawl, 22 Oct 2026)",
+   "tab": "PP injection moulding granules",
+   "row": 156,
+   "slug": "hp500n-lyondellbasell-2",
+   "outcome": "merged",
+   "reason": "matches a workbook product"
+  },
+  {
+   "file": "Current website (arihantpolymer.in crawl, 22 Oct 2026)",
+   "tab": "PP injection moulding granules",
+   "row": 157,
+   "slug": "1110mg-iocl",
+   "outcome": "imported",
+   "id": "iocl--1110mg",
+   "reason": "website-only (not in workbooks)"
+  },
+  {
+   "file": "Current website (arihantpolymer.in crawl, 22 Oct 2026)",
+   "tab": "PP injection moulding granules",
+   "row": 158,
+   "slug": "1304e3-exxonmobil",
+   "outcome": "imported",
+   "id": "exxonmobil--1304e3",
+   "reason": "website-only (not in workbooks)"
+  },
+  {
+   "file": "Current website (arihantpolymer.in crawl, 22 Oct 2026)",
+   "tab": "PP injection moulding granules",
+   "row": 159,
+   "slug": "h110-reliance-2",
+   "outcome": "merged",
+   "into": "reliance--h110",
+   "reason": "duplicate website listing"
+  },
+  {
+   "file": "Current website (arihantpolymer.in crawl, 22 Oct 2026)",
+   "tab": "PP injection moulding granules",
+   "row": 160,
+   "slug": "h050mn-reliance",
+   "outcome": "merged",
+   "reason": "matches a workbook product"
+  },
+  {
+   "file": "Current website (arihantpolymer.in crawl, 22 Oct 2026)",
+   "tab": "PP injection moulding granules",
+   "row": 161,
+   "slug": "uhf-reliance-pp-injection-moulding-granules-reliance",
+   "outcome": "held",
+   "reason": "no grade code (generic listing)"
+  },
+  {
+   "file": "Current website (arihantpolymer.in crawl, 22 Oct 2026)",
+   "tab": "PP injection moulding granules",
+   "row": 162,
+   "slug": "upph-opal-pp-injection-moulding-granules-opal",
+   "outcome": "held",
+   "reason": "no grade code (generic listing)"
+  },
+  {
+   "file": "Current website (arihantpolymer.in crawl, 22 Oct 2026)",
+   "tab": "PP injection moulding granules",
+   "row": 163,
+   "slug": "m12rr-hmel-3",
+   "outcome": "merged",
+   "reason": "matches a workbook product"
+  },
+  {
+   "file": "Current website (arihantpolymer.in crawl, 22 Oct 2026)",
+   "tab": "PP injection moulding granules",
+   "row": 164,
+   "slug": "hm012n-mrpl",
+   "outcome": "imported",
+   "id": "mrpl--hm012n",
+   "reason": "website-only (not in workbooks)"
+  },
+  {
+   "file": "Current website (arihantpolymer.in crawl, 22 Oct 2026)",
+   "tab": "PP injection moulding granules",
+   "row": 165,
+   "slug": "mh13-opal",
+   "outcome": "merged",
+   "reason": "matches a workbook product"
+  },
+  {
+   "file": "Current website (arihantpolymer.in crawl, 22 Oct 2026)",
+   "tab": "PP injection moulding granules",
+   "row": 166,
+   "slug": "ogh-hmel-pp-injection-moulding-granules-hmel",
+   "outcome": "held",
+   "reason": "no grade code (generic listing)"
+  },
+  {
+   "file": "Current website (arihantpolymer.in crawl, 22 Oct 2026)",
+   "tab": "PP polymer",
+   "row": 167,
+   "slug": "be961mo-borouge",
+   "outcome": "imported",
+   "id": "borouge--be961mo",
+   "reason": "website-only (not in workbooks)"
+  },
+  {
+   "file": "Current website (arihantpolymer.in crawl, 22 Oct 2026)",
+   "tab": "PP polymer",
+   "row": 168,
+   "slug": "bh975mo-borouge",
+   "outcome": "merged",
+   "reason": "matches a workbook product"
+  },
+  {
+   "file": "Current website (arihantpolymer.in crawl, 22 Oct 2026)",
+   "tab": "PP polymer",
+   "row": 169,
+   "slug": "bj368mo-borouge",
+   "outcome": "merged",
+   "reason": "matches a workbook product"
+  },
+  {
+   "file": "Current website (arihantpolymer.in crawl, 22 Oct 2026)",
+   "tab": "PP polymer",
+   "row": 170,
+   "slug": "bd950mo-borouge",
+   "outcome": "imported",
+   "id": "borouge--bd950mo",
+   "reason": "website-only (not in workbooks)"
+  },
+  {
+   "file": "Current website (arihantpolymer.in crawl, 22 Oct 2026)",
+   "tab": "PP polymer",
+   "row": 171,
+   "slug": "222np-borouge",
+   "outcome": "imported",
+   "id": "borouge--222np",
+   "reason": "website-only (not in workbooks)"
+  },
+  {
+   "file": "Current website (arihantpolymer.in crawl, 22 Oct 2026)",
+   "tab": "PP raffia granules",
+   "row": 172,
+   "slug": "h030sg-reliance",
+   "outcome": "merged",
+   "reason": "matches a workbook product"
+  },
+  {
+   "file": "Current website (arihantpolymer.in crawl, 22 Oct 2026)",
+   "tab": "PP raffia granules",
+   "row": 173,
+   "slug": "hp456j-lyondellbasell",
+   "outcome": "merged",
+   "reason": "matches a workbook product"
+  },
+  {
+   "file": "Current website (arihantpolymer.in crawl, 22 Oct 2026)",
+   "tab": "PP raffia granules",
+   "row": 174,
+   "slug": "h1030-tasnee",
+   "outcome": "imported",
+   "id": "tasnee--h1030",
+   "reason": "website-only (not in workbooks)"
+  },
+  {
+   "file": "Current website (arihantpolymer.in crawl, 22 Oct 2026)",
+   "tab": "PP raffia granules",
+   "row": 175,
+   "slug": "rh03-opal",
+   "outcome": "merged",
+   "reason": "matches a workbook product"
+  },
+  {
+   "file": "Current website (arihantpolymer.in crawl, 22 Oct 2026)",
+   "tab": "PP raffia granules",
+   "row": 176,
+   "slug": "r03rr-hmel",
+   "outcome": "merged",
+   "reason": "matches a workbook product"
+  },
+  {
+   "file": "Current website (arihantpolymer.in crawl, 22 Oct 2026)",
+   "tab": "PP raffia granules",
+   "row": 177,
+   "slug": "hr003-mrpl",
+   "outcome": "merged",
+   "reason": "matches a workbook product"
+  },
+  {
+   "file": "Current website (arihantpolymer.in crawl, 22 Oct 2026)",
+   "tab": "PP raffia granules",
+   "row": 178,
+   "slug": "hp30g-aramco",
+   "outcome": "imported",
+   "id": "aramco--hp30g",
+   "reason": "website-only (not in workbooks)"
+  },
+  {
+   "file": "Current website (arihantpolymer.in crawl, 22 Oct 2026)",
+   "tab": "PP raffia granules",
+   "row": 179,
+   "slug": "hgx030sp-marlex",
+   "outcome": "merged",
+   "reason": "matches a workbook product"
+  },
+  {
+   "file": "Current website (arihantpolymer.in crawl, 22 Oct 2026)",
+   "tab": "PP raffia granules",
+   "row": 180,
+   "slug": "hgx030sp-marlex-2",
+   "outcome": "merged",
+   "reason": "matches a workbook product"
+  },
+  {
+   "file": "Current website (arihantpolymer.in crawl, 22 Oct 2026)",
+   "tab": "PP raffia granules",
+   "row": 181,
+   "slug": "1102k-advanced",
+   "outcome": "imported",
+   "id": "advanced--1102k",
+   "reason": "website-only (not in workbooks)"
+  },
+  {
+   "file": "Current website (arihantpolymer.in crawl, 22 Oct 2026)",
+   "tab": "PP raffia granules",
+   "row": 182,
+   "slug": "1030rg-iocl",
+   "outcome": "imported",
+   "id": "iocl--1030rg",
+   "reason": "website-only (not in workbooks)"
+  },
+  {
+   "file": "Current website (arihantpolymer.in crawl, 22 Oct 2026)",
+   "tab": "PP random copolymer injection moulding granules",
+   "row": 183,
+   "slug": "bf970mo-borouge",
+   "outcome": "merged",
+   "reason": "matches a workbook product"
+  },
+  {
+   "file": "Current website (arihantpolymer.in crawl, 22 Oct 2026)",
+   "tab": "PP random copolymer injection moulding granules",
+   "row": 184,
+   "slug": "sr20nc-reliance",
+   "outcome": "merged",
+   "reason": "matches a workbook product"
+  },
+  {
+   "file": "Current website (arihantpolymer.in crawl, 22 Oct 2026)",
+   "tab": "PP random copolymer injection moulding granules",
+   "row": 185,
+   "slug": "srm100nc-reliance",
+   "outcome": "merged",
+   "reason": "matches a workbook product"
+  },
+  {
+   "file": "Current website (arihantpolymer.in crawl, 22 Oct 2026)",
+   "tab": "PP random copolymer injection moulding granules",
+   "row": 186,
+   "slug": "hm012ct-mrpl",
+   "outcome": "imported",
+   "id": "mrpl--hm012ct",
+   "reason": "website-only (not in workbooks)"
+  },
+  {
+   "file": "Current website (arihantpolymer.in crawl, 22 Oct 2026)",
+   "tab": "PP random copolymer injection moulding granules",
+   "row": 187,
+   "slug": "srm250nc-reliance",
+   "outcome": "merged",
+   "reason": "matches a workbook product"
+  },
+  {
+   "file": "Current website (arihantpolymer.in crawl, 22 Oct 2026)",
+   "tab": "PP random copolymer injection moulding granules",
+   "row": 188,
+   "slug": "re425mo-borouge",
+   "outcome": "merged",
+   "reason": "matches a workbook product"
+  },
+  {
+   "file": "Current website (arihantpolymer.in crawl, 22 Oct 2026)",
+   "tab": "PP random copolymer injection moulding granules",
+   "row": 189,
+   "slug": "2120mc-iocl",
+   "outcome": "merged",
+   "reason": "matches a workbook product"
+  },
+  {
+   "file": "Current website (arihantpolymer.in crawl, 22 Oct 2026)",
+   "tab": "PP random copolymer injection moulding granules",
+   "row": 190,
+   "slug": "rg568mo-borouge",
+   "outcome": "merged",
+   "reason": "matches a workbook product"
+  },
+  {
+   "file": "Current website (arihantpolymer.in crawl, 22 Oct 2026)",
+   "tab": "PP random copolymer injection moulding granules",
+   "row": 191,
+   "slug": "re420mo-borouge",
+   "outcome": "merged",
+   "reason": "matches a workbook product"
+  },
+  {
+   "file": "Current website (arihantpolymer.in crawl, 22 Oct 2026)",
+   "tab": "PP random copolymer injection moulding granules",
+   "row": 192,
+   "slug": "rh668mo-borouge",
+   "outcome": "merged",
+   "reason": "matches a workbook product"
+  },
+  {
+   "file": "Current website (arihantpolymer.in crawl, 22 Oct 2026)",
+   "tab": "PP random copolymer injection moulding granules",
+   "row": 193,
+   "slug": "rj768mo-borouge",
+   "outcome": "merged",
+   "reason": "matches a workbook product"
+  },
+  {
+   "file": "Current website (arihantpolymer.in crawl, 22 Oct 2026)",
+   "tab": "PP random copolymer injection moulding granules",
+   "row": 194,
+   "slug": "670k-sabic",
+   "outcome": "imported",
+   "id": "sabic--670k",
+   "reason": "website-only (not in workbooks)"
+  },
+  {
+   "file": "Current website (arihantpolymer.in crawl, 22 Oct 2026)",
+   "tab": "PP random copolymer injection moulding granules",
+   "row": 195,
+   "slug": "rm12cr-hmel",
+   "outcome": "merged",
+   "reason": "matches a workbook product"
+  },
+  {
+   "file": "Current website (arihantpolymer.in crawl, 22 Oct 2026)",
+   "tab": "PP random copolymer injection moulding granules",
+   "row": 196,
+   "slug": "rm30cr-hmel",
+   "outcome": "merged",
+   "reason": "matches a workbook product"
+  },
+  {
+   "file": "Current website (arihantpolymer.in crawl, 22 Oct 2026)",
+   "tab": "PP random copolymer injection moulding granules",
+   "row": 197,
+   "slug": "srm100nc-reliance-2",
+   "outcome": "merged",
+   "reason": "matches a workbook product"
+  },
+  {
+   "file": "Current website (arihantpolymer.in crawl, 22 Oct 2026)",
+   "tab": "PP random copolymer injection moulding granules",
+   "row": 198,
+   "slug": "srx100nc-reliance",
+   "outcome": "imported",
+   "id": "reliance--srx100nc",
+   "reason": "website-only (not in workbooks)"
+  },
+  {
+   "file": "Current website (arihantpolymer.in crawl, 22 Oct 2026)",
+   "tab": "PP TQ film granules",
+   "row": 199,
+   "slug": "h100ey-reliance",
+   "outcome": "merged",
+   "reason": "matches a workbook product"
+  },
+  {
+   "file": "Current website (arihantpolymer.in crawl, 22 Oct 2026)",
+   "tab": "PP TQ film granules",
+   "row": 200,
+   "slug": "f10sr-hmel",
+   "outcome": "merged",
+   "reason": "matches a workbook product"
+  },
+  {
+   "file": "Current website (arihantpolymer.in crawl, 22 Oct 2026)",
+   "tab": "PP TQ film granules",
+   "row": 201,
+   "slug": "1100n-advanced",
+   "outcome": "imported",
+   "id": "advanced--1100n",
+   "reason": "website-only (not in workbooks)"
+  },
+  {
+   "file": "Current website (arihantpolymer.in crawl, 22 Oct 2026)",
+   "tab": "PP TQ film granules",
+   "row": 202,
+   "slug": "1100fs-iocl",
+   "outcome": "imported",
+   "id": "iocl--1100fs",
+   "reason": "website-only (not in workbooks)"
+  },
+  {
+   "file": "Current website (arihantpolymer.in crawl, 22 Oct 2026)",
+   "tab": "PP TQ film granules",
+   "row": 203,
+   "slug": "fh10s-opal",
+   "outcome": "merged",
+   "reason": "matches a workbook product"
+  },
+  {
+   "file": "Current website (arihantpolymer.in crawl, 22 Oct 2026)",
+   "tab": "PP TQ film granules",
+   "row": 204,
+   "slug": "hd631cf-borouge",
+   "outcome": "merged",
+   "reason": "matches a workbook product"
+  },
+  {
+   "file": "Current website (arihantpolymer.in crawl, 22 Oct 2026)",
+   "tab": "PP TQ film granules",
+   "row": 205,
+   "slug": "hf010-mrpl",
+   "outcome": "merged",
+   "reason": "matches a workbook product"
+  },
+  {
+   "file": "Current website (arihantpolymer.in crawl, 22 Oct 2026)",
+   "tab": "PPCP impact copolymer injection moulding granules",
+   "row": 206,
+   "slug": "mi3530-reliance",
+   "outcome": "merged",
+   "reason": "matches a workbook product"
+  },
+  {
+   "file": "Current website (arihantpolymer.in crawl, 22 Oct 2026)",
+   "tab": "PPCP impact copolymer injection moulding granules",
+   "row": 207,
+   "slug": "b120ma-reliance",
+   "outcome": "merged",
+   "reason": "matches a workbook product"
+  },
+  {
+   "file": "Current website (arihantpolymer.in crawl, 22 Oct 2026)",
+   "tab": "PPCP impact copolymer injection moulding granules",
+   "row": 208,
+   "slug": "b030mg-reliance",
+   "outcome": "merged",
+   "reason": "matches a workbook product"
+  },
+  {
+   "file": "Current website (arihantpolymer.in crawl, 22 Oct 2026)",
+   "tab": "PPCP impact copolymer injection moulding granules",
+   "row": 209,
+   "slug": "c080mt-reliance",
+   "outcome": "merged",
+   "reason": "matches a workbook product"
+  },
+  {
+   "file": "Current website (arihantpolymer.in crawl, 22 Oct 2026)",
+   "tab": "PPCP impact copolymer injection moulding granules",
+   "row": 210,
+   "slug": "ep332l-lyondellbasell",
+   "outcome": "merged",
+   "reason": "matches a workbook product"
+  },
+  {
+   "file": "Current website (arihantpolymer.in crawl, 22 Oct 2026)",
+   "tab": "PPCP impact copolymer injection moulding granules",
+   "row": 211,
+   "slug": "ep332k-lyondellbasell",
+   "outcome": "imported",
+   "id": "lyondellbasell--ep332k",
+   "reason": "website-only (not in workbooks)"
+  },
+  {
+   "file": "Current website (arihantpolymer.in crawl, 22 Oct 2026)",
+   "tab": "PPCP impact copolymer injection moulding granules",
+   "row": 212,
+   "slug": "37mk10-sabic",
+   "outcome": "merged",
+   "reason": "matches a workbook product"
+  },
+  {
+   "file": "Current website (arihantpolymer.in crawl, 22 Oct 2026)",
+   "tab": "PPCP impact copolymer injection moulding granules",
+   "row": 213,
+   "slug": "3120ma-iocl",
+   "outcome": "imported",
+   "id": "iocl--3120ma",
+   "reason": "website-only (not in workbooks)"
+  },
+  {
+   "file": "Current website (arihantpolymer.in crawl, 22 Oct 2026)",
+   "tab": "PPCP impact copolymer injection moulding granules",
+   "row": 214,
+   "slug": "ep548s-lyondellbasell",
+   "outcome": "merged",
+   "reason": "matches a workbook product"
+  },
+  {
+   "file": "Current website (arihantpolymer.in crawl, 22 Oct 2026)",
+   "tab": "PPCP impact copolymer injection moulding granules",
+   "row": 215,
+   "slug": "m312-haldia",
+   "outcome": "merged",
+   "reason": "matches a workbook product"
+  },
+  {
+   "file": "Current website (arihantpolymer.in crawl, 22 Oct 2026)",
+   "tab": "PPCP impact copolymer injection moulding granules",
+   "row": 216,
+   "slug": "ep546u-lyondellbasell",
+   "outcome": "merged",
+   "reason": "matches a workbook product"
+  },
+  {
+   "file": "Current website (arihantpolymer.in crawl, 22 Oct 2026)",
+   "tab": "PPCP impact copolymer injection moulding granules",
+   "row": 217,
+   "slug": "pp7033e3-exxonmobil",
+   "outcome": "imported",
+   "id": "exxonmobil--pp7033e3",
+   "reason": "website-only (not in workbooks)"
+  },
+  {
+   "file": "Current website (arihantpolymer.in crawl, 22 Oct 2026)",
+   "tab": "PPCP impact copolymer injection moulding granules",
+   "row": 218,
+   "slug": "c080ma-reliance",
+   "outcome": "merged",
+   "reason": "matches a workbook product"
+  },
+  {
+   "file": "Current website (arihantpolymer.in crawl, 22 Oct 2026)",
+   "tab": "PPCP impact copolymer injection moulding granules",
+   "row": 219,
+   "slug": "b220mn-reliance",
+   "outcome": "merged",
+   "reason": "matches a workbook product"
+  },
+  {
+   "file": "Current website (arihantpolymer.in crawl, 22 Oct 2026)",
+   "tab": "PPCP impact copolymer injection moulding granules",
+   "row": 220,
+   "slug": "c015eg-reliance",
+   "outcome": "imported",
+   "id": "reliance--c015eg",
+   "reason": "website-only (not in workbooks)"
+  },
+  {
+   "file": "Current website (arihantpolymer.in crawl, 22 Oct 2026)",
+   "tab": "PPCP impact copolymer injection moulding granules",
+   "row": 221,
+   "slug": "b650mn-reliance",
+   "outcome": "merged",
+   "reason": "matches a workbook product"
+  },
+  {
+   "file": "Current website (arihantpolymer.in crawl, 22 Oct 2026)",
+   "tab": "PPCP impact copolymer injection moulding granules",
+   "row": 222,
+   "slug": "b400mn-reliance",
+   "outcome": "merged",
+   "reason": "matches a workbook product"
+  },
+  {
+   "file": "Current website (arihantpolymer.in crawl, 22 Oct 2026)",
+   "tab": "PPCP impact copolymer injection moulding granules",
+   "row": 223,
+   "slug": "d120ma-reliance",
+   "outcome": "merged",
+   "reason": "matches a workbook product"
+  },
+  {
+   "file": "Current website (arihantpolymer.in crawl, 22 Oct 2026)",
+   "tab": "PPCP impact copolymer injection moulding granules",
+   "row": 224,
+   "slug": "hm012t-mrpl",
+   "outcome": "merged",
+   "reason": "matches a workbook product"
+  },
+  {
+   "file": "Current website (arihantpolymer.in crawl, 22 Oct 2026)",
+   "tab": "PPCP impact copolymer injection moulding granules",
+   "row": 225,
+   "slug": "cm03rr-hmel",
+   "outcome": "imported",
+   "id": "hmel--cm03rr",
+   "reason": "website-only (not in workbooks)"
+  },
+  {
+   "file": "Current website (arihantpolymer.in crawl, 22 Oct 2026)",
+   "tab": "PPCP impact copolymer injection moulding granules",
+   "row": 226,
+   "slug": "cm12rr-hmel",
+   "outcome": "merged",
+   "reason": "matches a workbook product"
+  },
+  {
+   "file": "Current website (arihantpolymer.in crawl, 22 Oct 2026)",
+   "tab": "PVC resin",
+   "row": 227,
+   "slug": "ls100-lg-chem",
+   "outcome": "imported",
+   "id": "lg-chem--ls100",
+   "reason": "website-only (not in workbooks)"
+  },
+  {
+   "file": "Current website (arihantpolymer.in crawl, 22 Oct 2026)",
+   "tab": "PVC resin",
+   "row": 228,
+   "slug": "sp660-scg",
+   "outcome": "imported",
+   "id": "scg--sp660",
+   "reason": "website-only (not in workbooks)"
+  },
+  {
+   "file": "Current website (arihantpolymer.in crawl, 22 Oct 2026)",
+   "tab": "PVC resin",
+   "row": 229,
+   "slug": "s65d-formosa",
+   "outcome": "imported",
+   "id": "formosa--s65d",
+   "reason": "website-only (not in workbooks)"
+  },
+  {
+   "file": "Current website (arihantpolymer.in crawl, 22 Oct 2026)",
+   "tab": "PVC resin",
+   "row": 230,
+   "slug": "ls100h-lg-chem",
+   "outcome": "merged",
+   "reason": "matches a workbook product"
+  },
+  {
+   "file": "Current website (arihantpolymer.in crawl, 22 Oct 2026)",
+   "tab": "PVC resin",
+   "row": 231,
+   "slug": "k6701-finolex",
+   "outcome": "imported",
+   "id": "finolex--k6701",
+   "reason": "website-only (not in workbooks)"
+  },
+  {
+   "file": "Current website (arihantpolymer.in crawl, 22 Oct 2026)",
+   "tab": "PVC resin",
+   "row": 232,
+   "slug": "eva-resin",
+   "outcome": "held",
+   "reason": "no brand and no grade code"
+  },
+  {
+   "file": "Current website (arihantpolymer.in crawl, 22 Oct 2026)",
+   "tab": "PVC resin",
+   "row": 233,
+   "slug": "2319-hanwha",
+   "outcome": "merged",
+   "reason": "matches a workbook product"
+  },
+  {
+   "file": "Current website (arihantpolymer.in crawl, 22 Oct 2026)",
+   "tab": "SC 203 EL supreme general polystyrene granules",
+   "row": 234,
+   "slug": "203-supreme-2",
+   "outcome": "merged",
+   "into": "supreme--203",
+   "reason": "duplicate website listing"
+  },
+  {
+   "file": "Current website (arihantpolymer.in crawl, 22 Oct 2026)",
+   "tab": "Stearic acid",
+   "row": 235,
+   "slug": "9500-fine-organics",
+   "outcome": "imported",
+   "id": "fine-organics--9500",
+   "reason": "website-only (not in workbooks)"
+  },
+  {
+   "file": "Current website (arihantpolymer.in crawl, 22 Oct 2026)",
+   "tab": "White LDPE granule",
+   "row": 236,
+   "slug": "white-ldpe-granule",
+   "outcome": "held",
+   "reason": "no brand and no grade code"
+  }
+ ]
+}

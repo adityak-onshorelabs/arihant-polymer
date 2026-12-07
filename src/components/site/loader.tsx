@@ -2,8 +2,8 @@ import { GranuleSvg, packPellets } from "./granules";
 
 /*
  * First-visit loader: "the sample is filled".
- * A small sample pouch fills with natural granules in layers, one rubine
- * masterbatch pellet drops on top, the wordmark appears, and the pouch is lifted
+ * A small sample pouch fills with natural granules in layers, one blue
+ * masterbatch pellet drops on top, the Arihant logo appears, and the pouch is lifted
  * away (the overlay clips upward) to reveal the page.
  *
  * Pure CSS, server-rendered, so it shows on the very first paint and never waits
@@ -32,9 +32,8 @@ export function Loader() {
           </div>
         </div>
         <p className="loader-mark">
-          <span className="pellet" />
-          <span className="font-semibold text-graphite">Arihant</span>
-          <span className="text-graphite-2">Polymer</span>
+          {/* eslint-disable-next-line @next/next/no-img-element */}
+          <img src="/brand/arihant-logo-horizontal.svg" alt="" width={220} height={32} className="h-8 w-auto" />
         </p>
       </div>
     </div>

@@ -5,7 +5,7 @@ import { MOTION_OK, gsap, useGSAP } from "@/lib/gsap";
 import { cn } from "@/lib/utils";
 
 /**
- * The concentrated pellet: the one fully rubine band on a page. As it scrolls
+ * The concentrated pellet: the one fully brand-blue band on a page. As it scrolls
  * into view the colour spreads out from a single pellet, the way a masterbatch
  * dose disperses into natural granules. Static (fully coloured) without JS or
  * under reduced motion.

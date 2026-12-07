@@ -29,6 +29,8 @@ const hanken = Hanken_Grotesk({
 
 export const metadata: Metadata = {
   metadataBase: new URL(process.env.NEXT_PUBLIC_SITE_URL ?? "http://localhost:3000"),
+  /* Review deployments (SITE_NOINDEX=1 at build time) are not indexed. */
+  robots: process.env.SITE_NOINDEX === "1" ? { index: false, follow: false } : undefined,
   title: {
     default: `${company.name} | Polymer granules stockist in Mumbai since ${company.since}`,
     template: `%s | ${company.name}`,

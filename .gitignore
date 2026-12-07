@@ -44,3 +44,7 @@ next-env.d.ts
 # client proposals and plans (contain pricing; this repo is public)
 /reference/*.pdf
 /reference/Arihant plan - *.png
+
+# local lead store (personal data: never commit) and client briefs
+/.data/
+/Arihant-Polymer-*.docx

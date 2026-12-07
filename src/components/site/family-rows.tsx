@@ -99,7 +99,7 @@ export function FamilyRows({ rows }: { rows: FamilyRow[] }) {
                         </span>
                       ))}
                     </p>
-                    <Link href={`/products?family=${r.id}`} className="mt-4 inline-flex min-h-11 items-center gap-1.5 font-medium underline decoration-rim/60 underline-offset-[6px] hover:decoration-graphite">
+                    <Link href={`/products?polymer=${r.id}`} className="mt-4 inline-flex min-h-11 items-center gap-1.5 font-medium underline decoration-rim/60 underline-offset-[6px] hover:decoration-graphite">
                       All {r.count} {r.short} grades
                       <ArrowRight aria-hidden className="size-4 rtl:-scale-x-100" />
                     </Link>

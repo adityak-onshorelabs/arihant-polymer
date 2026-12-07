@@ -1,7 +1,7 @@
 import type { Metadata } from "next";
 import Link from "next/link";
 import { ArrowRight, Phone } from "lucide-react";
-import { categories, families, familyLook, grades, producersByCount } from "@/content/catalogue";
+import { brandIndex, groupTree, polymers, productsLite } from "@/content/products";
 import { YEAR, about, company, photos, terms } from "@/content/site";
 import { materialPhotos, uses } from "@/content/uses";
 import { btnOnDose, btnOnDoseSecondary, textLink } from "@/components/site/ui";
@@ -22,9 +22,11 @@ export const metadata: Metadata = {
 
 export default function AboutPage() {
   const years = YEAR - company.since;
-  const tray = families
-    .map((f, i) => ({ ...f, count: grades.filter((g) => g.family === f.id).length, look: familyLook[f.id], i }))
+  const tray = polymers
+    .map((f, i) => ({ ...f, count: productsLite.filter((g) => g.polymer === f.id).length, i }))
     .filter((f) => f.count > 0);
+  const brands = brandIndex(productsLite);
+  const groupCount = groupTree(productsLite).reduce((a, p) => a + p.groups.length, 0);
 
   return (
     <>
@@ -67,7 +69,7 @@ export default function AboutPage() {
       <section className="frame section grid grid-cols-1 gap-12 lg:grid-cols-12 lg:gap-16" aria-labelledby="range-title">
         <div className="lg:col-span-5">
           <SectionHead label="The range" title={<span id="range-title">What Arihant handles.</span>}>
-            {grades.length} listed grades across {categories.length} categories: PP, HDPE, LLDPE, LDPE, polystyrene, ABS, PVC, PET, polycarbonate and EVA.
+            {productsLite.length} listed grades in {groupCount} groups: PP, HDPE, LLDPE, LDPE, polystyrene, PVC, PET, EVA and a few others.
           </SectionHead>
           <Settle stagger className="mt-10 space-y-8">
             <div>
@@ -77,17 +79,17 @@ export default function AboutPage() {
             <div>
               <h3 className="d-h3">Producers</h3>
               <ul className="mt-4 flex flex-wrap gap-2">
-                {producersByCount.slice(0, 14).map((p) => (
+                {brands.slice(0, 14).map((p) => (
                   <li key={p.name}>
-                    <Link href={`/products?producer=${encodeURIComponent(p.name)}`} className="inline-flex min-h-11 items-center gap-2 rounded-full border border-seal bg-label px-4 text-[0.95rem] transition-colors hover:border-graphite">
+                    <Link href={`/products?by=brand&brand=${encodeURIComponent(p.name)}`} className="inline-flex min-h-11 items-center gap-2 rounded-full border border-seal bg-label px-4 text-[0.95rem] transition-colors hover:border-graphite">
                       {p.name}
                       <span className="text-sm tabular-nums text-graphite-2">{p.count}</span>
                     </Link>
                   </li>
                 ))}
               </ul>
-              <Link href="/products" className={`${textLink} mt-3 text-[0.95rem]`}>
-                All {producersByCount.length} producers in the register
+              <Link href="/products?by=brand" className={`${textLink} mt-3 text-[0.95rem]`}>
+                All {brands.length} brands in the register
                 <ArrowRight aria-hidden className="size-4 rtl:-scale-x-100" />
               </Link>
             </div>
@@ -99,7 +101,7 @@ export default function AboutPage() {
           <ul className="grid grid-cols-3 gap-3 sm:gap-4">
             {tray.map((f) => (
               <li key={f.id}>
-                <Link href={`/products?family=${f.id}`} className="group block">
+                <Link href={`/products?polymer=${f.id}`} className="group block">
                   <MiniPouch id={`tray-${f.id}`} look={f.look} seed={f.i * 19 + 3} fill={0.3 + Math.min(0.55, f.count / 120)} pour delay={f.i * 0.12} className="transition-[translate,border-color] duration-500 group-hover:-translate-y-1 group-hover:border-graphite" />
                   <span className="mt-2 flex items-baseline justify-between gap-2 px-0.5">
                     <span className="d-code text-[1.05rem] sm:text-[1.2rem]">{f.short}</span>

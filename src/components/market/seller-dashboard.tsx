@@ -163,9 +163,9 @@ function Products({ sellerId, city }: { sellerId: string; city: string }) {
                     {it?.process} · {l.location} · {l.paused ? "Hidden from buyers" : l.stock > 0 ? "Showing to buyers" : "Sold out"}
                   </p>
                 </div>
-                <Num label="Price ₹/kg" value={l.price} step={0.25} onChange={(v) => dispatch({ type: "updateListing", id: l.id, patch: { price: v } })} />
-                <Num label="Stock (t)" value={l.stock} onChange={(v) => dispatch({ type: "updateListing", id: l.id, patch: { stock: Math.max(0, v) } })} />
-                <Num label="Dispatch (days)" value={l.deliveryDays} onChange={(v) => dispatch({ type: "updateListing", id: l.id, patch: { deliveryDays: Math.max(1, v) } })} />
+                <Num label="Price ₹/kg" value={l.price} step={0.25} min={0.01} invalid="Enter a price above ₹0" onChange={(v) => dispatch({ type: "updateListing", id: l.id, patch: { price: v } })} />
+                <Num label="Stock (t)" value={l.stock} min={0} invalid="Enter 0 or more" onChange={(v) => dispatch({ type: "updateListing", id: l.id, patch: { stock: v } })} />
+                <Num label="Dispatch (days)" value={l.deliveryDays} min={1} invalid="At least 1 day" onChange={(v) => dispatch({ type: "updateListing", id: l.id, patch: { deliveryDays: v } })} />
                 <div className="col-span-2 flex gap-2 sm:col-span-3 lg:col-span-1">
                   <button type="button" onClick={() => dispatch({ type: "updateListing", id: l.id, patch: { paused: !l.paused } })} className="inline-flex min-h-11 items-center border-2 border-ink px-3 text-sm font-semibold hover:bg-ink hover:text-sack">
                     {l.paused ? "Show" : "Hide"}
@@ -183,11 +183,48 @@ function Products({ sellerId, city }: { sellerId: string; city: string }) {
   );
 }
 
-function Num({ label, value, step = 1, onChange }: { label: string; value: number; step?: number; onChange: (v: number) => void }) {
+/**
+ * A live-published number. The box keeps what the seller types; only a valid value
+ * (at least `min`) is sent to buyers. Clearing the box to retype no longer publishes 0,
+ * and leaving it invalid puts the published value back.
+ */
+function Num({ label, value, step = 1, min, invalid, onChange }: { label: string; value: number; step?: number; min: number; invalid: string; onChange: (v: number) => void }) {
+  const [text, setText] = useState(String(value));
+  const [shown, setShown] = useState(value);
+  if (shown !== value) {
+    // The value changed elsewhere (an order took stock, or this box published): show it.
+    setShown(value);
+    setText(String(value));
+  }
+  const n = Number(text);
+  const ok = text.trim() !== "" && Number.isFinite(n) && n >= min;
   return (
-    <label className="block">
+    <label className={`relative block ${ok ? "" : "max-lg:pb-5"}`}>
       <span className="text-xs font-semibold text-ink-2">{label}</span>
-      <input type="number" step={step} min={0} value={value} onChange={(e) => onChange(Number(e.target.value) || 0)} className={`${input} mt-1`} />
+      <input
+        type="number"
+        step={step}
+        min={min}
+        value={text}
+        aria-invalid={!ok}
+        onChange={(e) => {
+          const t = e.target.value;
+          setText(t);
+          const v = Number(t);
+          if (t.trim() !== "" && Number.isFinite(v) && v >= min) onChange(v);
+        }}
+        onBlur={() => {
+          if (!ok) setText(String(value));
+        }}
+        className={`${input} mt-1 ${ok ? "" : "border-print"}`}
+      />
+      {/* Under the box, out of the flow, so the row's boxes stay in line. */}
+      {!ok && (
+        <span className="absolute start-0 top-full mt-0.5 whitespace-nowrap text-xs font-semibold text-print">
+          {invalid}
+          <span className="sr-only">. Buyers still see the last saved value.</span>
+        </span>
+      )}
     </label>
   );
 }

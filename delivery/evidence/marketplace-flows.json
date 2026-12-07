@@ -1,0 +1,547 @@
+{
+ "base": "http://localhost:3000",
+ "ranAt": "2026-12-07T12:57:06.745Z",
+ "results": [
+  {
+   "name": "Loads /marketplace: HTTP 200, lands on /marketplace, content rendered",
+   "pass": true,
+   "detail": "status 200, at /marketplace"
+  },
+  {
+   "name": "Loads /marketplace: no page or console errors",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "name": "Loads /marketplace/sell: HTTP 200, lands on /marketplace/sell, content rendered",
+   "pass": true,
+   "detail": "status 200, at /marketplace/sell"
+  },
+  {
+   "name": "Loads /marketplace/sell: no page or console errors",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "name": "Loads /marketplace/sell/dashboard: HTTP 200, lands on /marketplace/sell/dashboard, content rendered",
+   "pass": true,
+   "detail": "status 200, at /marketplace/sell/dashboard"
+  },
+  {
+   "name": "Loads /marketplace/sell/dashboard: no page or console errors",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "name": "Loads /demo: HTTP 200, lands on /demo/office, content rendered",
+   "pass": true,
+   "detail": "status 200, at /demo/office"
+  },
+  {
+   "name": "Loads /demo: no page or console errors",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "name": "Loads /demo/market: HTTP 200, lands on /demo/market, content rendered",
+   "pass": true,
+   "detail": "status 200, at /demo/market"
+  },
+  {
+   "name": "Loads /demo/market: no page or console errors",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "name": "Browse lists grades, 20 per page",
+   "pass": true,
+   "detail": "214 grades, 20 shown"
+  },
+  {
+   "name": "Search narrows results and every grade shown matches",
+   "pass": true,
+   "detail": "\"reliance\": 214 -> 70"
+  },
+  {
+   "name": "Search with no match shows the empty message",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "name": "Clearing the search restores all grades",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "name": "Family filter: HDPE pressed, count matches its badge, only HDPE grades shown",
+   "pass": true,
+   "detail": "All 214, PP 97, HDPE 51, LLDPE 28, LDPE 14, PS / ABS 13, PVC 5, PET 4, PC / EVA 1, Additives 1; HDPE 51, non-HDPE shown: none"
+  },
+  {
+   "name": "Family filter and search combine",
+   "pass": true,
+   "detail": "19 HDPE + reliance"
+  },
+  {
+   "name": "'All' restores every grade",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "name": "'Show more' adds the next 20 grades",
+   "pass": true,
+   "detail": "\"Show more grades (194 more)\" -> 40 shown"
+  },
+  {
+   "name": "'Show more' runs out at the full list and disappears",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "name": "Order button opens the order form (aria-expanded)",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "name": "Empty order shows validation",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "name": "Short mobile number is rejected",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "name": "Tonnes is capped at the seller's stock",
+   "pass": true,
+   "detail": "typed 99999, got 3 (stock 3)"
+  },
+  {
+   "name": "Order total updates with tonnes",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "name": "Valid order shows the success message",
+   "pass": true,
+   "detail": "Order sent: 3 t 700 from Arihant Polymer. Arihant's office will call TEST MK Buyer (QA) to confirm dispatch."
+  },
+  {
+   "name": "Order is stored with buyer, phone, city and status New",
+   "pass": true,
+   "detail": "M1001 arihant 700-absolac 3 t"
+  },
+  {
+   "name": "Ordered tonnes come off the seller's listed stock",
+   "pass": true,
+   "detail": "3 -> 0"
+  },
+  {
+   "name": "Order for Arihant's own stock also lands in the office enquiries",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "name": "Empty requirement shows validation",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "name": "Requirement posts and confirms",
+   "pass": true,
+   "detail": "Posted: 7 t 206. Sellers who have it will send their prices."
+  },
+  {
+   "name": "Requirement form clears company and city after posting",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "name": "Requirement is stored for sellers",
+   "pass": true,
+   "detail": "R1002 206-supreme"
+  },
+  {
+   "name": "Every /products link on /marketplace resolves to a product page (214 unique)",
+   "pass": true,
+   "detail": "13 via redirect; bad: none"
+  },
+  {
+   "name": "Clicking a 'Grade details' link that redirects lands on the product",
+   "pass": true,
+   "detail": "/products/203-supreme-2 -> /products/203-supreme"
+  },
+  {
+   "name": "Buyer can order from a seller's listing",
+   "pass": true,
+   "detail": "GA850 from Shah Petrochem"
+  },
+  {
+   "name": "Login: empty number rejected",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "name": "Login: unknown number rejected",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "name": "Login: picking a sample seller fills the number",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "name": "Login: code step names the seller",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "name": "Login: wrong code rejected",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "name": "Login with code 123456 reaches the dashboard",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "name": "Seller session stored in localStorage",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "name": "Products tab lists every listing of the seller",
+   "pass": true,
+   "detail": "61 rows, 61 in store"
+  },
+  {
+   "name": "Price edit saved",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "name": "Stock edit saved",
+   "pass": true,
+   "detail": "Stock listed now 1542 t"
+  },
+  {
+   "name": "Dispatch days edit saved",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "name": "Hide marks the listing hidden and lowers 'Products listed'",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "name": "Marketplace shows the new price",
+   "pass": true,
+   "detail": "Shah Petrochem Lowest price Bhiwandi · ★ 4.3 ₹88.75/kg 23 t 2 days to dispatch Order"
+  },
+  {
+   "name": "Offers under a grade stay sorted cheapest first after a price change",
+   "pass": true,
+   "detail": "88.75, 139.64, 141.36"
+  },
+  {
+   "name": "Marketplace shows the new stock and dispatch days",
+   "pass": true,
+   "detail": "Shah Petrochem Bhiwandi · ★ 4.3 ₹144.02/kg 17 t 9 days to dispatch Order"
+  },
+  {
+   "name": "A hidden listing is not offered to buyers",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "name": "Stock 0 reads 'Sold out' on the dashboard",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "name": "Remove deletes the listing",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "name": "A listing shown again is back on the marketplace",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "name": "A sold-out listing is not offered to buyers",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "name": "A removed listing is not offered to buyers",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "name": "Dashboard does not store a zero price when the price box is cleared",
+   "pass": true,
+   "detail": "stored 88.75, box shows \"\""
+  },
+  {
+   "name": "Dashboard rejects a negative price",
+   "pass": true,
+   "detail": "stored 88.75; marketplace row: Shah Petrochem Lowest price Bhiwandi · ★ 4.3 ₹88.75/kg 23 t 2 days to dispatch Order"
+  },
+  {
+   "name": "Marketplace never offers a grade at a zero or negative price",
+   "pass": true,
+   "detail": "Shah Petrochem Lowest price Bhiwandi · ★ 4.3 ₹88.75/kg 23 t 2 days to dispatch Order"
+  },
+  {
+   "name": "Add product: zero price rejected",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "name": "Add product offers only grades the seller does not list yet",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "name": "Added product appears in the seller's list",
+   "pass": true,
+   "detail": "L1002"
+  },
+  {
+   "name": "Product added by a live seller shows on /marketplace",
+   "pass": true,
+   "detail": "Shah Petrochem Lowest price Bhiwandi · ★ 4.3 ₹77.25/kg 12 t 5 days to dispatch Order"
+  },
+  {
+   "name": "Order placed on /marketplace reaches the seller as New",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "name": "Accept order moves it to Accepted and updates New orders / payout",
+   "pass": true,
+   "detail": "₹15,29,134 -> ₹20,75,612"
+  },
+  {
+   "name": "Mark dispatched moves it to Dispatched",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "name": "Seller can quote on a buyer request",
+   "pass": true,
+   "detail": "F52H04 OPaL · 15 t"
+  },
+  {
+   "name": "Buyer requests include seeded ones from other sellers' buyers",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "name": "Sign out returns to the login and clears the session",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "name": "Apply: bad GST rejected",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "name": "Apply: number already in use rejected",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "name": "Apply: application stored as Pending with GST upper-cased",
+   "pass": true,
+   "detail": "S1003 27ABCDE9999Z1Z5"
+  },
+  {
+   "name": "New seller can sign in and sees the 'checking your GST' notice",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "name": "A seller with no products sees the add form open",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "name": "A pending seller's product is not shown to buyers",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "name": "Arihant approves the seller in /demo/market",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "name": "After approval the seller's product shows on /marketplace",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "name": "Pausing a seller takes their products off /marketplace",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "name": "A paused seller sees the paused notice",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "name": "Dashboard without a session asks to sign in",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "name": "/demo opens the office demo",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "name": "'Open the marketplace' opens /marketplace in a new tab",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "name": "'Seller login' opens /marketplace/sell in a new tab",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "name": "Approve a pending seller",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "name": "Pause then Resume a seller",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "name": "Sales panel lists marketplace orders",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "name": "'Explain this screen' tour walks the marketplace screen and closes",
+   "pass": true,
+   "detail": "The marketplace is on the website > Who may sell > Every sale"
+  },
+  {
+   "name": "Walkthrough tour runs to the end and closes",
+   "pass": true,
+   "detail": "14 of 14 desktop steps"
+  },
+  {
+   "name": "Walkthrough marketplace step opens /demo/market and highlights the marketplace banner",
+   "pass": true,
+   "detail": "{\"path\":\"/demo/market\",\"highlighted\":\"market-open\"}"
+  },
+  {
+   "name": "'Start over' resets the sample data (Mehta Resins back to Pending)",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "name": "Phone /marketplace has no horizontal scroll",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "name": "Phone: family filter scrolls and works",
+   "pass": true,
+   "detail": "5 PVC grades"
+  },
+  {
+   "name": "Phone: order form fits the screen",
+   "pass": true,
+   "detail": "x 32 w 326"
+  },
+  {
+   "name": "Phone: order placed",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "name": "Phone /marketplace/sell has no horizontal scroll",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "name": "Phone: seller signs in and reaches the dashboard",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "name": "Phone dashboard has no horizontal scroll",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "name": "Phone run: no page or console errors",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "name": "No page or console errors across all flows",
+   "pass": true,
+   "detail": ""
+  }
+ ],
+ "errors": [],
+ "productLinks": {
+  "checked": 214,
+  "redirected": [
+   "/products/203-supreme-2 -> /products/203-supreme",
+   "/products/f46003e-reliance-2 -> /products/f46003e-reliance",
+   "/products/h110-reliance-2 -> /products/h110-reliance",
+   "/products/hd53ea010-reliance-2 -> /products/hd53ea010-reliance",
+   "/products/hgx030sp-marlex-2 -> /products/hgx030sp-marlex",
+   "/products/hp500n-lyondellbasell-2 -> /products/hp500n-lyondellbasell",
+   "/products/i26a500u-gail-2 -> /products/i26a500u-gail",
+   "/products/m12rr-hmel-2 -> /products/m12rr-hmel",
+   "/products/m12rr-hmel-3 -> /products/m12rr-hmel",
+   "/products/m24200-reliance-2 -> /products/m24200-reliance",
+   "/products/m26500-reliance-2 -> /products/m26500-reliance",
+   "/products/srm100nc-reliance-2 -> /products/srm100nc-reliance",
+   "/products/tr-144-marlex -> /products/tr144-marlex"
+  ],
+  "nonOk": []
+ },
+ "priceGuard": {
+  "afterClearing": {
+   "stored": 88.75,
+   "inputShows": ""
+  },
+  "afterMinus5": {
+   "stored": 88.75
+  },
+  "marketplaceRow": "Shah Petrochem Lowest price Bhiwandi · ★ 4.3 ₹88.75/kg 23 t 2 days to dispatch Order"
+ },
+ "walkthrough": [
+  "Welcome to Arihant's software [/demo/office]",
+  "Whose screen you are seeing [/demo/office]",
+  "The office system [/demo/office]",
+  "Online [/demo/office]",
+  "Today, at a glance [/demo/office]",
+  "Try one order yourself [/demo/office]",
+  "Give a rate in seconds [/demo/office/quote]",
+  "The rate is worked out for you [/demo/office/quote]",
+  "Every order, start to finish [/demo/office/orders]",
+  "Move an order along [/demo/office/orders]",
+  "Your website is already built [/demo/website]",
+  "The marketplace [/demo/market]",
+  "The WhatsApp assistant [/demo/whatsapp]",
+  "Any time you need help [/demo/whatsapp]"
+ ]
+}
