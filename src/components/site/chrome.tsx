@@ -1,10 +1,12 @@
 import Link from "next/link";
+import { Suspense } from "react";
 import { YEAR, company, nav } from "@/content/site";
 import { MobileMenu } from "./mobile-menu";
 import { NavLinks } from "./nav-links";
 import { HeaderShell } from "./motion/header-shell";
 import { btnPrimary } from "./ui";
 import { RegisterButton } from "./registration";
+import { PolymerPillsLive, PolymerPillsStatic } from "./polymer-nav";
 
 /** Arihant's logo from the visiting card: the AP mark and serif wordmark (public/brand). */
 export function Wordmark({ className = "h-7 md:h-8" }: { className?: string }) {
@@ -40,6 +42,13 @@ export function SiteHeader() {
           <MobileMenu items={nav} />
         </div>
       </div>
+      <nav aria-label="Polymers" className="border-t border-seal">
+        <div className="frame flex items-center gap-2 overflow-x-auto py-2 [scrollbar-width:none] [&::-webkit-scrollbar]:hidden">
+          <Suspense fallback={<PolymerPillsStatic />}>
+            <PolymerPillsLive />
+          </Suspense>
+        </div>
+      </nav>
     </HeaderShell>
   );
 }

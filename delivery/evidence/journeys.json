@@ -1,6 +1,6 @@
 {
  "base": "http://localhost:3000",
- "ranAt": "2026-12-07T14:08:14.314Z",
+ "ranAt": "2026-12-07T14:23:12.503Z",
  "results": [
   {
    "name": "Logo renders in header (SVG, no card background)",
@@ -125,7 +125,7 @@
   {
    "name": "Lead carries intent, product ID and quantity",
    "pass": true,
-   "detail": "AP-20261207-XGN4T reliance--mi3530 12 tonnes"
+   "detail": "AP-20261207-84GUM reliance--mi3530 12 tonnes"
   },
   {
    "name": "Failed send shows an error and keeps the input",
@@ -140,7 +140,7 @@
   {
    "name": "Seller registration recorded with intent and interests",
    "pass": true,
-   "detail": "AP-20261207-T548P"
+   "detail": "AP-20261207-8YGAV"
   },
   {
    "name": "Exhibition form has no quantity field",
@@ -150,7 +150,7 @@
   {
    "name": "Exhibition registration recorded without grade or quantity",
    "pass": true,
-   "detail": "AP-20261207-YV653"
+   "detail": "AP-20261207-KCQD6"
   },
   {
    "name": "Chatbot answer links to a working product page",
@@ -200,7 +200,7 @@
   {
    "name": "Vertical swipe over the bag scrolls the page on a phone",
    "pass": true,
-   "detail": "scrollY 0 -> 285"
+   "detail": "scrollY 1 -> 286"
   },
   {
    "name": "Chatbot overlay works on a phone",
