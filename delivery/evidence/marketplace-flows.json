@@ -1,6 +1,6 @@
 {
  "base": "http://localhost:3000",
- "ranAt": "2026-12-07T12:47:00.650Z",
+ "ranAt": "2026-12-07T12:57:06.745Z",
  "results": [
   {
    "name": "Loads /marketplace: HTTP 200, lands on /marketplace, content rendered",
@@ -284,18 +284,18 @@
   },
   {
    "name": "Dashboard does not store a zero price when the price box is cleared",
-   "pass": false,
-   "detail": "stored 0, box shows \"0\""
+   "pass": true,
+   "detail": "stored 88.75, box shows \"\""
   },
   {
    "name": "Dashboard rejects a negative price",
-   "pass": false,
-   "detail": "stored -5; marketplace row: Shah Petrochem Lowest price Bhiwandi · ★ 4.3 ₹-5.00/kg 23 t 2 days to dispatch Order"
+   "pass": true,
+   "detail": "stored 88.75; marketplace row: Shah Petrochem Lowest price Bhiwandi · ★ 4.3 ₹88.75/kg 23 t 2 days to dispatch Order"
   },
   {
    "name": "Marketplace never offers a grade at a zero or negative price",
-   "pass": false,
-   "detail": "Shah Petrochem Lowest price Bhiwandi · ★ 4.3 ₹-5.00/kg 23 t 2 days to dispatch Order"
+   "pass": true,
+   "detail": "Shah Petrochem Lowest price Bhiwandi · ★ 4.3 ₹88.75/kg 23 t 2 days to dispatch Order"
   },
   {
    "name": "Add product: zero price rejected",
@@ -520,13 +520,13 @@
  },
  "priceGuard": {
   "afterClearing": {
-   "stored": 0,
-   "inputShows": "0"
+   "stored": 88.75,
+   "inputShows": ""
   },
   "afterMinus5": {
-   "stored": -5
+   "stored": 88.75
   },
-  "marketplaceRow": "Shah Petrochem Lowest price Bhiwandi · ★ 4.3 ₹-5.00/kg 23 t 2 days to dispatch Order"
+  "marketplaceRow": "Shah Petrochem Lowest price Bhiwandi · ★ 4.3 ₹88.75/kg 23 t 2 days to dispatch Order"
  },
  "walkthrough": [
   "Welcome to Arihant's software [/demo/office]",

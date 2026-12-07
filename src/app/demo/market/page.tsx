@@ -34,7 +34,7 @@ export default function MarketControl() {
               <div>
                 <p className="flex items-center gap-2 text-sm font-semibold">
                   <Store aria-hidden className="size-4" />
-                  On the website, under the Marketplace button
+                  On its own web address, not linked from the main website
                 </p>
                 <p className="t-h3 mt-2 text-[1.7rem]">Buyers compare and order there. Sellers sign in there.</p>
               </div>

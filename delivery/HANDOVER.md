@@ -43,7 +43,7 @@ Two client inputs still block parts of the brief:
 | W03 Product pages and datasheets | Done, PDFs pending | 50 grades marked PROVIDED in the sheets say "Arihant has the datasheet" with no fake button; "Ask for the datasheet" carries the grade; all 236 old product URLs open (merged and held ones redirect); all 655 pages and 3,539 links checked, none broken |
 | W04 Interactive 3D bags | Done (illustrative) | Drag/touch rotate, pinch/scroll zoom, Front/Side/Back, auto-spin start/stop, loading state, no-WebGL fallback, reduced motion, phone scrolling not trapped. Screen recording: `delivery/evidence/bag-walkthrough.mp4`. Model and textures: `delivery/bag3d/` |
 | W05 Visiting-card branding | Done | SVG + transparent PNG logos, favicons, card blue and charcoal in header, footer, buttons |
-| W06 Marketplace entry points removed | Done | No marketplace or demo link on any public page or in the sitemap. Direct URLs still open (screens 18, 19), and the marketplace flows still work (section 1, Evidence) |
+| W06 Marketplace entry points removed | Done | No marketplace or demo link on any public page or in the sitemap. Direct URLs still open (screens 18, 19), and the marketplace flows still work (section 7, Marketplace check) |
 | F01 Buyer/seller + exhibition | Done, field list to confirm | Register button and dismissible prompt; `/exhibition` page with no quantity field |
 | F02 Lead delivery | Built and tested locally; **destination pending** | Test leads recorded with intent, source, product ID and quantity; a double tap records once; errors keep the input |
 | A01/A02 Ask Arihant | Done (catalogue matching, no AI model) | All 7 required demonstrations pass (section 5) |
@@ -160,23 +160,21 @@ It matches questions against the catalogue only. It never invents grades, prices
 | ABS, PC and additive listings (not in the workbooks): keep, replace or remove? | Arbaaz | Shown under "Other" for now |
 | Review and merge of pull request #2, and the Vercel account that serves `arihant-polymer.vercel.app` | Aditya / Arbaaz | Client site not updated until it is merged and deployed from that account |
 
-### Marketplace check (not changed, as the brief asks)
+### Marketplace check
 
-The marketplace flows were tested end to end on 7 Dec: 96 of 99 checks pass (`delivery/evidence/marketplace-flows.json`, screens `mk-01` to `mk-11`). What works:
+The marketplace flows were tested end to end on 7 Dec. All 99 checks pass (`delivery/evidence/marketplace-flows.json`, screens `mk-01` to `mk-12`). What works:
 - browse: search, filters, orders, buyer requests
 - every product link: 214 links, all open
 - seller sign-in, price, stock and listing edits, orders through to dispatch
 - seller applications and approval in `/demo/market`, and the walkthrough
 - phone layout
 
-The 3 failures are one bug that was already there. It was not fixed, because the brief keeps the marketplace as it is:
+Two marketplace fixes were made on request. Nothing else in the marketplace changed.
 
-| Issue | Where | Effect |
-|---|---|---|
-| A seller can publish a zero or negative price. Clearing the price box saves 0 at once | `src/components/market/seller-dashboard.tsx:166`, `:190`; `browse.tsx:30` does not filter it out | Buyers can see "₹0.00/kg" or "₹-5.00/kg" marked "Lowest price", and can order at that price |
-| Demo copy still says the marketplace is "under the Marketplace button" | `src/app/demo/market/page.tsx:37`, `src/components/demo/tour.tsx:48` | Wrong since W06 removed the button. Internal demo only |
-
-Say if either should be fixed in this delivery; each is a small change.
+| Fix | Where |
+|---|---|
+| **Zero or negative prices.** Before, a seller could publish one, and clearing the price box saved 0 at once. Buyers saw "₹0.00/kg" or "₹-5.00/kg" marked "Lowest price" and could order at that price. Now the box keeps what the seller types and publishes only a valid value. An invalid entry shows "Enter a price above ₹0" and buyers keep the last saved price. The same applies to stock below 0 and dispatch under 1 day. The data store also refuses these values, and browse hides any offer at or below ₹0, including ones saved before the fix (screen `mk-12`). | `src/components/market/seller-dashboard.tsx` (`Num`), `src/lib/demo/store.tsx` (`updateListing`, `marketOrder`), `src/components/market/browse.tsx` |
+| **Out-of-date demo text.** The demo said the marketplace sits "under the Marketplace button", which W06 removed. It now says the marketplace has its own web address and is not linked from the main website. | `src/app/demo/market/page.tsx`, `src/components/demo/tour.tsx` |
 
 ### Contact details that differ from the website
 

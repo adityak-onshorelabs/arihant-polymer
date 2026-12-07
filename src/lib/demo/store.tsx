@@ -183,8 +183,15 @@ function reducer(s: DemoState, a: Action): DemoState {
     }
     case "enquiryStatus":
       return { ...s, enquiries: s.enquiries.map((e) => (e.id === a.id ? { ...e, status: a.status } : e)) };
-    case "updateListing":
-      return { ...s, listings: s.listings.map((l) => (l.id === a.id ? { ...l, ...a.patch } : l)) };
+    case "updateListing": {
+      // Edits publish to buyers at once, so refuse values a buyer must never see:
+      // a price at or below zero, negative stock, or dispatch under a day.
+      const p = { ...a.patch };
+      if (p.price !== undefined && !(Number.isFinite(p.price) && p.price > 0)) delete p.price;
+      if (p.stock !== undefined && !(Number.isFinite(p.stock) && p.stock >= 0)) delete p.stock;
+      if (p.deliveryDays !== undefined && !(Number.isFinite(p.deliveryDays) && p.deliveryDays >= 1)) delete p.deliveryDays;
+      return { ...s, listings: s.listings.map((l) => (l.id === a.id ? { ...l, ...p } : l)) };
+    }
     case "removeListing":
       return { ...s, listings: s.listings.filter((l) => l.id !== a.id) };
     case "addSeller": {
@@ -206,7 +213,7 @@ function reducer(s: DemoState, a: Action): DemoState {
       return log({ ...s, sellers: s.sellers.map((x) => (x.id === a.id ? { ...x, status: a.status, verified: a.status === "Live" ? true : x.verified } : x)) }, `Seller ${s.sellers.find((x) => x.id === a.id)?.name} set to ${a.status}`);
     case "marketOrder": {
       const l = s.listings.find((x) => x.id === a.listingId);
-      if (!l) return s;
+      if (!l || !(l.price > 0)) return s;
       const seller = s.sellers.find((x) => x.id === l.sellerId);
       const seq = s.seq + 1;
       const order: MarketOrder = { id: `M${seq}`, date: TODAY, listingId: l.id, sellerId: l.sellerId, itemKey: l.itemKey, qty: a.qty, price: l.price, buyerName: a.buyerName, buyerPhone: a.buyerPhone ?? "", city: a.city ?? "", status: "New" };
