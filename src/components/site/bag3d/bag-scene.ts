@@ -129,7 +129,7 @@ export function drawFace(label: BagLabel, side: "front" | "back"): HTMLCanvasEle
   return c;
 }
 
-function sideTexture(): HTMLCanvasElement {
+export function sideTexture(): HTMLCanvasElement {
   const c = document.createElement("canvas");
   c.width = 256;
   c.height = 1024;
@@ -165,29 +165,11 @@ function sackGeometry() {
   return g;
 }
 
-/* ----------------------------------------------------------- scene */
-
-export function createBagScene(container: HTMLElement, label: BagLabel, opts: { reducedMotion: boolean; onReady?: () => void }): BagScene {
-  const renderer = new THREE.WebGLRenderer({ antialias: true, alpha: true, powerPreference: "low-power" });
-  renderer.setPixelRatio(Math.min(window.devicePixelRatio, 2));
-  renderer.outputColorSpace = THREE.SRGBColorSpace;
-  renderer.domElement.style.touchAction = "pan-y";
-  renderer.domElement.style.display = "block";
-  renderer.domElement.setAttribute("aria-hidden", "true");
-  container.appendChild(renderer.domElement);
-
-  const scene = new THREE.Scene();
-  const camera = new THREE.PerspectiveCamera(32, 1, 0.1, 50);
-
-  scene.add(new THREE.HemisphereLight(0xffffff, 0xd8dde3, 1.6));
-  const key = new THREE.DirectionalLight(0xffffff, 1.6);
-  key.position.set(2.2, 3, 4);
-  scene.add(key);
-  const rim = new THREE.DirectionalLight(0xffffff, 0.6);
-  rim.position.set(-3, 1, -3);
-  scene.add(rim);
-
-  const maxAniso = renderer.capabilities.getMaxAnisotropy();
+/**
+ * The bag mesh with its label materials. Shared by the live viewer and by
+ * scripts/export-bag.mjs, which writes the same mesh out as a .glb for the handover.
+ */
+export function buildBagMesh(label: BagLabel, maxAniso = 1) {
   const tex = (canvas: HTMLCanvasElement) => {
     const t = new THREE.CanvasTexture(canvas);
     t.colorSpace = THREE.SRGBColorSpace;
@@ -202,6 +184,37 @@ export function createBagScene(container: HTMLElement, label: BagLabel, opts: { 
   const mats = [mat(side), mat(side), mat(side), mat(side), mat(front), mat(back)];
   const geo = sackGeometry();
   const bag = new THREE.Mesh(geo, mats);
+  bag.name = "ArihantBag";
+  return { bag, geo, mats };
+}
+
+/* ----------------------------------------------------------- scene */
+
+export function createBagScene(container: HTMLElement, label: BagLabel, opts: { reducedMotion: boolean; onReady?: () => void }): BagScene {
+  const renderer = new THREE.WebGLRenderer({ antialias: true, alpha: true, powerPreference: "low-power" });
+  renderer.setPixelRatio(Math.min(window.devicePixelRatio, 2));
+  renderer.outputColorSpace = THREE.SRGBColorSpace;
+  renderer.domElement.style.touchAction = "pan-y";
+  renderer.domElement.style.display = "block";
+  renderer.domElement.setAttribute("aria-hidden", "true");
+  // Lenis smooth scroll ignores preventDefault, so without this the wheel zoomed the bag
+  // and scrolled the page at once. Lenis now leaves wheel events over the bag alone: the
+  // handler below zooms, and past the zoom limit the browser scrolls the page natively.
+  renderer.domElement.setAttribute("data-lenis-prevent-wheel", "");
+  container.appendChild(renderer.domElement);
+
+  const scene = new THREE.Scene();
+  const camera = new THREE.PerspectiveCamera(32, 1, 0.1, 50);
+
+  scene.add(new THREE.HemisphereLight(0xffffff, 0xd8dde3, 1.6));
+  const key = new THREE.DirectionalLight(0xffffff, 1.6);
+  key.position.set(2.2, 3, 4);
+  scene.add(key);
+  const rim = new THREE.DirectionalLight(0xffffff, 0.6);
+  rim.position.set(-3, 1, -3);
+  scene.add(rim);
+
+  const { bag, geo, mats } = buildBagMesh(label, renderer.capabilities.getMaxAnisotropy());
   scene.add(bag);
 
   const shadow = new THREE.Mesh(

@@ -1,0 +1,938 @@
+{
+  "base": "http://localhost:3000",
+  "checked": 56,
+  "passed": 56,
+  "results": [
+    {
+      "combo": "EVA / 28% VA / -",
+      "slug": "p2808r-dow",
+      "brand": "Dow",
+      "code": "P2808R",
+      "property": "MFI 28 g/10 min",
+      "source": "Mixed polymer workbook, tab \"EVA\", row 11",
+      "sourceRow": "A=EVA · B=Dow · C=P2808R · D=28 · E=EVA 28% VA",
+      "groupEvidence": [
+        "28% VA: Application 'EVA 28% VA'"
+      ],
+      "flags": [],
+      "page": "ok",
+      "pass": true,
+      "issues": []
+    },
+    {
+      "combo": "EVA / Film / -",
+      "slug": "mv1055-polene",
+      "brand": "Polene",
+      "code": "MV1055",
+      "property": "MFI 8 g/10 min",
+      "source": "Mixed polymer workbook, tab \"EVA\", row 7",
+      "sourceRow": "A=EVA · B=Polene · C=MV1055 · D=8 · E=Film",
+      "groupEvidence": [
+        "Film: Application 'Film'"
+      ],
+      "flags": [],
+      "page": "ok",
+      "pass": true,
+      "issues": []
+    },
+    {
+      "combo": "EVA / Hot Melt Adhesive / -",
+      "slug": "28025-lg-chem",
+      "brand": "LG Chem",
+      "code": "28025",
+      "property": "MFI 25 g/10 min",
+      "source": "Mixed polymer workbook, tab \"EVA\", row 9",
+      "sourceRow": "A=EVA · B=LG Chem · C=28025 · D=25 · E=Hot Melt Adhesive",
+      "groupEvidence": [
+        "Hot Melt Adhesive: Application 'Hot Melt Adhesive'"
+      ],
+      "flags": [
+        "numeric-cell-code"
+      ],
+      "page": "ok",
+      "pass": true,
+      "issues": []
+    },
+    {
+      "combo": "EVA / Moulding / -",
+      "slug": "2319-hanwha",
+      "brand": "Hanwha",
+      "code": "2319",
+      "property": "MFI 2.5 g/10 min",
+      "source": "Mixed polymer workbook, tab \"EVA\", row 5",
+      "sourceRow": "A=EVA · B=Hanwha · C=2319 · D=2.5 · E=Moulding",
+      "groupEvidence": [
+        "Moulding: Application 'Moulding'"
+      ],
+      "flags": [
+        "numeric-cell-code"
+      ],
+      "page": "ok",
+      "pass": true,
+      "issues": []
+    },
+    {
+      "combo": "HDPE / (no group) / -",
+      "slug": "fb1350-borouge",
+      "brand": "Borouge",
+      "code": "FB1350",
+      "property": "MFI 15 g/10 min",
+      "source": "Mixed polymer workbook, tab \"HDPE\", row 14",
+      "sourceRow": "A=Borouge · B=FB1350 · C=15 · D=MDPE",
+      "groupEvidence": [],
+      "flags": [
+        "mdpe-label-review",
+        "subgroup-unassigned"
+      ],
+      "page": "ok",
+      "pass": true,
+      "issues": []
+    },
+    {
+      "combo": "HDPE / Blow Moulding / -",
+      "slug": "7001-formosa",
+      "brand": "Formosa",
+      "code": "7001",
+      "property": "MFI 5 g/10 min",
+      "source": "Mixed polymer workbook, tab \"HDPE\", row 120",
+      "sourceRow": "A=Formosa · B=7001 · C=5 · D=Blow Moulding",
+      "groupEvidence": [
+        "Blow Moulding: Application 'Blow Moulding'"
+      ],
+      "flags": [
+        "numeric-cell-code"
+      ],
+      "page": "ok",
+      "pass": true,
+      "issues": []
+    },
+    {
+      "combo": "HDPE / Blow Moulding / GP",
+      "slug": "ac5502-asia-chemical",
+      "brand": "Asia Chemical",
+      "code": "AC5502",
+      "property": "MFI 35 g/10 min",
+      "source": "Mixed polymer workbook, tab \"HDPE\", row 3",
+      "sourceRow": "A=Asia Chemical · B=AC5502 · C=35 · D=GP Blow Moulding",
+      "groupEvidence": [
+        "Blow Moulding / GP: Application 'GP Blow Moulding'"
+      ],
+      "flags": [],
+      "page": "ok",
+      "pass": true,
+      "issues": []
+    },
+    {
+      "combo": "HDPE / Blow Moulding / Large",
+      "slug": "b0053d-hmel",
+      "brand": "HMEL",
+      "code": "B0053D",
+      "property": "MFI 8 g/10 min",
+      "source": "Mixed polymer workbook, tab \"HDPE\", row 117",
+      "sourceRow": "A=HMEL · B=B0053D · C=8 · D=Large Blow Moulding",
+      "groupEvidence": [
+        "Blow Moulding / Large: Application 'Large Blow Moulding'"
+      ],
+      "flags": [],
+      "page": "ok",
+      "pass": true,
+      "issues": []
+    },
+    {
+      "combo": "HDPE / Blow Moulding / Large + Medium",
+      "slug": "b55h02-opal",
+      "brand": "OPaL",
+      "code": "B55H02",
+      "property": "MFI 0.2 g/10 min",
+      "source": "Mixed polymer workbook, tab \"HDPE\", row 10",
+      "sourceRow": "A=OPAL · B=B55H02 · C=0.2 · D=Large / Medium Blow Moulding",
+      "groupEvidence": [
+        "Blow Moulding / Large: Application 'Large / Medium Blow Moulding'",
+        "Blow Moulding / Medium: Application 'Large / Medium Blow Moulding'"
+      ],
+      "flags": [],
+      "page": "ok",
+      "pass": true,
+      "issues": []
+    },
+    {
+      "combo": "HDPE / Blow Moulding / Medium",
+      "slug": "b0148d-hmel",
+      "brand": "HMEL",
+      "code": "B0148D",
+      "property": "MFI 36 g/10 min",
+      "source": "Mixed polymer workbook, tab \"HDPE\", row 96",
+      "sourceRow": "A=HMEL · B=B0148D · C=36 · D=Medium Blow Moulding",
+      "groupEvidence": [
+        "Blow Moulding / Medium: Application 'Medium Blow Moulding'"
+      ],
+      "flags": [],
+      "page": "ok",
+      "pass": true,
+      "issues": []
+    },
+    {
+      "combo": "HDPE / Cable / -",
+      "slug": "s42005-reliance",
+      "brand": "Reliance",
+      "code": "S42005",
+      "property": "MFI 5 g/10 min",
+      "source": "Mixed polymer workbook, tab \"HDPE\", row 20",
+      "sourceRow": "A=Reliance · B=S42005 · C=5 · D=Cable",
+      "groupEvidence": [
+        "Cable: Application 'Cable'"
+      ],
+      "flags": [
+        "value-disputed"
+      ],
+      "page": "ok",
+      "pass": true,
+      "issues": []
+    },
+    {
+      "combo": "HDPE / Film / HM Film / Film",
+      "slug": "e45a003-gail",
+      "brand": "GAIL",
+      "code": "E45A003",
+      "property": "MFI 6 g/10 min",
+      "source": "Mixed polymer workbook, tab \"HDPE\", row 105",
+      "sourceRow": "A=GAIL · B=E45A003 · C=6 · D=Film",
+      "groupEvidence": [
+        "Film / HM Film / Film: Application 'Film'"
+      ],
+      "flags": [],
+      "page": "ok",
+      "pass": true,
+      "issues": []
+    },
+    {
+      "combo": "HDPE / Film / HM Film / HM Film",
+      "slug": "7000f-bpc",
+      "brand": "BPC",
+      "code": "7000F",
+      "property": "MFI 4 g/10 min",
+      "source": "Mixed polymer workbook, tab \"HDPE\", row 110",
+      "sourceRow": "A=BPC · B=7000F · C=4 · D=HM Film",
+      "groupEvidence": [
+        "Film / HM Film / HM Film: Application 'HM Film'"
+      ],
+      "flags": [],
+      "page": "ok",
+      "pass": true,
+      "issues": []
+    },
+    {
+      "combo": "HDPE / Moulding / -",
+      "slug": "bg-hd62n07-uv-bpc-iran",
+      "brand": "BPC (Iran)",
+      "code": "BG-HD62N07(UV)",
+      "property": "MFI 7 g/10 min",
+      "source": "Mixed polymer workbook, tab \"HDPE\", row 21",
+      "sourceRow": "A=BPC (Iran) · B=BG-HD62N07(UV) · C=7 · D=Moulding",
+      "groupEvidence": [
+        "Moulding: Application 'Moulding'"
+      ],
+      "flags": [
+        "code-has-annotation"
+      ],
+      "page": "ok",
+      "pass": true,
+      "issues": []
+    },
+    {
+      "combo": "HDPE / Moulding / High Flow",
+      "slug": "17450n-dow",
+      "brand": "Dow",
+      "code": "17450N",
+      "property": "MFI 17 g/10 min",
+      "source": "Mixed polymer workbook, tab \"HDPE\", row 86",
+      "sourceRow": "A=Dow · B=17450N · C=17 · D=High Flow Moulding",
+      "groupEvidence": [
+        "Moulding / High Flow: Application 'High Flow Moulding'"
+      ],
+      "flags": [],
+      "page": "ok",
+      "pass": true,
+      "issues": []
+    },
+    {
+      "combo": "HDPE / Moulding / Injection",
+      "slug": "mb5569-borouge",
+      "brand": "Borouge",
+      "code": "MB5569",
+      "property": "MFI 8 g/10 min",
+      "source": "Mixed polymer workbook, tab \"HDPE\", row 125",
+      "sourceRow": "A=Borouge · B=MB5569 · C=8 · D=Injection Moulding",
+      "groupEvidence": [
+        "Moulding / Injection: Application 'Injection Moulding'"
+      ],
+      "flags": [],
+      "page": "ok",
+      "pass": true,
+      "issues": []
+    },
+    {
+      "combo": "HDPE / Pipe / -",
+      "slug": "he3364-np-borouge",
+      "brand": "Borouge",
+      "code": "HE3364 NP",
+      "property": "not listed",
+      "source": "Mixed polymer workbook, tab \"HDPE\", row 85",
+      "sourceRow": "A=Borouge · B=HE3364 NP · D=Pipe",
+      "groupEvidence": [
+        "Pipe: Application 'Pipe'"
+      ],
+      "flags": [
+        "mfi-missing"
+      ],
+      "page": "ok",
+      "pass": true,
+      "issues": []
+    },
+    {
+      "combo": "HDPE / Pipe / PE100",
+      "slug": "sp4808-asrene",
+      "brand": "Asrene",
+      "code": "SP4808",
+      "property": "MFI 6 g/10 min",
+      "source": "Mixed polymer workbook, tab \"HDPE\", row 30",
+      "sourceRow": "A=Asrene · B=SP4808 · C=6 · D=PE100 Pipe",
+      "groupEvidence": [
+        "Pipe / PE100: Application 'PE100 Pipe'"
+      ],
+      "flags": [],
+      "page": "ok",
+      "pass": true,
+      "issues": []
+    },
+    {
+      "combo": "HDPE / Pipe / PE63",
+      "slug": "he1490-borouge",
+      "brand": "Borouge",
+      "code": "HE1490",
+      "property": "MFI 35 g/10 min",
+      "source": "Mixed polymer workbook, tab \"HDPE\", row 24",
+      "sourceRow": "A=Borouge · B=HE1490 · C=35 · D=PE63 Pipe",
+      "groupEvidence": [
+        "Pipe / PE63: Application 'PE63 Pipe'"
+      ],
+      "flags": [],
+      "page": "ok",
+      "pass": true,
+      "issues": []
+    },
+    {
+      "combo": "HDPE / Pipe / PE80",
+      "slug": "he1440-black-nonpressure-borouge",
+      "brand": "Borouge",
+      "code": "HE1440 BLACK NONPRESSURE",
+      "property": "MFI 0.5 g/10 min",
+      "source": "Mixed polymer workbook, tab \"HDPE\", row 27",
+      "sourceRow": "A=Borouge · B=HE1440 BLACK NONPRESSURE · C=0.5 · D=PE80 Pipe",
+      "groupEvidence": [
+        "Pipe / PE80: Application 'PE80 Pipe'"
+      ],
+      "flags": [],
+      "page": "ok",
+      "pass": true,
+      "issues": []
+    },
+    {
+      "combo": "HDPE / Pipe + Blow Moulding / -",
+      "slug": "5161-sabic",
+      "brand": "SABIC",
+      "code": "5161",
+      "property": "MFI 0.6 g/10 min",
+      "source": "Mixed polymer workbook, tab \"HDPE\", row 108",
+      "sourceRow": "A=SABIC · B=5161 · C=0.6 · D=Pipe, Blowing and Extrusion",
+      "groupEvidence": [
+        "Pipe: Application 'Pipe, Blowing and Extrusion'",
+        "Blow Moulding: Application 'Pipe, Blowing and Extrusion'"
+      ],
+      "flags": [
+        "numeric-cell-code",
+        "multiple-uses-in-one-label"
+      ],
+      "page": "ok",
+      "pass": true,
+      "issues": []
+    },
+    {
+      "combo": "HDPE / Raffia / -",
+      "slug": "t50a010-gail",
+      "brand": "GAIL",
+      "code": "T50A010",
+      "property": "MFI 1 g/10 min",
+      "source": "Mixed polymer workbook, tab \"HDPE\", row 41",
+      "sourceRow": "A=GAIL · B=T50A010 · C=1 · D=Raffia",
+      "groupEvidence": [
+        "Raffia: Application 'Raffia'"
+      ],
+      "flags": [],
+      "page": "ok",
+      "pass": true,
+      "issues": []
+    },
+    {
+      "combo": "LDPE / General Purpose / -",
+      "slug": "582e-dow",
+      "brand": "Dow",
+      "code": "582E",
+      "property": "MFI 3.5 g/10 min",
+      "source": "LDPE workbook, tab \"LD GP\", row 4",
+      "sourceRow": "A=LD · B=GP · C=Dow · D=582E · E=3.5",
+      "groupEvidence": [
+        "General Purpose: tab 'LD GP'"
+      ],
+      "flags": [],
+      "page": "ok",
+      "pass": true,
+      "issues": []
+    },
+    {
+      "combo": "LDPE / Heavy Duty / -",
+      "slug": "fb3003-borouge",
+      "brand": "Borouge",
+      "code": "fb3003",
+      "property": "not listed",
+      "source": "LDPE workbook, tab \"LDPE HEAVY DUTY\", row 16",
+      "sourceRow": "C=borouge · D=fb3003",
+      "groupEvidence": [
+        "Heavy Duty: tab 'LDPE HEAVY DUTY'"
+      ],
+      "flags": [
+        "approved-alias:borouge",
+        "mfi-missing"
+      ],
+      "page": "ok",
+      "pass": true,
+      "issues": []
+    },
+    {
+      "combo": "LDPE / Lamination / -",
+      "slug": "c7100-apc",
+      "brand": "APC",
+      "code": "C7100",
+      "property": "MFI 7.3 g/10 min",
+      "source": "LDPE workbook, tab \"LD LAMINATION\", row 7",
+      "sourceRow": "A=LDPE · B=LAMINATION · C=APC · D=C7100 · E=7.3",
+      "groupEvidence": [
+        "Lamination: tab 'LD LAMINATION'"
+      ],
+      "flags": [],
+      "page": "ok",
+      "pass": true,
+      "issues": []
+    },
+    {
+      "combo": "LDPE / Milk Pouch / -",
+      "slug": "312e-dow",
+      "brand": "Dow",
+      "code": "312E",
+      "property": "MFI 0.75 g/10 min",
+      "source": "LDPE workbook, tab \"LD MILK POUCH\", row 6",
+      "sourceRow": "A=LDPE · B=MILK · C=Dow · D=312E · E=0.75",
+      "groupEvidence": [
+        "Milk Pouch: tab 'LD MILK POUCH'"
+      ],
+      "flags": [],
+      "page": "ok",
+      "pass": true,
+      "issues": []
+    },
+    {
+      "combo": "LDPE / Milk Pouch + Non-slip / -",
+      "slug": "2421f-lyondellbasell",
+      "brand": "LyondellBasell",
+      "code": "2421F",
+      "property": "MFI 0.75 g/10 min",
+      "source": "LDPE workbook, tab \"LD MILK POUCH\", row 8",
+      "sourceRow": "A=LDPE · B=MILK-NON SLIP · C=Basell · D=2421F · E=0.75",
+      "groupEvidence": [
+        "Milk Pouch: tab 'LD MILK POUCH'",
+        "Non-slip: GROUP column 'MILK-NON SLIP'"
+      ],
+      "flags": [
+        "approved-alias:Basell"
+      ],
+      "page": "ok",
+      "pass": true,
+      "issues": []
+    },
+    {
+      "combo": "LDPE / Non-slip / -",
+      "slug": "ft6230-borouge",
+      "brand": "Borouge",
+      "code": "FT6230",
+      "property": "MFI 2 g/10 min",
+      "source": "LDPE workbook, tab \"ldpe non slip\", row 5",
+      "sourceRow": "A=LDPE · B=NON SLIP · C=Borouge · D=FT6230 · E=2",
+      "groupEvidence": [
+        "Non-slip: tab 'ldpe non slip'"
+      ],
+      "flags": [],
+      "page": "ok",
+      "pass": true,
+      "issues": []
+    },
+    {
+      "combo": "LLDPE / Drip Irrigation / -",
+      "slug": "le2270-borouge",
+      "brand": "Borouge",
+      "code": "LE2270",
+      "property": "MFI 0.22 g/10 min",
+      "source": "Mixed polymer workbook, tab \"LLDPE\", row 3",
+      "sourceRow": "A=Borouge · B=LE2270 · C=0.22 · D=Drip Irrigation",
+      "groupEvidence": [
+        "Drip Irrigation: Application 'Drip Irrigation'"
+      ],
+      "flags": [],
+      "page": "ok",
+      "pass": true,
+      "issues": []
+    },
+    {
+      "combo": "LLDPE / Extrusion Coating / Lamination / Extrusion Coating",
+      "slug": "e0725l-hmel",
+      "brand": "HMEL",
+      "code": "E0725L",
+      "property": "MFI 7 g/10 min",
+      "source": "Mixed polymer workbook, tab \"LLDPE\", row 117",
+      "sourceRow": "A=HMEL · B=E0725L · C=7 · D=Extrusion Coating",
+      "groupEvidence": [
+        "Extrusion Coating / Lamination / Extrusion Coating: Application 'Extrusion Coating'"
+      ],
+      "flags": [],
+      "page": "ok",
+      "pass": true,
+      "issues": []
+    },
+    {
+      "combo": "LLDPE / Extrusion Coating / Lamination / Lamination",
+      "slug": "0015xc-exxonmobil",
+      "brand": "ExxonMobil",
+      "code": "0015XC",
+      "property": "MFI 15 g/10 min",
+      "source": "Mixed polymer workbook, tab \"LLDPE\", row 120",
+      "sourceRow": "A=ExxonMobil · B=0015XC · C=15 · D=Lamination",
+      "groupEvidence": [
+        "Extrusion Coating / Lamination / Lamination: Application 'Lamination'"
+      ],
+      "flags": [],
+      "page": "ok",
+      "pass": true,
+      "issues": []
+    },
+    {
+      "combo": "LLDPE / Film / Heavy Duty",
+      "slug": "fb1200-borouge",
+      "brand": "Borouge",
+      "code": "FB1200",
+      "property": "MFI 0.17 g/10 min",
+      "source": "Mixed polymer workbook, tab \"LLDPE\", row 2",
+      "sourceRow": "A=Borouge · B=FB1200 · C=0.17 · D=Heavy Duty Film",
+      "groupEvidence": [
+        "Film / Heavy Duty: Application 'Heavy Duty Film'"
+      ],
+      "flags": [],
+      "page": "ok",
+      "pass": true,
+      "issues": []
+    },
+    {
+      "combo": "LLDPE / Film / Hexene",
+      "slug": "2645-11g-dow",
+      "brand": "Dow",
+      "code": "2645.11G",
+      "property": "MFI 0.9 g/10 min",
+      "source": "Mixed polymer workbook, tab \"LLDPE\", row 16",
+      "sourceRow": "A=Dow · B=2645.11G · C=0.9 · D=Hexene Film",
+      "groupEvidence": [
+        "Film / Hexene: Application 'Hexene Film'"
+      ],
+      "flags": [],
+      "page": "ok",
+      "pass": true,
+      "issues": []
+    },
+    {
+      "combo": "LLDPE / Film / Non-slip",
+      "slug": "5220g-dow",
+      "brand": "Dow",
+      "code": "5220G",
+      "property": "MFI 3.5 g/10 min",
+      "source": "Mixed polymer workbook, tab \"LLDPE\", row 100",
+      "sourceRow": "A=Dow · B=5220G · C=3.5 · D=Non-slip Film",
+      "groupEvidence": [
+        "Film / Non-slip: Application 'Non-slip Film'"
+      ],
+      "flags": [],
+      "page": "ok",
+      "pass": true,
+      "issues": []
+    },
+    {
+      "combo": "LLDPE / Film / Octene",
+      "slug": "fm1818-borouge",
+      "brand": "Borouge",
+      "code": "FM1818",
+      "property": "MFI 1.1 g/10 min",
+      "source": "Mixed polymer workbook, tab \"LLDPE\", row 71",
+      "sourceRow": "A=Borouge · B=FM1818 · C=1.1 · D=Octene Film",
+      "groupEvidence": [
+        "Film / Octene: Application 'Octene Film'"
+      ],
+      "flags": [],
+      "page": "ok",
+      "pass": true,
+      "issues": []
+    },
+    {
+      "combo": "LLDPE / Film / Performance",
+      "slug": "0814ml-exxonmobil",
+      "brand": "ExxonMobil",
+      "code": "0814ML",
+      "property": "MFI 0.8 g/10 min",
+      "source": "Mixed polymer workbook, tab \"LLDPE\", row 12",
+      "sourceRow": "A=ExxonMobil · B=0814ML · C=0.8 · D=Performance Film",
+      "groupEvidence": [
+        "Film / Performance: Application 'Performance Film'"
+      ],
+      "flags": [],
+      "page": "ok",
+      "pass": true,
+      "issues": []
+    },
+    {
+      "combo": "LLDPE / Film / Performance Slip",
+      "slug": "5401gt-dow",
+      "brand": "Dow",
+      "code": "5401GT",
+      "property": "MFI 1 g/10 min",
+      "source": "Mixed polymer workbook, tab \"LLDPE\", row 61",
+      "sourceRow": "A=Dow · B=5401GT · C=1 · D=Performance Slip Film",
+      "groupEvidence": [
+        "Film / Performance Slip: Application 'Performance Slip Film'"
+      ],
+      "flags": [],
+      "page": "ok",
+      "pass": true,
+      "issues": []
+    },
+    {
+      "combo": "LLDPE / Film / Slip",
+      "slug": "f20s010ia-bcpl",
+      "brand": "BCPL",
+      "code": "F20S010IA",
+      "property": "MFI 1 g/10 min",
+      "source": "Mixed polymer workbook, tab \"LLDPE\", row 21",
+      "sourceRow": "A=BCPL · B=F20S010IA · C=1 · D=Slip Film",
+      "groupEvidence": [
+        "Film / Slip: Application 'Slip Film'"
+      ],
+      "flags": [],
+      "page": "ok",
+      "pass": true,
+      "issues": []
+    },
+    {
+      "combo": "LLDPE / Moulding / High Flow",
+      "slug": "m5026l-hmel",
+      "brand": "HMEL",
+      "code": "M5026L",
+      "property": "MFI 50 g/10 min",
+      "source": "Mixed polymer workbook, tab \"LLDPE\", row 126",
+      "sourceRow": "A=HMEL · B=M5026L · C=50 · D=High Flow Moulding",
+      "groupEvidence": [
+        "Moulding / High Flow: Application 'High Flow Moulding'"
+      ],
+      "flags": [],
+      "page": "ok",
+      "pass": true,
+      "issues": []
+    },
+    {
+      "combo": "LLDPE / Moulding / Injection",
+      "slug": "50026-xr-exxonmobil",
+      "brand": "ExxonMobil",
+      "code": "50026.XR",
+      "property": "MFI 50 g/10 min",
+      "source": "Mixed polymer workbook, tab \"LLDPE\", row 130",
+      "sourceRow": "A=ExxonMobil · B=50026.XR · C=50 · D=Injection Moulding",
+      "groupEvidence": [
+        "Moulding / Injection: Application 'Injection Moulding'"
+      ],
+      "flags": [],
+      "page": "ok",
+      "pass": true,
+      "issues": []
+    },
+    {
+      "combo": "LLDPE / Moulding / Medium Flow",
+      "slug": "m2525-opal",
+      "brand": "OPaL",
+      "code": "M2525",
+      "property": "MFI 25 g/10 min",
+      "source": "Mixed polymer workbook, tab \"LLDPE\", row 124",
+      "sourceRow": "A=OPAL · B=M2525 · C=25 · D=Medium Flow Moulding",
+      "groupEvidence": [
+        "Moulding / Medium Flow: Application 'Medium Flow Moulding'"
+      ],
+      "flags": [],
+      "page": "ok",
+      "pass": true,
+      "issues": []
+    },
+    {
+      "combo": "LLDPE / Rotomoulding / -",
+      "slug": "2429-01g-dow",
+      "brand": "Dow",
+      "code": "2429.01G",
+      "property": "MFI 4 g/10 min",
+      "source": "Mixed polymer workbook, tab \"LLDPE\", row 106",
+      "sourceRow": "A=Dow · B=2429.01G · C=4 · D=Rotomoulding",
+      "groupEvidence": [
+        "Rotomoulding: Application 'Rotomoulding'"
+      ],
+      "flags": [],
+      "page": "ok",
+      "pass": true,
+      "issues": []
+    },
+    {
+      "combo": "PET / Bottle Grade / -",
+      "slug": "31w56-w-billion",
+      "brand": "Billion",
+      "code": "31W56/W",
+      "property": "IV 0.8 dl/g",
+      "source": "Mixed polymer workbook, tab \"PET\", row 2",
+      "sourceRow": "A=BOTTLE GRADE · B=PET · C=BILLION · D=31W56/W · E=0.8",
+      "groupEvidence": [
+        "Bottle Grade: tab 'PET'"
+      ],
+      "flags": [],
+      "page": "ok",
+      "pass": true,
+      "issues": []
+    },
+    {
+      "combo": "PP / Copolymer / -",
+      "slug": "129n-advance",
+      "brand": "Advance",
+      "code": "129N",
+      "property": "MFI 12 g/10 min",
+      "source": "Grade List for Website, tab \"PP CO POLYMER\", row 16",
+      "sourceRow": "A=PP · B=CO POLYMER · C=129N · D=ADVANCE · E=12 MFI",
+      "groupEvidence": [
+        "Copolymer: tab 'PP CO POLYMER'"
+      ],
+      "flags": [],
+      "page": "ok",
+      "pass": true,
+      "issues": []
+    },
+    {
+      "combo": "PP / Fibre / -",
+      "slug": "1101s-h239g-advance",
+      "brand": "Advance",
+      "code": "1101S/H239G",
+      "property": "MFI 24 g/10 min",
+      "source": "Grade List for Website, tab \"PP FIBRE\", row 2",
+      "sourceRow": "A=PP · B=FIBRE · C=ADVANCE · D=1101S/H239G · E=24",
+      "groupEvidence": [
+        "Fibre: tab 'PP FIBRE'"
+      ],
+      "flags": [],
+      "page": "ok",
+      "pass": true,
+      "issues": []
+    },
+    {
+      "combo": "PP / Homopolymer / -",
+      "slug": "h151cx-advance",
+      "brand": "Advance",
+      "code": "H151CX",
+      "property": "MFI 53 g/10 min",
+      "source": "Grade List for Website, tab \"PP HOMO\", row 35",
+      "sourceRow": "A=PP · B=HOMO · C=Advance · D=H151CX · E=53",
+      "groupEvidence": [
+        "Homopolymer: tab 'PP HOMO'"
+      ],
+      "flags": [],
+      "page": "ok",
+      "pass": true,
+      "issues": []
+    },
+    {
+      "combo": "PP / Lamination / -",
+      "slug": "h244gx-advance",
+      "brand": "Advance",
+      "code": "H244GX",
+      "property": "MFI 35 g/10 min",
+      "source": "Grade List for Website, tab \"PP LAMINATION\", row 3",
+      "sourceRow": "A=PP · B=LAMINATION · C=ADVANCE · D=H244GX · E=35",
+      "groupEvidence": [
+        "Lamination: tab 'PP LAMINATION'"
+      ],
+      "flags": [],
+      "page": "ok",
+      "pass": true,
+      "issues": []
+    },
+    {
+      "combo": "PP / Raffia / -",
+      "slug": "h312-advanced",
+      "brand": "Advanced",
+      "code": "H312",
+      "property": "MFI 3.2 g/10 min",
+      "source": "PP Raffia workbook, tab \"PP Raffia\", row 8",
+      "sourceRow": "A=PP · B=Raffia · C=ADVANCED · D=H312 · E=3.2",
+      "groupEvidence": [
+        "Raffia: tab 'PP Raffia'"
+      ],
+      "flags": [],
+      "page": "ok",
+      "pass": true,
+      "issues": []
+    },
+    {
+      "combo": "PP / Random / -",
+      "slug": "r84-advance-petro",
+      "brand": "Advance Petro",
+      "code": "R84",
+      "property": "MFI 1.8 g/10 min",
+      "source": "Grade List for Website, tab \"PP RANDOM\", row 2",
+      "sourceRow": "A=PP · B=Random · C=R84 · D=ADVANCE PETRO · E=1.8 MFI",
+      "groupEvidence": [
+        "Random: tab 'PP RANDOM'"
+      ],
+      "flags": [],
+      "page": "ok",
+      "pass": true,
+      "issues": []
+    },
+    {
+      "combo": "PP / Random + Copolymer / -",
+      "slug": "am010n-reliance",
+      "brand": "Reliance",
+      "code": "AM010N",
+      "property": "MFI 1 g/10 min",
+      "source": "Grade List for Website, tab \"PP RANDOM\", row 8",
+      "sourceRow": "A=PP · B=Random · C=AM010N · D=RELIANCE · E=1 MFI",
+      "groupEvidence": [
+        "Random: tab 'PP RANDOM'",
+        "Copolymer: tab 'PP CO POLYMER'"
+      ],
+      "flags": [
+        "approved-alias:RELIANCE",
+        "multiple-groups:Random + Copolymer"
+      ],
+      "page": "ok",
+      "pass": true,
+      "issues": []
+    },
+    {
+      "combo": "PP / Thermoforming / -",
+      "slug": "hc205tf-borouge",
+      "brand": "Borouge",
+      "code": "HC205TF",
+      "property": "MFI 4 g/10 min",
+      "source": "Grade List for Website, tab \"PP THERMOFORMING\", row 3",
+      "sourceRow": "A=PP · B=THERMOFORMING · C=HC205TF · D=BOROUGE · E=4 MFI",
+      "groupEvidence": [
+        "Thermoforming: tab 'PP THERMOFORMING'"
+      ],
+      "flags": [
+        "approved-alias:BOROUGE"
+      ],
+      "page": "ok",
+      "pass": true,
+      "issues": []
+    },
+    {
+      "combo": "PP / TQ Film / -",
+      "slug": "hd631cf-borouge",
+      "brand": "Borouge",
+      "code": "HD631CF",
+      "property": "MFI 10 g/10 min",
+      "source": "Grade List for Website, tab \"PPTQ\", row 3",
+      "sourceRow": "A=PP · B=TQ · C=BOROUGE · D=HD631CF · E=10",
+      "groupEvidence": [
+        "TQ Film: tab 'PPTQ'"
+      ],
+      "flags": [
+        "approved-alias:BOROUGE"
+      ],
+      "page": "ok",
+      "pass": true,
+      "issues": []
+    },
+    {
+      "combo": "PP / Vistamaxx / -",
+      "slug": "3000-exxonmobil",
+      "brand": "ExxonMobil",
+      "code": "3000",
+      "property": "MFI 3.7 g/10 min",
+      "source": "Grade List for Website, tab \"VISTAMAXX\", row 7",
+      "sourceRow": "A=PP · B=VISTAMAXX · C=EXXON · D=3000 · E=3.7",
+      "groupEvidence": [
+        "Vistamaxx: tab 'VISTAMAXX'"
+      ],
+      "flags": [
+        "numeric-cell-code",
+        "approved-alias:EXXON"
+      ],
+      "page": "ok",
+      "pass": true,
+      "issues": []
+    },
+    {
+      "combo": "PS / GPPS / -",
+      "slug": "gp150-polimaxx",
+      "brand": "Polimaxx",
+      "code": "GP150",
+      "property": "MFI 8 g/10 min",
+      "source": "Mixed polymer workbook, tab \"GPPS\", row 5",
+      "sourceRow": "A=PS · B=GPPS · C=POLIMAXX · D=GP150 · E=8",
+      "groupEvidence": [
+        "GPPS: tab 'GPPS'"
+      ],
+      "flags": [],
+      "page": "ok",
+      "pass": true,
+      "issues": []
+    },
+    {
+      "combo": "PS / HIPS / -",
+      "slug": "hi650-polimaxx",
+      "brand": "Polimaxx",
+      "code": "HI650",
+      "property": "MFI 8 g/10 min",
+      "source": "Mixed polymer workbook, tab \"HIPS\", row 6",
+      "sourceRow": "A=PS · B=HIPS · C=POLIMAXX · D=HI650 · E=8",
+      "groupEvidence": [
+        "HIPS: tab 'HIPS'"
+      ],
+      "flags": [],
+      "page": "ok",
+      "pass": true,
+      "issues": []
+    },
+    {
+      "combo": "PVC / Suspension Resin / -",
+      "slug": "266gb-agc",
+      "brand": "AGC",
+      "code": "266GB",
+      "property": "K-value 67",
+      "source": "Mixed polymer workbook, tab \"PVC\", row 20",
+      "sourceRow": "A=PVC · B=AGC · C=266GB · D=K 67 · E=Suspension Resin",
+      "groupEvidence": [
+        "Suspension Resin: tab 'PVC'"
+      ],
+      "flags": [],
+      "page": "ok",
+      "pass": true,
+      "issues": []
+    }
+  ]
+}

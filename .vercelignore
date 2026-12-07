@@ -7,5 +7,6 @@
 reference/*.pdf
 reference/Arihant plan - *.png
 delivery/evidence
+delivery/bag3d
 node_modules
 .next
