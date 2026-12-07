@@ -8,7 +8,7 @@ For Arbaaz, from Niraj. It covers every task in the delivery brief, the checks r
 - marketplace hidden from public navigation (still works by direct URL)
 - buyer/seller/exhibition registration, enquiries and the Ask Arihant assistant
 
-All 43 browser checks pass. The build runs on Niraj's machine and is **not deployed yet**: deployment access is still open.
+All 43 browser checks pass. Review URL: https://arihant-polymer-review.vercel.app
 
 The catalogue is now built from your four grade-list workbooks: 578 rows give 648 products, including the website listings that aren't in the sheets.
 
@@ -20,8 +20,9 @@ Two client inputs still block parts of the brief:
 
 | | |
 |---|---|
-| Review URL | Not deployed yet. Locally: `npm run build && npm start`, then http://localhost:3000. Deploy needs repository/hosting access (brief s2) |
-| Branch | `delivery/catalogue-forms-chatbot-3d` (from `main` at `7373d2e`) |
+| Review URL | https://arihant-polymer-review.vercel.app (Vercel project `arihant-polymer-review` on Niraj's account; not indexed by search engines). The client site `arihant-polymer.vercel.app` is untouched |
+| Branch | `delivery/catalogue-forms-chatbot-3d` (from `main` at `7373d2e`). **Not pushed:** GitHub user Niraj-01 has no write access to `adityak-onshorelabs/arihant-polymer` |
+| Forms on the review URL | Validate, but answer "not switched on yet" until a lead destination is set in Vercel (section 4) |
 | Marketplace (internal review only) | `/marketplace`, `/marketplace/sell`, `/marketplace/sell/dashboard`, `/demo`, `/demo/market` |
 | Evidence | `delivery/evidence/` (screenshots, check log, chatbot answers, test leads) |
 
@@ -140,7 +141,7 @@ It matches questions against the catalogue only. It never invents grades, prices
 | 90 old website listings not in the sheets (30 possible matches such as HD53EA010 vs 53EA010, SRX100NC vs SRX100): same grade or different? | Arbaaz / client | Kept as separate products for now |
 | Pending brand aliases: Advanced / Advance / Advance Petro (H154X), Jinneng / JENNENG, MRPL / Mangpol, HP / HPCL, BPC / BPC (Iran) | Arbaaz / client | Kept as separate brands |
 | ABS, PC and additive listings (not in the workbooks): keep, replace or remove? | Arbaaz | Shown under "Other" for now |
-| Repository push and hosting access | Niraj / Arbaaz | No review URL yet |
+| Write access to the GitHub repo, and the Vercel account that serves `arihant-polymer.vercel.app` | Aditya / Arbaaz | Branch not pushed; client site not updated |
 
 ### Contact details that differ from the website
 
