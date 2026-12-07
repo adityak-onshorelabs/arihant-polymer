@@ -1,5 +1,5 @@
 {
-  "base": "http://localhost:3000",
+  "base": "https://arihant-polymer-review.vercel.app",
   "checked": 56,
   "passed": 56,
   "results": [

@@ -14,6 +14,23 @@ export const metadata: Metadata = {
   alternates: { canonical: "/products" },
 };
 
+/**
+ * Shown while the filters in the URL are read. It is not an unfiltered list: arriving from
+ * a header polymer link, the full catalogue used to flash before the filtered one.
+ */
+function CatalogueLoading() {
+  return (
+    <div role="status" className="min-h-[40rem]">
+      <p className="meta">Loading grades…</p>
+      <div aria-hidden className="mt-6 space-y-3">
+        {Array.from({ length: 6 }, (_, i) => (
+          <div key={i} className="h-14 rounded-xl bg-seal/50" />
+        ))}
+      </div>
+    </div>
+  );
+}
+
 async function Browser({ searchParams }: { searchParams: PageProps<"/products">["searchParams"] }) {
   const sp = await searchParams;
   const initial = filtersFromParams(sp, productsLite);
@@ -46,7 +63,7 @@ export default function ProductsPage({ searchParams }: PageProps<"/products">) {
         ))}
       </dl>
       <div className="settle mt-12 md:mt-14" style={{ "--d": "0.8s" } as React.CSSProperties}>
-        <Suspense fallback={<CatalogueBrowser products={productsLite} />}>
+        <Suspense fallback={<CatalogueLoading />}>
           <Browser searchParams={searchParams} />
         </Suspense>
       </div>

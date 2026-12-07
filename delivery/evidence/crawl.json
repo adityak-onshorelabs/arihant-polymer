@@ -1,0 +1,16 @@
+{
+  "base": "https://arihant-polymer-review.vercel.app",
+  "ranAt": "2026-12-07T15:05:11.629Z",
+  "sitemapPages": 654,
+  "noindexPages": 654,
+  "linksFound": 2741,
+  "oldUrls": 236,
+  "oldUrlsRedirected": 33,
+  "missingGrade": {
+    "status": 404,
+    "notFoundPage": true,
+    "noindex": true
+  },
+  "checkedLinks": 2977,
+  "failures": []
+}

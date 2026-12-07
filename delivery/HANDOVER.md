@@ -8,7 +8,19 @@ For Arbaaz, from Niraj. It covers every task in the delivery brief, the checks r
 - marketplace hidden from public navigation (still works by direct URL)
 - buyer/seller/exhibition registration, enquiries and the Ask Arihant assistant
 
-All 43 browser checks pass. One grade from each of the 56 polymer / group / subgroup combinations was checked against its workbook row: all 56 match.
+Full test run on 7 Dec, after the last change. Everything passes:
+
+| Check | Where it ran | Result |
+|---|---|---|
+| Browser journeys: browsing, filters, product pages, 3D bag, forms, chatbot, phone (`scripts/qa/journeys.mjs`) | Local production build | 43 / 43 |
+| Feature check of the live review site (`scripts/qa/live-smoke.mjs`) | Review URL | 36 / 36 |
+| Every sitemap page and every internal link, all 236 old product URLs, no marketplace links, noindex (`scripts/qa/crawl.mjs`) | Review URL and local | 2,977 URLs, 0 failures |
+| Marketplace flows (`scripts/qa/marketplace-flows.mjs`) | Local | 99 / 99 |
+| One grade per polymer / group / subgroup traced to its workbook row (`scripts/qa/validate-samples.mjs`) | Review URL and local | 56 / 56 |
+
+Two problems found by this run and fixed:
+- **The review site had lost its noindex.** Later deploys dropped the build settings, so search engines were allowed and the sitemap pointed at `localhost`. `SITE_NOINDEX` and `NEXT_PUBLIC_SITE_URL` are now saved on the Vercel project, so every deploy keeps them.
+- **Header polymer links briefly showed all 648 grades.** Coming from another page, the full list showed for about half a second before the chosen polymer. It now shows "Loading grades" until the filtered list is ready.
 
 Review URL: https://arihant-polymer-review.vercel.app
 
@@ -28,7 +40,7 @@ Two client inputs still block parts of the brief:
 | Branch and pull request | Branch `arihant-delivery` on `adityak-onshorelabs/arihant-polymer`, from `main` at `7373d2e`. Pull request #2: https://github.com/adityak-onshorelabs/arihant-polymer/pull/2. Not merged |
 | Forms on the review URL | Validate, but answer "not switched on yet" until a lead destination is set in Vercel (section 4) |
 | Marketplace (internal review only) | `/marketplace`, `/marketplace/sell`, `/marketplace/sell/dashboard`, `/demo`, `/demo/market` |
-| Evidence | `delivery/evidence/`: screenshots, check log, chatbot answers, test leads, the 3D bag video (`bag-walkthrough.mp4`), sample validation (`sample-validation.md`), marketplace flow checks (`marketplace-flows.json`) |
+| Evidence | `delivery/evidence/`: screenshots, check log, chatbot answers, test leads, the 3D bag video (`bag-walkthrough.mp4`), sample validation (`sample-validation.md`), marketplace flow checks (`marketplace-flows.json`), link crawl (`crawl.json`), live feature check (`live-smoke.json`) |
 | 3D bag files | `delivery/bag3d/`: the bag as a `.glb` model, plus its label and side textures as PNGs |
 
 ## 2. Tasks and checks

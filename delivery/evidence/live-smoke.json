@@ -1,0 +1,188 @@
+{
+  "base": "https://arihant-polymer-review.vercel.app",
+  "ranAt": "2026-12-07T15:06:53.116Z",
+  "passed": 36,
+  "total": 36,
+  "results": [
+    {
+      "name": "Home: logo image loads",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "Header: polymer shortcuts",
+      "pass": true,
+      "detail": "PP,HDPE,LLDPE,LDPE,PS,PVC,PET,EVA,All grades"
+    },
+    {
+      "name": "Home: Browse by brand and by polymer group",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "No marketplace or demo link on home",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "Footer: card contact details",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "Review build is noindex",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "PET shortcut never shows the unfiltered list first",
+      "pass": true,
+      "detail": "0,0,0,10"
+    },
+    {
+      "name": "PET shortcut lists the 10 PET grades",
+      "pass": true,
+      "detail": "10 rows"
+    },
+    {
+      "name": "Brand route and code search reach the same grade URL",
+      "pass": true,
+      "detail": "/products/h030sg-reliance"
+    },
+    {
+      "name": "MFI 8-15 filter keeps only 8-15, ends included",
+      "pass": true,
+      "detail": "66 rows"
+    },
+    {
+      "name": "Alias 'Basell' finds LyondellBasell grades",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "PVC shows K-value",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "PET shows IV",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "EVA 28% VA MFI marked being confirmed",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "No fake datasheet button; Ask for the datasheet shown",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "3D bag: views respond",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "3D bag: auto-spin toggles",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "3D bag: wheel zoom does not scroll the page",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "Enquiry carries grade and quantity",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "Enquiry: required-field errors",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "Enquiry: honest 'not switched on yet' and input kept",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "Register popup: buy and sell choices",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "Register popup closes back to browsing",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "Exhibition page: no quantity field",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "Ask: grade lookup links to the product",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "Ask: brand query lists linked grades",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "Ask: subgroup + MFI query answers",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "Ask: PET bottle grades with IV",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "Ask: no evidence for crates, offers enquiry",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "Ask: nonexistent grade is not invented",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "Ask: product link opens the grade page",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "Marketplace opens by direct URL",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "No page or console errors",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "Phone: no sideways page scroll",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "Phone: polymer shortcuts present",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "Phone: 3D bag renders",
+      "pass": true,
+      "detail": ""
+    }
+  ]
+}

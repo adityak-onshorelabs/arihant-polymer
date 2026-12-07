@@ -1,6 +1,6 @@
 {
  "base": "http://localhost:3000",
- "ranAt": "2026-12-07T12:57:06.745Z",
+ "ranAt": "2026-12-07T14:55:24.353Z",
  "results": [
   {
    "name": "Loads /marketplace: HTTP 200, lands on /marketplace, content rendered",
