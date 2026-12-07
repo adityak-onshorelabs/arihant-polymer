@@ -2,7 +2,7 @@
 
 Two things in one Next.js app, built by Onshore Labs:
 
-1. **The website** (`/`, `/products`, `/products/[grade]`, `/about`, `/reviews`, `/contact`, `/exhibition`): Arihant Polymer's own site. The catalogue is a normalized dataset (`src/content/products.json`, 204 published grades) built from the 236 listings crawled from arihantpolymer.in: duplicates merged, listings without a brand or grade code held, MFI/K-value/IV parsed from the spec tables. Browse by brand or polymer group, filter by process and MFI, search codes and approved brand aliases. Every grade has an interactive 3D bag (illustrative), a datasheet slot (verified PDFs only) and an enquiry that carries the grade and quantity. Buyer/seller registration (popup and `/exhibition`), and the **Ask Arihant** assistant, which answers only from the catalogue.
+1. **The website** (`/`, `/products`, `/products/[grade]`, `/about`, `/reviews`, `/contact`, `/exhibition`): Arihant Polymer's own site. The catalogue (`src/content/products.json`, 648 published grades) is built from Arihant's four grade-list workbooks (578 rows) and enriched with the 236 listings crawled from arihantpolymer.in: photos, spec tables and old URLs kept, duplicates merged, incomplete rows held, conflicts marked "being confirmed" (see `data/catalogue/`). Browse by brand or polymer group, filter by process and MFI, search codes and approved brand aliases. Every grade has an interactive 3D bag (illustrative), a datasheet slot (verified PDFs only) and an enquiry that carries the grade and quantity. Buyer/seller registration (popup and `/exhibition`), and the **Ask Arihant** assistant, which answers only from the catalogue.
    - **Marketplace** (`/marketplace`): every live seller's price per grade, cheapest first, with an order form under each offer and a "post a requirement" form. Sample sellers and prices. **Not linked from the public site** (no navbar, footer or sitemap entry); it still works by direct URL for internal review.
    - **Seller login** (`/marketplace/sell`): demo sign-in by mobile number and code (code `123456`, sample sellers listed on the page) or apply to sell. The seller dashboard (`/marketplace/sell/dashboard`) manages products (price, stock, dispatch days, hide, remove, add), orders (accept, mark dispatched) and buyer requests.
 2. **The platform demo** (`/demo`): a clickable, front-end-only demo of the three systems in the proposal, with role-based access and **invented sample data**:
@@ -26,7 +26,7 @@ npm run build && npm start
 Copy `.env.example` to `.env.local`. In development, leads (enquiries and registrations) are written to `.data/leads.jsonl` (gitignored). Production needs a lead destination: `LEAD_WEBHOOK_URL` and/or Resend keys (see `.env.example`).
 
 ```bash
-node scripts/normalize-catalogue.mjs   # rebuild products.json and data/catalogue/* after data changes
+node scripts/build-catalogue.mjs        # rebuild products.json and data/catalogue/* (workbook refresh: data/catalogue/README.md)
 node scripts/qa/journeys.mjs           # browser acceptance checks against a running site (needs playwright-core)
 ```
 
@@ -44,7 +44,7 @@ node scripts/qa/journeys.mjs           # browser acceptance checks against a run
 | Company facts, reviews, photos | `src/content/site.ts` |
 | Legacy register (236 listings; the marketplace and demo still read it) | `src/content/catalogue.data.json`, typed in `src/content/catalogue.ts` |
 | Normalized catalogue (website, filters, Ask Arihant) | `src/content/products.json`, `src/content/products.ts`, logic in `src/content/product-logic.ts` |
-| Catalogue audit: import report, exceptions, aliases, redirects | `data/catalogue/` (built by `scripts/normalize-catalogue.mjs`) |
+| Catalogue audit: import report, exceptions, aliases, redirects | `data/catalogue/` (built by `scripts/build-catalogue.mjs`) |
 | Logo assets (SVG, PNG) and favicons | `public/brand/`, `src/app/icon.svg`, `src/app/favicon.ico`, `src/app/apple-icon.png` |
 | 3D bag viewer | `src/components/site/bag3d/` |
 | Lead API (enquiries, registrations) | `src/app/api/lead/route.ts`, `src/lib/leads.ts`, `src/lib/lead-delivery.ts` |

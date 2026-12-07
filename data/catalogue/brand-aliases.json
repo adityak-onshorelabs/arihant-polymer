@@ -3,120 +3,251 @@
   "Reliance": [
    "RIL",
    "RELIANCE",
-   "Reliance Industries",
-   "Reliance Industries Ltd"
+   "Reliance Industries"
   ],
   "LyondellBasell": [
    "Basell",
-   "LYONDELLBASELL",
-   "Lyondell Basell",
-   "LyondellBasell Industries",
-   "LYB"
+   "BASELL",
+   "BASEL",
+   "Lyondel basel",
+   "LyondellBasell",
+   "Lyondell Basell"
   ],
   "Borouge": [
    "BOROUGE",
-   "Borouge PTE",
-   "Borouge Pte Ltd"
+   "borouge",
+   "BOROGUE"
   ],
   "ExxonMobil": [
    "Exxon",
    "EXXON",
-   "Exxon Mobil",
-   "EXXONMOBIL",
-   "ExxonMobil Chemical"
+   "ExxonMobil",
+   "Exxon Mobil"
   ]
  },
- "caseFixes": {
-  "Sabic": "SABIC",
-  "Tjpapc": "TJPAPC"
+ "standardised": {
+  "OPaL": [
+   "Opal",
+   "OPAL"
+  ],
+  "Haldia": [
+   "HALDIA",
+   "HPL Haldia"
+  ],
+  "IOCL": [
+   "IOCL (Paradip)"
+  ],
+  "Luban": [
+   "LUBAN"
+  ],
+  "Lotte": [
+   "LOTTE"
+  ],
+  "SABIC": [
+   "Sabic"
+  ],
+  "Supreme": [
+   "SUPREME"
+  ],
+  "Polimaxx": [
+   "POLIMAXX"
+  ],
+  "Tabriz": [
+   "TABRIZ"
+  ],
+  "Vercell": [
+   "VERCELL"
+  ],
+  "Wankai": [
+   "WANKAI"
+  ],
+  "Billion": [
+   "BILLION"
+  ],
+  "Indorama": [
+   "INDORAMA"
+  ],
+  "Innoplus": [
+   "INNOPLUS"
+  ],
+  "Sumilon": [
+   "SUMILON"
+  ],
+  "Oriental": [
+   "ORIENTAL"
+  ],
+  "Sibur": [
+   "SIBUR"
+  ],
+  "PetroChina": [
+   "PETROCHINA"
+  ],
+  "Shandong PetroChina": [
+   "SHANDONG PETROCHINA"
+  ],
+  "Plaslene": [
+   "PLASLENE"
+  ],
+  "Star Resin": [
+   "STAR RESIN"
+  ],
+  "Titan": [
+   "TITAN"
+  ],
+  "Advanced": [
+   "ADVANCED"
+  ],
+  "Advance Petro": [
+   "ADVANCE PETRO",
+   "Advance petro"
+  ],
+  "Advance": [
+   "ADVANCE"
+  ],
+  "TJPAPC": [
+   "Tjpapc"
+  ]
  },
  "pending": [
   {
-   "canonical": "Advanced",
-   "alias": "Advance Petro",
-   "note": "Brief s7: H154X/H154x listed under 'Advanced' and 'Advance petro'. Merge only if identity confirmed."
+   "labels": [
+    "Advanced",
+    "Advance",
+    "Advance Petro"
+   ],
+   "note": "Brief s7: H154X under 'Advanced' and H154x under 'Advance petro'. Kept as separate brands until Arihant confirms they are one producer."
   },
   {
-   "canonical": "Reliance",
-   "alias": "Repol",
-   "note": "Reliance's PP trade name, printed on the REPOL bag in Harsh's demo. Confirm before using as a search alias."
+   "labels": [
+    "Jinneng",
+    "JENNENG"
+   ],
+   "note": "Same producer spelt two ways (PP HOMO 'Jinneng' HP500N-JINNENG; PP Raffia 'JENNENG' HP550J)? Confirm spelling."
   },
   {
-   "canonical": "Reliance",
-   "alias": "Relene",
-   "note": "Reliance's PE trade name, listed among brands on the old site. Confirm."
+   "labels": [
+    "MRPL",
+    "Mangpol"
+   ],
+   "note": "Mangpol is MRPL's PP trade name on the old website (HR003 under both)."
   },
   {
-   "canonical": "IOCL",
-   "alias": "Propel",
-   "note": "IOCL's PP trade name; the old site also lists 'Propel' as a separate producer (1 grade). Confirm."
+   "labels": [
+    "HP",
+    "HPCL"
+   ],
+   "note": "LLDPE/HDPE 'HP' and PP HOMO 'HPCL': same producer? Confirm."
   },
   {
-   "canonical": "OPaL",
-   "alias": "Oplene",
-   "note": "OPaL trade name listed on the old site. Confirm."
+   "labels": [
+    "BPC",
+    "BPC (Iran)"
+   ],
+   "note": "HDPE lists 'BPC' and 'BPC (Iran)'. Confirm."
   },
   {
-   "canonical": "MRPL",
-   "alias": "Mangpol",
-   "note": "MRPL's PP trade name. HR003 is listed under both 'Mangpol' and 'MRPL' (kept separate until confirmed)."
+   "labels": [
+    "PetroChina",
+    "Shandong PetroChina"
+   ],
+   "note": "Raffia 'PETROCHINA' and Lamination 'SHANDONG PETROCHINA'. Confirm."
+  },
+  {
+   "labels": [
+    "Reliance",
+    "Repol",
+    "Relene"
+   ],
+   "note": "Reliance trade names (REPOL bag in Harsh's demo). Search aliases only after approval."
   }
  ],
- "brandsInUse": [
-  "Absolac",
-  "Advanced",
-  "Aramco",
-  "Borouge",
-  "ExxonMobil",
-  "Fine Organics",
-  "Finolex",
-  "Formosa",
-  "GAIL",
-  "HMEL",
-  "Haldia",
-  "Hanwha",
-  "INEOS",
-  "IOCL",
-  "Indorama",
-  "LG Chem",
-  "Lotrene",
-  "Luban",
-  "LyondellBasell",
-  "MRPL",
-  "Mangpol",
-  "Marlex",
-  "Megabiz",
-  "NSRP",
-  "Nayara",
-  "OPaL",
-  "Petro Paak",
-  "Polimaxx",
-  "Propel",
-  "Reliance",
-  "SABIC",
-  "SCG",
-  "Sasol",
-  "Supreme",
-  "TJPAPC",
-  "Taitalac",
-  "Tasnee",
-  "Titan",
-  "Wankai"
+ "notABrand": [
+  "other",
+  "vietnam"
  ],
- "originalLabels": {
+ "labelsSeen": {
   "Absolac": [
    "Absolac"
   ],
+  "Advance": [
+   "ADVANCE",
+   "Advance"
+  ],
+  "Advance Petro": [
+   "ADVANCE PETRO",
+   "Advance Petro",
+   "Advance petro"
+  ],
   "Advanced": [
+   "ADVANCED",
    "Advanced"
+  ],
+  "AGC": [
+   "AGC"
+  ],
+  "APC": [
+   "APC"
   ],
   "Aramco": [
    "Aramco"
   ],
+  "Asahimas": [
+   "Asahimas"
+  ],
+  "ASC": [
+   "ASC"
+  ],
+  "Asia Chemical": [
+   "Asia Chemical"
+  ],
+  "Asrene": [
+   "Asrene"
+  ],
+  "BCPL": [
+   "BCPL"
+  ],
+  "Billion": [
+   "BILLION"
+  ],
   "Borouge": [
-   "Borouge"
+   "BOROGUE",
+   "BOROUGE",
+   "Borouge",
+   "borouge"
+  ],
+  "BPC": [
+   "BPC"
+  ],
+  "BPC (Iran)": [
+   "BPC (Iran)"
+  ],
+  "CGPC": [
+   "CGPC"
+  ],
+  "CHN Energy": [
+   "CHN Energy"
+  ],
+  "DCM Shriram": [
+   "DCM Shriram"
+  ],
+  "Dongxing": [
+   "Dongxing"
+  ],
+  "Dow": [
+   "Dow"
+  ],
+  "East Hope": [
+   "East Hope"
+  ],
+  "Equate": [
+   "Equate"
+  ],
+  "Erdos": [
+   "Erdos"
   ],
   "ExxonMobil": [
+   "EXXON",
+   "Exxon",
    "ExxonMobil"
   ],
   "Fine Organics": [
@@ -131,23 +262,52 @@
   "GAIL": [
    "GAIL"
   ],
-  "HMEL": [
-   "HMEL"
+  "GC": [
+   "GC"
+  ],
+  "GS Caltex": [
+   "GS Caltex"
   ],
   "Haldia": [
+   "HALDIA",
+   "HPL Haldia",
    "Haldia"
   ],
   "Hanwha": [
    "Hanwha"
   ],
+  "HMEL": [
+   "HMEL"
+  ],
+  "HP": [
+   "HP"
+  ],
+  "HPCL": [
+   "HPCL"
+  ],
+  "Indorama": [
+   "INDORAMA",
+   "Indorama"
+  ],
   "INEOS": [
    "INEOS"
   ],
-  "IOCL": [
-   "IOCL"
+  "Innoplus": [
+   "INNOPLUS",
+   "Innoplus"
   ],
-  "Indorama": [
-   "Indorama"
+  "IOCL": [
+   "IOCL",
+   "IOCL (Paradip)"
+  ],
+  "JENNENG": [
+   "JENNENG"
+  ],
+  "Jinneng": [
+   "Jinneng"
+  ],
+  "Kaneka": [
+   "Kaneka"
   ],
   "LG Chem": [
    "LG Chem"
@@ -155,14 +315,20 @@
   "Lotrene": [
    "Lotrene"
   ],
+  "Lotte": [
+   "LOTTE",
+   "Lotte"
+  ],
   "Luban": [
+   "LUBAN",
    "Luban"
   ],
   "LyondellBasell": [
+   "BASEL",
+   "BASELL",
+   "Basell",
+   "Lyondel basel",
    "LyondellBasell"
-  ],
-  "MRPL": [
-   "MRPL"
   ],
   "Mangpol": [
    "Mangpol"
@@ -173,53 +339,146 @@
   "Megabiz": [
    "Megabiz"
   ],
-  "NSRP": [
-   "NSRP"
+  "Mexichem": [
+   "Mexichem"
+  ],
+  "MRPL": [
+   "MRPL"
   ],
   "Nayara": [
    "Nayara"
   ],
+  "NSRP": [
+   "NSRP"
+  ],
   "OPaL": [
-   "OPaL"
+   "OPAL",
+   "OPaL",
+   "Opal"
+  ],
+  "Oriental": [
+   "ORIENTAL"
   ],
   "Petro Paak": [
    "Petro Paak"
   ],
+  "PetroChina": [
+   "PETROCHINA",
+   "PetroChina"
+  ],
+  "Plaslene": [
+   "PLASLENE",
+   "Plaslene"
+  ],
+  "Polene": [
+   "Polene"
+  ],
   "Polimaxx": [
+   "POLIMAXX",
    "Polimaxx"
   ],
   "Propel": [
    "Propel"
   ],
+  "QAMAR": [
+   "QAMAR"
+  ],
+  "Relene": [
+   "Relene"
+  ],
   "Reliance": [
+   "RELIANCE",
+   "RIL",
    "Reliance"
   ],
-  "SABIC": [
-   "Sabic"
+  "Repol": [
+   "Repol"
   ],
-  "SCG": [
-   "SCG"
+  "Repsol": [
+   "Repsol"
+  ],
+  "SABIC": [
+   "SABIC",
+   "Sabic"
   ],
   "Sasol": [
    "Sasol"
   ],
+  "SCG": [
+   "SCG"
+  ],
+  "Shandong PetroChina": [
+   "SHANDONG PETROCHINA",
+   "Shandong PetroChina"
+  ],
+  "Shin-Etsu": [
+   "Shin-Etsu"
+  ],
+  "Siamvic": [
+   "Siamvic"
+  ],
+  "Sibur": [
+   "SIBUR"
+  ],
+  "Sipchem": [
+   "Sipchem"
+  ],
+  "Star Resin": [
+   "STAR RESIN"
+  ],
+  "STL": [
+   "STL"
+  ],
+  "Sumilon": [
+   "SUMILON"
+  ],
   "Supreme": [
+   "SUPREME",
    "Supreme"
   ],
-  "TJPAPC": [
-   "Tjpapc"
+  "Tabriz": [
+   "TABRIZ"
   ],
   "Taitalac": [
    "Taitalac"
+  ],
+  "Taiyo": [
+   "Taiyo"
   ],
   "Tasnee": [
    "Tasnee"
   ],
   "Titan": [
+   "TITAN",
    "Titan"
   ],
+  "TJPAPC": [
+   "Tjpapc"
+  ],
+  "TPC": [
+   "TPC"
+  ],
+  "Tricon": [
+   "Tricon"
+  ],
+  "Velogy": [
+   "Velogy"
+  ],
+  "Vercell": [
+   "VERCELL"
+  ],
   "Wankai": [
+   "WANKAI",
    "Wankai"
+  ],
+  "Westlake": [
+   "Westlake"
+  ],
+  "Xinfa": [
+   "Xinfa"
+  ],
+  "Zhongtai": [
+   "Zhongtai"
   ]
  }
 }

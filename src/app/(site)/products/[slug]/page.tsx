@@ -38,7 +38,7 @@ function bagLabel(p: Product): BagLabel {
     polymer: PRINTED[p.polymer],
     code: p.code,
     brand: p.brand,
-    group: p.groups.join(" · "),
+    group: [...p.groups, ...p.subgroups].join(" · "),
     packKg: listedPack,
     illustrative: true,
     band: "#2b3442",
@@ -89,6 +89,7 @@ export default async function ProductPage({ params }: PageProps<"/products/[slug
         UNGROUPED
       ),
     ],
+    ...(p.subgroups.length ? ([["Type", p.subgroups.join(", ")]] as [string, string][]) : []),
     [
       propName,
       p.property ? (
@@ -104,8 +105,20 @@ export default async function ProductPage({ params }: PageProps<"/products/[slug
       ),
     ],
     ...p.extraProperties.map((x): [string, React.ReactNode] => [`${x.kind}${x.conditions ? ` (${x.conditions})` : ""}`, x.display]),
-    ["Process", p.process],
+    ...(p.process && p.process !== "Not stated" ? ([["Process", p.process]] as [string, string][]) : []),
     ...(p.application ? ([["Application (as listed)", p.application]] as [string, string][]) : []),
+    [
+      "Source",
+      <span key="src" className="text-sm text-graphite-2">
+        {p.origin === "website-only"
+          ? "Arihant's earlier website listing (not in the current grade lists)"
+          : p.sources
+              .filter((x) => !x.file.startsWith("Current website"))
+              .map((x) => `${x.file}, ${x.tab}`)
+              .filter((v, i, a) => a.indexOf(v) === i)
+              .join("; ")}
+      </span>,
+    ],
   ];
 
   return (
@@ -170,9 +183,10 @@ export default async function ProductPage({ params }: PageProps<"/products/[slug
 
           <dl className="mt-8 grid grid-cols-3 gap-x-6">
             {[
-              ["Minimum order", p.moq ?? terms.moq],
-              ["Pack", `${packKg(p)} kg bag`],
-              ["Delivery", p.delivery ?? terms.delivery],
+              // Not listed for this grade: Arihant's usual terms, labelled as such.
+              ["Minimum order", p.moq ?? `${terms.moq} (usual)`],
+              ["Pack", p.packing ? `${packKg(p)} kg bag` : "25 kg bag (usual)"],
+              ["Delivery", p.delivery ?? `${terms.delivery} (usual)`],
             ].map(([k, v]) => (
               <div key={k} className="border-t border-seal pt-4">
                 <dt className="meta">{k}</dt>
@@ -211,7 +225,9 @@ export default async function ProductPage({ params }: PageProps<"/products/[slug
         <QuantityToBags grade={p} />
       </section>
 
+      {(p.specs.length > 0 || paras.length > 0) && (
       <div className="mt-20 grid grid-cols-1 gap-12 border-t border-seal pt-10 md:mt-28 md:pt-14 lg:grid-cols-12 lg:gap-16">
+        {p.specs.length > 0 && (
         <Settle className="min-w-0 lg:col-span-7">
           <h2 className="d-h3">Specifications as listed</h2>
           <dl className="mt-4 border-t border-seal">
@@ -224,6 +240,7 @@ export default async function ProductPage({ params }: PageProps<"/products/[slug
           </dl>
           <p className="mt-4 text-sm text-graphite-2">As listed by Arihant. The producer&apos;s technical data sheet is the reference.</p>
         </Settle>
+        )}
 
         {paras.length > 0 && (
           <Settle className="min-w-0 lg:col-span-5">
@@ -242,6 +259,7 @@ export default async function ProductPage({ params }: PageProps<"/products/[slug
           </Settle>
         )}
       </div>
+      )}
 
       {related.length > 0 && (
         <section className="mt-24 md:mt-32" aria-labelledby="related-title">
@@ -307,7 +325,7 @@ function Datasheet({ p, enquire }: { p: Product; enquire: string }) {
     <div className="mt-6 flex flex-wrap items-center justify-between gap-3 rounded-xl border border-seal bg-film/60 px-5 py-4">
       <p className="text-[0.95rem] text-graphite-2">
         <FileText aria-hidden className="me-2 inline size-4 align-[-2px]" />
-        Datasheet not on the website yet.
+        {p.datasheet.state === "provided-flag" ? "Arihant has the datasheet; it is not on the website yet." : p.datasheet.state === "na" ? "No datasheet listed for this grade." : "Datasheet not on the website yet."}
       </p>
       <Link href={`${enquire}&datasheet=1`} className="inline-flex min-h-11 items-center font-medium underline decoration-rim/60 underline-offset-[6px] hover:decoration-graphite">
         Ask for the datasheet

@@ -72,19 +72,40 @@ const GROUP_WORDS: [RegExp, string, Polymer?][] = [
   [/\brandom\b|\bppr\b/i, "Random", "PP"],
   [/\btq\b|\btubular quench/i, "TQ Film", "PP"],
   [/\braffia\b|\bwoven\b|\btape\b/i, "Raffia"],
-  [/\blamination\b|\bextrusion coating\b/i, "Lamination"],
+  [/\blamination\b/i, "Lamination"],
+  [/\bextrusion coating\b/i, "Extrusion Coating / Lamination", "LLDPE"],
   [/\bthermoform/i, "Thermoforming", "PP"],
   [/\bfib(re|er)\b|\bmultifilament\b/i, "Fibre", "PP"],
+  [/\bvistamaxx\b/i, "Vistamaxx", "PP"],
   [/\bblow\s*mou?ld/i, "Blow Moulding", "HDPE"],
-  [/\bpipe\b/i, "Pipe", "HDPE"],
+  [/\bpipe\b|\bpe\s*(63|80|100)\b/i, "Pipe", "HDPE"],
   [/\bcable\b|\bwire\b/i, "Cable", "HDPE"],
   [/\bdrip\b|\birrigation\b/i, "Drip Irrigation", "LLDPE"],
   [/\broto\s*mou?ld/i, "Rotomoulding", "LLDPE"],
   [/\bmilk\b/i, "Milk Pouch", "LDPE"],
+  [/\bgeneral purpose\b|\bld\s*gp\b/i, "General Purpose", "LDPE"],
+  [/\bheavy duty\b/i, "Heavy Duty", "LDPE"],
   [/\bgpps\b/i, "GPPS", "PS"],
   [/\bhips\b/i, "HIPS", "PS"],
   [/\bbottle\b|\bcsd\b/i, "Bottle Grade", "PET"],
   [/\bsuspension\b/i, "Suspension Resin", "PVC"],
+  [/\bhot\s*melt\b|\badhesive\b/i, "Hot Melt Adhesive", "EVA"],
+  [/\b28\s*%?\s*va\b/i, "28% VA", "EVA"],
+];
+
+/** Subgroups inside a group (client map): pipe class, film type, blow moulding size, flow. */
+const SUB_WORDS: [RegExp, string][] = [
+  [/\bpe\s*100\b/i, "PE100"],
+  [/\bpe\s*80\b/i, "PE80"],
+  [/\bpe\s*63\b/i, "PE63"],
+  [/\bhexene\b/i, "Hexene"],
+  [/\boctene\b/i, "Octene"],
+  [/\bperformance\b/i, "Performance"],
+  [/\bnon[\s-]?slip\b/i, "Non-slip"],
+  [/(?<!non[\s-]?)\bslip\b/i, "Slip"],
+  [/\bhigh flow\b/i, "High Flow"],
+  [/\bmedium flow\b/i, "Medium Flow"],
+  [/\bhm\b|\bhm[\s-]?film\b/i, "HM Film"],
 ];
 
 /** Processes stated in the listings (explicit evidence for "grades for <process>"). */
@@ -149,7 +170,7 @@ function toMatch(p: Product, why: string[]): AskMatch {
     code: p.code,
     brand: p.brand,
     polymer: polymerById(p.polymer).short,
-    groups: p.groups,
+    groups: [...p.groups, ...p.subgroups],
     property: p.property ? `${p.property.kind} ${p.property.display}${p.property.conditions ? ` at ${p.property.conditions}` : ""}${p.dispute ? " (being confirmed)" : ""}` : `${propertyName(p.polymer)} not listed`,
     url: `/products/${p.slug}`,
     datasheetUrl: p.datasheet.state === "verified" ? p.datasheet.url : null,
@@ -190,6 +211,7 @@ export function ask(raw: string, products: Product[]): AskAnswer {
   const brands = [...new Set(products.map((p) => p.brand))].filter((b) => [b, ...(brandAliases[b] ?? [])].some((n) => wordRe(n).test(q)));
   const polymersAsked = [...new Set(POLYMER_WORDS.filter(([re]) => re.test(q)).map(([, p]) => p))];
   const groupsAsked = GROUP_WORDS.filter(([re]) => re.test(q));
+  const subsAsked = [...new Set(SUB_WORDS.filter(([re]) => re.test(q)).map(([, s]) => s))];
   const processAsked = groupsAsked.length ? [] : PROCESS_WORDS.filter(([re]) => re.test(q)).map(([, p]) => p);
   const mfi = parseMfi(q);
   const finished = q.match(FINISHED_GOODS)?.[0];
@@ -273,6 +295,11 @@ export function ask(raw: string, products: Product[]): AskAnswer {
     if (!pols.length && impliedPolymers.length && list.length === 0) list = products.filter((p) => impliedPolymers.includes(p.polymer));
     why.push(`group ${names.join(" or ")}`);
   }
+  if (subsAsked.length) {
+    // A subgroup word ("non-slip") also matches a group of that name (LDPE Non-slip).
+    list = list.filter((p) => subsAsked.some((s) => p.subgroups.includes(s) || p.groups.includes(s)));
+    why.push(`type ${subsAsked.join(" or ")}`);
+  }
   if (processAsked.length) {
     list = list.filter((p) => processAsked.includes(p.process));
     why.push(`process ${processAsked.join(" or ")}`);
@@ -288,7 +315,7 @@ export function ask(raw: string, products: Product[]): AskAnswer {
     why.push(mfi.label);
   }
 
-  const asked = brands.length || pols.length || groupsAsked.length || processAsked.length || mfi;
+  const asked = brands.length || pols.length || groupsAsked.length || subsAsked.length || processAsked.length || mfi;
   if (!asked) {
     return {
       kind: "clarify",
@@ -304,6 +331,7 @@ export function ask(raw: string, products: Product[]): AskAnswer {
     brand: brands.length === 1 ? brands[0] : undefined,
     polymer: pols.length === 1 ? pols[0] : impliedPolymers.length === 1 && !pols.length ? impliedPolymers[0] : undefined,
     group: groupsAsked.length === 1 ? groupsAsked[0][1] : undefined,
+    sub: groupsAsked.length === 1 && subsAsked.length === 1 ? subsAsked[0] : undefined,
     process: processAsked.length === 1 ? processAsked[0] : undefined,
     mfiMin: mfi?.min,
     mfiMax: mfi?.max,

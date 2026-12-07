@@ -1,6 +1,6 @@
 {
  "base": "http://localhost:3000",
- "ranAt": "2026-12-07T10:12:28.228Z",
+ "ranAt": "2026-12-07T10:35:50.188Z",
  "results": [
   {
    "name": "Logo renders in header (SVG, no card background)",
@@ -40,12 +40,12 @@
   {
    "name": "Approved alias 'Basell' finds LyondellBasell grades",
    "pass": true,
-   "detail": "7 rows"
+   "detail": "34 rows"
   },
   {
    "name": "MFI 8–15 filter: all results inside the range, ends included",
    "pass": true,
-   "detail": "31 rows, values 8, 9, 9.5, 10, 10.5, 11, 12, 13, 13.5"
+   "detail": "66 rows, values 8, 9, 9.1, 10, 10.5, 11, 12, 13, 14, 15"
   },
   {
    "name": "MFI 8–15 includes a grade at MFI 10",
@@ -55,7 +55,7 @@
   {
    "name": "Unknown-MFI grades are distinguishable and can be included",
    "pass": true,
-   "detail": "31 -> 60"
+   "detail": "66 -> 97"
   },
   {
    "name": "No results offers reset and enquiry",
@@ -125,7 +125,7 @@
   {
    "name": "Lead carries intent, product ID and quantity",
    "pass": true,
-   "detail": "AP-20261207-TMCEH reliance--mi3530 12 tonnes"
+   "detail": "AP-20261207-I3BMJ reliance--mi3530 12 tonnes"
   },
   {
    "name": "Failed send shows an error and keeps the input",
@@ -140,7 +140,7 @@
   {
    "name": "Seller registration recorded with intent and interests",
    "pass": true,
-   "detail": "AP-20261207-NQV0W"
+   "detail": "AP-20261207-AHHZY"
   },
   {
    "name": "Exhibition form has no quantity field",
@@ -150,7 +150,7 @@
   {
    "name": "Exhibition registration recorded without grade or quantity",
    "pass": true,
-   "detail": "AP-20261207-D19ED"
+   "detail": "AP-20261207-DYTOX"
   },
   {
    "name": "Chatbot answer links to a working product page",

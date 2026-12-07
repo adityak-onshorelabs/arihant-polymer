@@ -10,10 +10,11 @@ For Arbaaz, from Niraj. It covers every task in the delivery brief, the checks r
 
 All 43 browser checks pass. The build runs on Niraj's machine and is **not deployed yet**: deployment access is still open.
 
-Three client inputs block parts of the brief:
-1. **The four product workbooks.** The catalogue is still built from the current website's 236 listings.
-2. **The datasheet PDFs.** No download buttons are shown yet.
-3. **The lead destination** (email, sheet or CRM). Test leads are stored locally.
+The catalogue is now built from your four grade-list workbooks: 578 rows give 648 products, including the website listings that aren't in the sheets.
+
+Two client inputs still block parts of the brief:
+1. **The datasheet PDFs.** No download buttons are shown yet.
+2. **The lead destination** (email, sheet or CRM). Test leads are stored locally.
 
 ## 1. Review build
 
@@ -28,12 +29,12 @@ Three client inputs block parts of the brief:
 
 | Task | Status | Check |
 |---|---|---|
-| D01 One normalized dataset | Done for the current website data; **blocked for the workbooks** | 236 rows: 204 imported, 12 merged, 20 held (balances). `data/catalogue/import-report.md` |
-| D02 Identities and disputed values | Done | Brand + exact grade IDs; approved aliases (RIL, Basell, Exxon labels) searchable; 11 duplicate listings merged; same code from different brands kept apart (TR-144, HR003) |
-| D03 Properties | Done | MFI stored as number + units + test conditions; PVC shows K-value, PET shows IV; missing values stay "not listed" |
-| W01 Brand and group browsing | Done | Same grade (H030SG) reached by brand, by group and by code search, same URL; Back restores the view |
+| D01 One normalized dataset | Done | 578 workbook rows: 558 imported, 14 merged, 6 held (balances). Brief's identity count reproduced: 564 distinct brand + grade, 14 repeats. Every product keeps workbook, tab and row. `data/catalogue/import-report.md` |
+| D02 Identities and disputed values | Done | Approved aliases applied and searchable: RIL/RELIANCE, the Basell labels (incl. BASEL, Lyondel basel), Borouge (incl. BOROGUE), the Exxon labels. Codes stay text. Same code under different brands kept apart (e.g. SG-5 from 4 PVC producers). 27 workbook-vs-website conflicts marked "being confirmed" |
+| D03 Properties | Done | MFI, K-value (ranges such as 54.1–56.0) and IV stored as numbers with their display text; missing stays "not listed", never zero; the zero-MFI category row is skipped |
+| W01 Brand and group browsing | Done | Client groups and subgroups from the sheets (e.g. HDPE Pipe: PE63 / PE80 / PE100; LLDPE Film: slip, non-slip, performance, hexene, octene). Same grade (H030SG) reached by brand, by group and by code search, same URL; Back restores the view |
 | W02 Filters | Done, MFI bands pending | Exact MFI range (ends included) as a labelled fallback; unknown MFI shown separately. Band rules ready to switch on once approved |
-| W03 Product pages and datasheets | Done, PDFs pending | No fake download buttons; "Ask for the datasheet" carries the grade; all 236 old product URLs open (merged and held ones redirect) |
+| W03 Product pages and datasheets | Done, PDFs pending | 50 grades marked PROVIDED in the sheets say "Arihant has the datasheet" with no fake button; "Ask for the datasheet" carries the grade; all 236 old product URLs open (merged and held ones redirect); all 655 pages and 3,539 links checked, none broken |
 | W04 Interactive 3D bags | Done (illustrative) | Drag/touch rotate, pinch/scroll zoom, Front/Side/Back, auto-spin start/stop, loading state, no-WebGL fallback, reduced motion, phone scrolling not trapped |
 | W05 Visiting-card branding | Done | SVG + transparent PNG logos, favicons, card blue and charcoal in header, footer, buttons |
 | W06 Marketplace entry points removed | Done | No marketplace or demo link on any public page or in the sitemap; direct URLs still open (screens 18, 19) |
@@ -43,12 +44,41 @@ Three client inputs block parts of the brief:
 
 ## 3. Catalogue: what changed for buyers
 
-- **Wrong MFI on the live site:** 13 grades show the test method or temperature instead of the MFI. Examples: "1238" from ASTM D1238, and "190" from 190 °C. The review build shows the value from each listing's own spec table.
-- **Values being confirmed:** five grades are marked "being confirmed" on their pages:
-  - MI3530 (3 vs 3.5) and HMEL B0155D (0.35 vs 35): from brief section 7.
-  - B030MG, B650MN and B400MN: the listing title and the spec table disagree.
-- **Held listings:** 20 old listings are held: 16 without a grade code (such as "White Plastic Granules" and "PP Virgin Granules"), and 4 with a code but no brand (52B18UV, D22S010, MN70, R103). Their URLs redirect to the polymer listing. Please confirm the brand and code for each, or approve removing it.
-- **Open items:** the exception register has 120 lines, 94 still open. It covers brief section 7 plus issues found here: unassigned subgroups, missing MFI, possible duplicates, and ABS/PC/additives not in your workbooks. File: `data/catalogue/exceptions.csv`.
+**Built from the four workbooks** linked in the brief (snapshot taken 7 Dec 2026):
+
+| | |
+|---|---|
+| Workbook candidate rows | 578 (59 LDPE, 326 mixed, 22 PP Raffia, 171 Grade List) |
+| Imported / merged / held | 558 / 14 / 6 |
+| Products from the workbooks | 558; 113 of them matched to an old website listing (photos, spec table and URL kept) |
+| Old website listings not in the workbooks | 90, kept and flagged for you to reconcile (30 of them look like a workbook grade written differently) |
+| Published products | 648 from 92 brands: PP 212, HDPE 154, LLDPE 135, LDPE 65, PVC 33, PS 22, EVA 13, PET 10, Other 4 |
+
+**Held:**
+- From the workbooks (6): the Lotrene "(grade cut off)" row; the two IOCL HDPE codes stored as 6.57E+05 and 1.00E+53; two PVC rows under "Other" and one PP HOMO row under "Vietnam".
+- Also held, outside the table: the side notes "LDPE INJ: Reliance 16MA400, Lotrene MG70".
+- From the old website (20): 16 listings without a grade code, plus 52B18UV, D22S010, MN70 and R103, which have no brand. The workbooks list Oriental MN70 and Haldia R103: if those are the same products, their old URLs can point to the new pages.
+
+**Being confirmed (27 grades):** where your sheet and the old website disagree, the page shows the sheet's value marked "being confirmed", and the grade is left out of MFI filters until confirmed. Several look like decimal slips, which the brief asked us to check, not convert:
+
+| Grade | Sheet | Old website |
+|---|---|---|
+| HMEL B0155D | 35 | 0.35 |
+| Marlex TR144 | 18 | 0.18 |
+| HMEL F0146D | 18 | 0.18 |
+| HMEL F0050D | 5 | 0.05 |
+| Haldia F5400 | 9 | 0.09 |
+| Reliance F46003 | 3 | 0.3 |
+| Reliance S42005 | 5 | 0.55 |
+
+MI3530 (3.5 vs 3) is among them. The full list is in `data/catalogue/import-report.md`.
+
+**Other things in the sheets to fix at source:**
+- Google Sheets turned three codes into web links: `2022.BW`, `4023.AT`, `0520.ME`.
+- 19 codes were stored as numbers, e.g. Hanwha `955` and EVA `6319`. They are published as text; please confirm no leading zero was lost.
+- Brand spellings: `BASEL`, `BOROGUE`, `Lyondel basel`.
+
+**Open:** the exception register has 262 lines. File: `data/catalogue/exceptions.csv`.
 
 ## 4. Lead delivery evidence
 
@@ -71,10 +101,11 @@ The full answers are in `delivery/evidence/chatbot-demos.jsonl`.
 
 | Question | Answer |
 |---|---|
-| MI3530 (grade lookup) | Reliance, PP copolymer, MFI 3 "being confirmed", link to the page |
-| Reliance raffia grades (brand) | 4 grades, linked; notes 2 have no MFI listed |
-| PP homopolymer with MFI around 12 (subgroup + MFI) | 10 grades within 9.6 to 14.4; says 14 more have no MFI |
-| Which PET bottle grade do you have? | 4 PET bottle grades with IV, linked |
+| MI3530 (grade lookup) | Reliance, PP copolymer, MFI 3.5 "being confirmed", link to the page |
+| Reliance raffia grades (brand) | 7 grades, linked; notes 2 have no MFI listed |
+| PP homopolymer with MFI around 12 (subgroup + MFI) | 21 grades within 9.6 to 14.4; says 9 more have no MFI |
+| Which PET bottle grade do you have? | 10 PET bottle grades with IV, linked |
+| HDPE PE100 pipe grades (subgroup) | 16 grades, linked |
 | Which grade for crates? (no evidence) | Says the list does not confirm suitability for crates, asks for the process, offers an enquiry |
 | Do you have XYZ123? (nonexistent) | Not in the published list; offers an enquiry |
 | API failure | Keeps the question; offers Retry and "Send as an enquiry" (screen 16) |
@@ -94,7 +125,6 @@ It matches questions against the catalogue only. It never invents grades, prices
 
 | Item | Owner | Impact |
 |---|---|---|
-| Four product workbooks (578 candidate rows) | Arbaaz / client | Catalogue still built from the current website listings; workbook-only grades are missing |
 | Datasheet PDF folder | Arbaaz / client | No download buttons; every grade shows "Ask for the datasheet" |
 | Harsh's 2 bag photos and 29 Nov video | Arbaaz | Bags stay illustrative |
 | Original logo artwork or font name (optional) | Arbaaz / client | The logo is a close recreation from the card |
@@ -106,7 +136,9 @@ It matches questions against the catalogue only. It never invents grades, prices
 | Lead destination: email inbox, Google Sheet or CRM | Arbaaz / client | Forms can't go live |
 | MFI band rules (e.g. 8 to 15, 25 to 40, 40+: what about gaps and the 40 boundary?) | Arbaaz / client | Exact MFI range shown instead of bands |
 | Form fields: required name, mobile, company, city; optional GST, interests, grade, quantity | Arbaaz | Built as the brief proposed; changes are small |
-| Section 7 disputes, 20 held listings, unassigned subgroups, pending aliases | Arbaaz / client | Disputed values marked; held listings not shown |
+| 27 disputed values, 6 held workbook rows, 20 held website listings | Arbaaz / client | Disputed values marked and kept out of filters; held rows not shown |
+| 90 old website listings not in the sheets (30 possible matches such as HD53EA010 vs 53EA010, SRX100NC vs SRX100): same grade or different? | Arbaaz / client | Kept as separate products for now |
+| Pending brand aliases: Advanced / Advance / Advance Petro (H154X), Jinneng / JENNENG, MRPL / Mangpol, HP / HPCL, BPC / BPC (Iran) | Arbaaz / client | Kept as separate brands |
 | ABS, PC and additive listings (not in the workbooks): keep, replace or remove? | Arbaaz | Shown under "Other" for now |
 | Repository push and hosting access | Niraj / Arbaaz | No review URL yet |
 
@@ -124,6 +156,6 @@ I have not changed any of these. Please confirm before contact routing changes.
 ### Not done in this delivery
 
 - Rotating announcements: optional, after review.
-- Workbook importer: the mapping rules are written in `data/catalogue/README.md`. It can't be tested until the workbooks arrive.
+- Re-importing after the sheets change: `scripts/fetch-workbooks.sh`, `scripts/extract-workbooks.py`, `node scripts/build-catalogue.mjs` (see `data/catalogue/README.md`).
 
 The deferred items in the brief were not touched: live pricing, accounts, marketplace changes and a full redesign.

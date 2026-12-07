@@ -26,6 +26,7 @@ import {
   mfiValue,
   polymerById,
   processesOf,
+  subgroupsOf,
   propertyName,
   type Filters,
   type Polymer,
@@ -73,6 +74,7 @@ export function CatalogueBrowser({ products, initial }: { products: ProductLite[
   const scope = useMemo(() => filterProducts({ brand: s.brand }, products), [s.brand, products]);
   const scopeTree = useMemo(() => groupTree(scope), [scope]);
   const polyNode = s.polymer ? scopeTree.find((p) => p.id === s.polymer) : undefined;
+  const subs = useMemo(() => (s.polymer && s.group ? subgroupsOf(scope, s.polymer, s.group) : []), [scope, s.polymer, s.group]);
 
   const showBrandDirectory = view === "brand" && !s.brand && !s.q;
 
@@ -80,6 +82,7 @@ export function CatalogueBrowser({ products, initial }: { products: ProductLite[
     s.brand ? { key: "brand", label: `Brand: ${s.brand}` } : null,
     s.polymer ? { key: "polymer", label: polymerById(s.polymer).short } : null,
     s.group ? { key: "group", label: `Group: ${s.group}` } : null,
+    s.sub ? { key: "sub", label: s.sub } : null,
     s.process ? { key: "process", label: `Process: ${s.process}` } : null,
     s.band ? { key: "band", label: `MFI ${MFI_BANDS.find((b) => b.id === s.band)?.label}` } : null,
     s.mfiMin != null || s.mfiMax != null ? { key: "mfiMin", label: `MFI ${s.mfiMin ?? "any"} to ${s.mfiMax ?? "any"}` } : null,
@@ -87,7 +90,8 @@ export function CatalogueBrowser({ products, initial }: { products: ProductLite[
   ].filter((x): x is { key: keyof State; label: string } => x !== null);
 
   function clear(key: keyof State) {
-    if (key === "polymer") set({ polymer: undefined, group: undefined });
+    if (key === "polymer") set({ polymer: undefined, group: undefined, sub: undefined });
+    else if (key === "group") set({ group: undefined, sub: undefined });
     else if (key === "mfiMin") {
       set({ mfiMin: undefined, mfiMax: undefined });
       setMfiDraft({ min: "", max: "" });
@@ -109,7 +113,7 @@ export function CatalogueBrowser({ products, initial }: { products: ProductLite[
     else return;
     e.preventDefault();
     const id = shelf[n].id;
-    set({ polymer: id === "ALL" ? undefined : id, group: undefined });
+    set({ polymer: id === "ALL" ? undefined : id, group: undefined, sub: undefined });
     tabRefs.current[n]?.focus();
   }
 
@@ -213,7 +217,7 @@ export function CatalogueBrowser({ products, initial }: { products: ProductLite[
                     aria-selected={on}
                     aria-controls="catalogue-results"
                     tabIndex={on ? 0 : -1}
-                    onClick={() => set({ polymer: t.id === "ALL" ? undefined : t.id, group: undefined })}
+                    onClick={() => set({ polymer: t.id === "ALL" ? undefined : t.id, group: undefined, sub: undefined })}
                     onKeyDown={(e) => onShelfKey(e, i)}
                     className="group w-[6.5rem] shrink-0 text-start sm:w-[7.25rem] xl:w-auto"
                   >
@@ -239,15 +243,24 @@ export function CatalogueBrowser({ products, initial }: { products: ProductLite[
             <div className="mt-6">
               <p className="meta mb-3">{polyNode.label}: groups</p>
               <div className="flex flex-wrap gap-2" role="group" aria-label={`${polyNode.short} groups`}>
-                <button type="button" aria-pressed={!s.group} onClick={() => set({ group: undefined })} className={cn(chip, chipOff)}>
+                <button type="button" aria-pressed={!s.group} onClick={() => set({ group: undefined, sub: undefined })} className={cn(chip, chipOff)}>
                   All {polyNode.short} <span className="tabular-nums opacity-70">{polyNode.count}</span>
                 </button>
                 {polyNode.groups.map((g) => (
-                  <button key={g.name} type="button" aria-pressed={s.group === g.name} onClick={() => set({ group: s.group === g.name ? undefined : g.name })} className={cn(chip, chipOff)}>
+                  <button key={g.name} type="button" aria-pressed={s.group === g.name} onClick={() => set({ group: s.group === g.name ? undefined : g.name, sub: undefined })} className={cn(chip, chipOff)}>
                     {g.name} <span className="tabular-nums opacity-70">{g.count}</span>
                   </button>
                 ))}
               </div>
+              {s.group && subs.length > 0 && (
+                <div className="mt-3 flex flex-wrap gap-2" role="group" aria-label={`${s.group} types`}>
+                  {subs.map((g) => (
+                    <button key={g.name} type="button" aria-pressed={s.sub === g.name} onClick={() => set({ sub: s.sub === g.name ? undefined : g.name })} className={cn(chip, chipOff, "min-h-10 text-sm")}>
+                      {g.name} <span className="tabular-nums opacity-70">{g.count}</span>
+                    </button>
+                  ))}
+                </div>
+              )}
             </div>
           )}
         </>
@@ -384,6 +397,7 @@ function ProductRow({ p }: { p: ProductLite }) {
       <span className="col-start-2 md:col-start-auto">{p.brand}</span>
       <span className="col-start-2 text-sm text-graphite-2 md:col-start-auto md:text-base">
         {polymerById(p.polymer).short} · {p.groups.length ? p.groups.join(", ") : UNGROUPED}
+        {p.subgroups.length > 0 && ` · ${p.subgroups.join(", ")}`}
       </span>
       <span className="col-start-2 text-sm text-graphite-2 md:col-start-auto">
         {prop ? (
